@@ -1,0 +1,202 @@
+[
+  {
+    "cut": 1,
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\mri_series\\mri_sound_types_20261122_samples\\01_opening_v3.png",
+    "source_sha256": "d1f82857c5c78c5ceb943881ab74282310867fdeb7f2cfb3221669337bbb3b2d",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\mri_series\\mri_sound_types_20261122_samples\\telop_frames_review\\telop_01.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "text": "MRIはいろいろな音",
+    "characters": 10,
+    "lines": 1,
+    "position": "上中央",
+    "x_center": 540,
+    "y_center": 460,
+    "font_px": 64,
+    "highlight": "",
+    "max_line_width_px": 566,
+    "box": [
+      213,
+      402,
+      867,
+      518
+    ]
+  },
+  {
+    "cut": 2,
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\mri_series\\mri_sound_types_20261122_samples\\02_exam_table_v3.png",
+    "source_sha256": "08156ec5acbe27ac8ee67a6b7718b3b946d8c7b8e17bacf87092befec338121e",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\mri_series\\mri_sound_types_20261122_samples\\telop_frames_review\\telop_02.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "text": "驚いても自然なこと",
+    "characters": 9,
+    "lines": 1,
+    "position": "上中央",
+    "x_center": 540,
+    "y_center": 460,
+    "font_px": 64,
+    "highlight": "",
+    "max_line_width_px": 576,
+    "box": [
+      208,
+      402,
+      872,
+      518
+    ]
+  },
+  {
+    "cut": 3,
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\mri_series\\mri_sound_types_20261122_samples\\03_mri_bore_v2.png",
+    "source_sha256": "833d6bc791c6c131bbe875866a83ca1b8c323d807a7d880c44c75923c0da087f",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\mri_series\\mri_sound_types_20261122_samples\\telop_frames_review\\telop_03.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "text": "電流を切り替えて撮影",
+    "characters": 10,
+    "lines": 1,
+    "position": "中央",
+    "x_center": 540,
+    "y_center": 960,
+    "font_px": 64,
+    "highlight": "電流",
+    "max_line_width_px": 640,
+    "box": [
+      176,
+      902,
+      904,
+      1018
+    ]
+  },
+  {
+    "cut": 4,
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\mri_series\\mri_sound_types_20261122_samples\\04_coil_sound.png",
+    "source_sha256": "b01ea12f470eaf95ebf4517cd1bdc3dcc008ec82fe5b2492bec499c76bec0024",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\mri_series\\mri_sound_types_20261122_samples\\telop_frames_review\\telop_04.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "text": "コイルの振動で鳴る",
+    "characters": 9,
+    "lines": 1,
+    "position": "上中央",
+    "x_center": 540,
+    "y_center": 460,
+    "font_px": 64,
+    "highlight": "振動",
+    "max_line_width_px": 576,
+    "box": [
+      208,
+      402,
+      872,
+      518
+    ]
+  },
+  {
+    "cut": 5,
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\mri_series\\mri_sound_types_20261122_samples\\05_hearing_protection.png",
+    "source_sha256": "6fea765efa25757939df7afeb1c40fe6b9fb3cb5ab2d435c8de989eabc249f24",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\mri_series\\mri_sound_types_20261122_samples\\telop_frames_review\\telop_05_v2.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "text": "耳栓・ヘッドホンで保護",
+    "characters": 11,
+    "lines": 1,
+    "position": "下中央",
+    "x_center": 540,
+    "y_center": 1400,
+    "font_px": 64,
+    "highlight": "",
+    "max_line_width_px": 704,
+    "box": [
+      144,
+      1342,
+      936,
+      1458
+    ]
+  },
+  {
+    "cut": 6,
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\mri_series\\mri_sound_types_20261122_samples\\06_before_exam.png",
+    "source_sha256": "6b5557485160f3b3d1c5fec3970203a8b8b8c8ba87f0133cfc9b84ad057afdbb",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\mri_series\\mri_sound_types_20261122_samples\\telop_frames_review\\telop_06.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "text": "検査前に音を知ろう",
+    "characters": 9,
+    "lines": 1,
+    "position": "上中央",
+    "x_center": 540,
+    "y_center": 460,
+    "font_px": 64,
+    "highlight": "",
+    "max_line_width_px": 576,
+    "box": [
+      208,
+      402,
+      872,
+      518
+    ]
+  },
+  {
+    "cut": 7,
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\mri_series\\mri_sound_types_20261122_samples\\01_opening_v3.png",
+    "source_sha256": "d1f82857c5c78c5ceb943881ab74282310867fdeb7f2cfb3221669337bbb3b2d",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\mri_series\\mri_sound_types_20261122_samples\\telop_frames_review\\telop_07.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "text": "ガンガンガンゴンゴンゴンビービービー",
+    "characters": 18,
+    "lines": 2,
+    "position": "上中央",
+    "x_center": 540,
+    "y_center": 460,
+    "font_px": 64,
+    "highlight": "",
+    "max_line_width_px": 768,
+    "box": [
+      112,
+      360,
+      968,
+      560
+    ]
+  },
+  {
+    "cut": 8,
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\mri_series\\mri_sound_types_20261122_samples\\08_save_background.png",
+    "source_sha256": "c3724addd9ae4a2cc49f52c7e521cfdd37dc8b6e2edf86a6f1ec72bc25c0ad29",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\mri_series\\mri_sound_types_20261122_samples\\telop_frames_review\\telop_08.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "text": "検査前に見返すため保存",
+    "characters": 11,
+    "lines": 1,
+    "position": "中央",
+    "x_center": 540,
+    "y_center": 960,
+    "font_px": 64,
+    "highlight": "保存",
+    "max_line_width_px": 704,
+    "box": [
+      144,
+      902,
+      936,
+      1018
+    ]
+  }
+]

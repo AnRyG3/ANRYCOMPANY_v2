@@ -1,0 +1,90 @@
+{
+  "speaker": "もち子さん",
+  "speaker_id": 20,
+  "speedScale": 1.15,
+  "additional_speed_change": false,
+  "duration_seconds": 30.2,
+  "cuts": [
+    {
+      "cut": 1,
+      "source": "F:\\ANRYCAMPANY\\reel_assets\\mri_series\\mri_sound_types_20261122_samples\\01_opening_v3.png",
+      "source_sha256": "d1f82857c5c78c5ceb943881ab74282310867fdeb7f2cfb3221669337bbb3b2d",
+      "telop": "F:\\ANRYCAMPANY\\reel_assets\\mri_series\\mri_sound_types_20261122_samples\\telop_frames_review\\telop_01.png",
+      "narration": "MRIの撮影中は、いろいろな音がします。",
+      "voice_seconds": 3.232,
+      "cut_seconds": 3.3333333333333335,
+      "start_seconds": 0
+    },
+    {
+      "cut": 2,
+      "source": "F:\\ANRYCAMPANY\\reel_assets\\mri_series\\mri_sound_types_20261122_samples\\02_exam_table_v3.png",
+      "source_sha256": "08156ec5acbe27ac8ee67a6b7718b3b946d8c7b8e17bacf87092befec338121e",
+      "telop": "F:\\ANRYCAMPANY\\reel_assets\\mri_series\\mri_sound_types_20261122_samples\\telop_frames_review\\telop_02.png",
+      "narration": "急に大きな音が鳴ったら、驚いてもおかしくありません。",
+      "voice_seconds": 3.52,
+      "cut_seconds": 3.6,
+      "start_seconds": 3.3333333333333335
+    },
+    {
+      "cut": 3,
+      "source": "F:\\ANRYCAMPANY\\reel_assets\\mri_series\\mri_sound_types_20261122_samples\\03_mri_bore_v2.png",
+      "source_sha256": "833d6bc791c6c131bbe875866a83ca1b8c323d807a7d880c44c75923c0da087f",
+      "telop": "F:\\ANRYCAMPANY\\reel_assets\\mri_series\\mri_sound_types_20261122_samples\\telop_frames_review\\telop_03.png",
+      "narration": "MRIは、装置の中で電流を切り替えながら画像を撮っています。",
+      "voice_seconds": 4.309333333333333,
+      "cut_seconds": 4.4,
+      "start_seconds": 6.933333333333334
+    },
+    {
+      "cut": 4,
+      "source": "F:\\ANRYCAMPANY\\reel_assets\\mri_series\\mri_sound_types_20261122_samples\\04_coil_sound.png",
+      "source_sha256": "b01ea12f470eaf95ebf4517cd1bdc3dcc008ec82fe5b2492bec499c76bec0024",
+      "telop": "F:\\ANRYCAMPANY\\reel_assets\\mri_series\\mri_sound_types_20261122_samples\\telop_frames_review\\telop_04.png",
+      "narration": "ガンガンと響くのは、装置の中のコイルが振動するためです。",
+      "voice_seconds": 3.904,
+      "cut_seconds": 4.0,
+      "start_seconds": 11.333333333333334
+    },
+    {
+      "cut": 5,
+      "source": "F:\\ANRYCAMPANY\\reel_assets\\mri_series\\mri_sound_types_20261122_samples\\05_hearing_protection.png",
+      "source_sha256": "6fea765efa25757939df7afeb1c40fe6b9fb3cb5ab2d435c8de989eabc249f24",
+      "telop": "F:\\ANRYCAMPANY\\reel_assets\\mri_series\\mri_sound_types_20261122_samples\\telop_frames_review\\telop_05_v2.png",
+      "narration": "耳を守るため、耳栓やヘッドホンを使う施設があります。",
+      "voice_seconds": 3.7013333333333334,
+      "cut_seconds": 3.8,
+      "start_seconds": 15.333333333333334
+    },
+    {
+      "cut": 6,
+      "source": "F:\\ANRYCAMPANY\\reel_assets\\mri_series\\mri_sound_types_20261122_samples\\06_before_exam.png",
+      "source_sha256": "6b5557485160f3b3d1c5fec3970203a8b8b8c8ba87f0133cfc9b84ad057afdbb",
+      "telop": "F:\\ANRYCAMPANY\\reel_assets\\mri_series\\mri_sound_types_20261122_samples\\telop_frames_review\\telop_06.png",
+      "narration": "検査前に、どんな音がするか知っておけます。",
+      "voice_seconds": 3.04,
+      "cut_seconds": 3.1333333333333333,
+      "start_seconds": 19.133333333333333
+    },
+    {
+      "cut": 7,
+      "source": "F:\\ANRYCAMPANY\\reel_assets\\mri_series\\mri_sound_types_20261122_samples\\01_opening_v3.png",
+      "source_sha256": "d1f82857c5c78c5ceb943881ab74282310867fdeb7f2cfb3221669337bbb3b2d",
+      "telop": "F:\\ANRYCAMPANY\\reel_assets\\mri_series\\mri_sound_types_20261122_samples\\telop_frames_review\\telop_07_v2.png",
+      "narration": "MRIの音は、撮影の種類によって変わります。",
+      "voice_seconds": 3.3706666666666667,
+      "cut_seconds": 3.466666666666667,
+      "start_seconds": 22.266666666666666
+    },
+    {
+      "cut": 8,
+      "source": "F:\\ANRYCAMPANY\\reel_assets\\mri_series\\mri_sound_types_20261122_samples\\08_save_background.png",
+      "source_sha256": "c3724addd9ae4a2cc49f52c7e521cfdd37dc8b6e2edf86a6f1ec72bc25c0ad29",
+      "telop": "F:\\ANRYCAMPANY\\reel_assets\\mri_series\\mri_sound_types_20261122_samples\\telop_frames_review\\telop_08.png",
+      "narration": "検査の前に見返せるよう、保存しておいてください。",
+      "voice_seconds": 3.4346666666666668,
+      "cut_seconds": 4.466666666666667,
+      "start_seconds": 25.733333333333334
+    }
+  ],
+  "video": "F:\\ANRYCAMPANY\\reel_assets\\mri_series\\mri_sound_types_20261122_samples\\video\\MRIの撮影中_どんな音がする_もち子さん1p15.mp4"
+}

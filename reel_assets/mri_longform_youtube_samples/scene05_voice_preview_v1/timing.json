@@ -1,0 +1,142 @@
+{
+  "sample_rate": 24000,
+  "total_samples": 1909152,
+  "gap_samples": 10800,
+  "sentences": [
+    {
+      "sentence": 1,
+      "text": "ここまで一般的なMRI検査の流れを紹介しましたが、実際の検査方法は、撮影する部位によって少しずつ異なります。",
+      "start_samples": 0,
+      "end_samples": 200960,
+      "start_sec": 0.0,
+      "end_sec": 8.373333333333333,
+      "duration_sec": 8.373333333333333
+    },
+    {
+      "sentence": 2,
+      "text": "代表的な3つの例を見てみましょう。",
+      "start_samples": 211760,
+      "end_samples": 268336,
+      "start_sec": 8.823333333333334,
+      "end_sec": 11.180666666666667,
+      "duration_sec": 2.3573333333333335
+    },
+    {
+      "sentence": 3,
+      "text": "まず、頭部MRIです。",
+      "start_samples": 279136,
+      "end_samples": 335712,
+      "start_sec": 11.630666666666666,
+      "end_sec": 13.988,
+      "duration_sec": 2.3573333333333335
+    },
+    {
+      "sentence": 4,
+      "text": "頭の周りに専用のコイルを設置して撮影します。",
+      "start_samples": 346512,
+      "end_samples": 426896,
+      "start_sec": 14.438,
+      "end_sec": 17.787333333333333,
+      "duration_sec": 3.3493333333333335
+    },
+    {
+      "sentence": 5,
+      "text": "頭が動くと画像に影響するため、検査中はできるだけ動かさないことが大切です。",
+      "start_samples": 437696,
+      "end_samples": 574656,
+      "start_sec": 18.237333333333332,
+      "end_sec": 23.944,
+      "duration_sec": 5.706666666666667
+    },
+    {
+      "sentence": 6,
+      "text": "次に、腹部や骨盤部のMRIです。",
+      "start_samples": 585456,
+      "end_samples": 657136,
+      "start_sec": 24.394,
+      "end_sec": 27.380666666666666,
+      "duration_sec": 2.986666666666667
+    },
+    {
+      "sentence": 7,
+      "text": "撮影する範囲に合わせてコイルを使用します。",
+      "start_samples": 667936,
+      "end_samples": 735776,
+      "start_sec": 27.830666666666666,
+      "end_sec": 30.657333333333334,
+      "duration_sec": 2.8266666666666667
+    },
+    {
+      "sentence": 8,
+      "text": "特に腹部の検査では、呼吸による動きが画像に影響するため、スタッフの合図に合わせて息を止めていただくことがあります。",
+      "start_samples": 746576,
+      "end_samples": 940624,
+      "start_sec": 31.107333333333333,
+      "end_sec": 39.19266666666667,
+      "duration_sec": 8.085333333333333
+    },
+    {
+      "sentence": 9,
+      "text": "息止めが必要な場合は、事前に説明がありますので、その案内に従ってください。",
+      "start_samples": 951424,
+      "end_samples": 1095552,
+      "start_sec": 39.64266666666666,
+      "end_sec": 45.648,
+      "duration_sec": 6.005333333333334
+    },
+    {
+      "sentence": 10,
+      "text": "最後に、脊椎MRIです。",
+      "start_samples": 1106352,
+      "end_samples": 1168048,
+      "start_sec": 46.098,
+      "end_sec": 48.66866666666667,
+      "duration_sec": 2.570666666666667
+    },
+    {
+      "sentence": 11,
+      "text": "脊椎とは、首から背中、腰につながる背骨のことです。",
+      "start_samples": 1178848,
+      "end_samples": 1284576,
+      "start_sec": 49.11866666666667,
+      "end_sec": 53.524,
+      "duration_sec": 4.405333333333333
+    },
+    {
+      "sentence": 12,
+      "text": "頸椎、胸椎、腰椎など、調べる場所に合わせて撮影位置を調整します。",
+      "start_samples": 1295376,
+      "end_samples": 1437968,
+      "start_sec": 53.974,
+      "end_sec": 59.915333333333336,
+      "duration_sec": 5.941333333333334
+    },
+    {
+      "sentence": 13,
+      "text": "検査中は、できるだけ楽な姿勢で、体を動かさないことが大切です。",
+      "start_samples": 1448768,
+      "end_samples": 1575744,
+      "start_sec": 60.36533333333333,
+      "end_sec": 65.656,
+      "duration_sec": 5.290666666666667
+    },
+    {
+      "sentence": 14,
+      "text": "このように、同じMRI検査でも、姿勢や使用する器具、息止めの有無などが異なります。",
+      "start_samples": 1586544,
+      "end_samples": 1742704,
+      "start_sec": 66.106,
+      "end_sec": 72.61266666666667,
+      "duration_sec": 6.506666666666667
+    },
+    {
+      "sentence": 15,
+      "text": "今回ご紹介したのは一般的な例ですので、実際には担当スタッフの説明に従ってください。",
+      "start_samples": 1753504,
+      "end_samples": 1909152,
+      "start_sec": 73.06266666666667,
+      "end_sec": 79.548,
+      "duration_sec": 6.485333333333333
+    }
+  ]
+}

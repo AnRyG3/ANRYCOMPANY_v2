@@ -1,0 +1,121 @@
+{
+  "speaker": "もち子さん",
+  "style": {
+    "name": "ノーマル",
+    "id": 20,
+    "type": "streaming_talk"
+  },
+  "speedScale": 1.15,
+  "additional_speed_change": false,
+  "duration_seconds": 45.733333333333334,
+  "bgm_db": -36,
+  "cuts": [
+    {
+      "cut": 1,
+      "source": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_followup_repeat_20261130_samples\\images\\cut_01.png",
+      "source_sha256": "e72404d92bf3d15d3ebb4d8d5b9671ca4bd48a5e1785bb503557b1d1ea7318c6",
+      "telop": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_followup_repeat_20261130_samples\\telop_frames_review\\telop_01.png",
+      "telop_sha256": "9cf94f7f79b577c0e90a1cad0549e50f0c483cc44f45c12e69ec8f40ca92131d",
+      "narration": "前回からの変化を見るためです。がんの経過観察のCTでは、前の画像と比べて、変化がないかを確かめます。",
+      "voice_seconds": 7.8613333333333335,
+      "cut_seconds": 7.866666666666666,
+      "start_seconds": 0
+    },
+    {
+      "cut": 2,
+      "source": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_followup_repeat_20261130_samples\\images\\cut_02.png",
+      "source_sha256": "90d1992f2d4e22394d10af105dc7c04b162007af46d3f0998a485282aba01542",
+      "telop": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_followup_repeat_20261130_samples\\telop_frames_review\\telop_02.png",
+      "telop_sha256": "0a86abf74c3c6bc8fe6215b72eebb0b712dcc1ce0f559ad407acb786cd02ae39",
+      "narration": "検査が続くと、被ばくのことも気になりますよね。",
+      "voice_seconds": 3.2,
+      "cut_seconds": 3.2,
+      "start_seconds": 7.866666666666666
+    },
+    {
+      "cut": 3,
+      "source": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_followup_repeat_20261130_samples\\images\\cut_03.png",
+      "source_sha256": "19d4dd07d5f88ee207b50e720cab8c9b325dd77d3cc10c354ac0217264051f6e",
+      "telop": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_followup_repeat_20261130_samples\\telop_frames_review\\telop_03.png",
+      "telop_sha256": "e3addd634a3dea1f28a9d5564dadf969ea7c8b1a197ea2649ab5b855a0d9d57c",
+      "narration": "CTは、体の中の様子を、輪切りの画像で調べる検査です。",
+      "voice_seconds": 4.768,
+      "cut_seconds": 4.8,
+      "start_seconds": 11.066666666666666
+    },
+    {
+      "cut": 4,
+      "source": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_followup_repeat_20261130_samples\\images\\cut_04.png",
+      "source_sha256": "f952a687bc1697e30e2e7ac21dc72543182092bc1c610712275e3680afecf6bd",
+      "telop": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_followup_repeat_20261130_samples\\telop_frames_review\\telop_04.png",
+      "telop_sha256": "0d4d24534888b884f14f0125778f76b238c7c9a2ccce19ccac349ab37a284195",
+      "narration": "時間を置いて撮った画像を並べると、前回からの変化を確かめやすくなります。",
+      "voice_seconds": 4.992,
+      "cut_seconds": 5.0,
+      "start_seconds": 15.866666666666667
+    },
+    {
+      "cut": 5,
+      "source": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_followup_repeat_20261130_samples\\images\\cut_05_clinic_v3.png",
+      "source_sha256": "814152c5a7f2bb835942df5d433346006aecdeda0c9f6177a848f81ddd512f51",
+      "telop": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_followup_repeat_20261130_samples\\telop_frames_review\\telop_05.png",
+      "telop_sha256": "f385740c5940f2bc184335e751b732b7a83f87514f1777111d33d5a898111281",
+      "narration": "撮る間隔や回数は、病気や状態によって、主治医が決めています。",
+      "voice_seconds": 4.736,
+      "cut_seconds": 4.766666666666667,
+      "start_seconds": 20.866666666666667
+    },
+    {
+      "cut": 6,
+      "source": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_followup_repeat_20261130_samples\\images\\cut_06_clinic_v4.png",
+      "source_sha256": "0e56650767a2e095152e98201b83f55e7fd12cfc61a285f043769c905e38c06b",
+      "telop": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_followup_repeat_20261130_samples\\telop_frames_review\\telop_06.png",
+      "telop_sha256": "b825d6cbcfd30a8582c57f5a441e7590dfbfa3b69f87c3c587c883986c47cae5",
+      "narration": "被ばくが気になるときは、その気持ちを主治医に伝えてください。",
+      "voice_seconds": 3.8826666666666667,
+      "cut_seconds": 3.9,
+      "start_seconds": 25.633333333333333
+    },
+    {
+      "cut": 7,
+      "source": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_followup_repeat_20261130_samples\\images\\cut_07_clinic_v4.png",
+      "source_sha256": "9232e33e6069d9b94bfed2b4576b1234a3d51ca557e17f36233e3e0297bb6c16",
+      "telop": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_followup_repeat_20261130_samples\\telop_frames_review\\telop_07.png",
+      "telop_sha256": "a75b8612f39cf8203ce486ebe03117ec4977852d5d1e6e9067f317cea10b9b91",
+      "narration": "検査の目的が分かると、次の検査への向き合い方が、少し変わります。",
+      "voice_seconds": 5.002666666666666,
+      "cut_seconds": 5.033333333333333,
+      "start_seconds": 29.53333333333333
+    },
+    {
+      "cut": 8,
+      "source": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_followup_repeat_20261130_samples\\images\\cut_08_clinic_v4.png",
+      "source_sha256": "c78ca4d376f71d0cb23e4a029f2964ed5574dbbad8af1f77e41ab428d07d3ef5",
+      "telop": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_followup_repeat_20261130_samples\\telop_frames_review\\telop_08.png",
+      "telop_sha256": "16b0bcc669f753a26a3aa6b3ff22e6876f9006c16bbf5262c93e911725dd0bee",
+      "narration": "診察では、こう聞いてみてください。今回のCTでは、前回と比べて何を確認しますか。",
+      "voice_seconds": 6.538666666666667,
+      "cut_seconds": 6.566666666666666,
+      "start_seconds": 34.56666666666666
+    },
+    {
+      "cut": 9,
+      "source": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_followup_repeat_20261130_samples\\images\\cut_09_clinic_v4.png",
+      "source_sha256": "cb36546055c97ba991265bf0e1fe22ada84b3bc72fdc5cab40ee149135dd3fa7",
+      "telop": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_followup_repeat_20261130_samples\\telop_frames_review\\telop_09.png",
+      "telop_sha256": "205e240b9cf761eefb472171eb553bda2017d4ab936241c40b23e85cb91f42d2",
+      "narration": "診察の前に見返せるよう、保存しておいてください。",
+      "voice_seconds": 3.5733333333333333,
+      "cut_seconds": 4.6,
+      "start_seconds": 41.13333333333333
+    }
+  ],
+  "video": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_followup_repeat_20261130_samples\\video\\経過観察のCT_なぜまた撮るの_もち子さん1p15.mp4",
+  "voice_gain_db": 4,
+  "verification": {
+    "all_nine_sources_and_telops_unchanged": true,
+    "full_decode_success": true,
+    "peak_dbfs": -2.7,
+    "auditory_review": "not available in this environment"
+  }
+}

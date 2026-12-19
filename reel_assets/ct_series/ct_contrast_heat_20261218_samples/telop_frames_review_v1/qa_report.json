@@ -1,0 +1,486 @@
+[
+  {
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_contrast_heat_20261218_samples\\sample_01_hook_v2_no_armboard.png",
+    "source_sha256": "d4924d4db43f08f11a62382322bc1b12fbdef68f56cdd258bf20bfac2ae19715",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_contrast_heat_20261218_samples\\telop_frames_review_v1\\telop_01.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "text": "造影剤の一時的な刺激で",
+    "characters": 11,
+    "lines": 1,
+    "position": "下中央",
+    "x_center": 540,
+    "y_center": 1400,
+    "font_px": 64,
+    "highlight": "造影剤",
+    "max_line_width_px": 704,
+    "box": [
+      144,
+      1342,
+      936,
+      1458
+    ],
+    "cut": 1,
+    "display_lines": [
+      "造影剤の一時的な刺激で"
+    ],
+    "face_hair_bounds": [
+      [
+        648.0,
+        805.8000000000001,
+        1080.0,
+        1266.8999999999999
+      ],
+      [
+        0.0,
+        191.0,
+        388.8,
+        682.84
+      ]
+    ],
+    "source_size": [
+      1051,
+      1496
+    ]
+  },
+  {
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_contrast_heat_20261218_samples\\image_02.png",
+    "source_sha256": "89abd1462635f240d51916d27f8ad7c7f5194f82dcf286e563481423bf3cc792",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_contrast_heat_20261218_samples\\telop_frames_review_v1\\telop_02.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "text": "急に熱く感じることも",
+    "characters": 10,
+    "lines": 1,
+    "position": "下中央",
+    "x_center": 540,
+    "y_center": 1400,
+    "font_px": 64,
+    "highlight": "",
+    "max_line_width_px": 640,
+    "box": [
+      176,
+      1342,
+      904,
+      1458
+    ],
+    "cut": 2,
+    "display_lines": [
+      "急に熱く感じることも"
+    ],
+    "face_hair_bounds": [
+      [
+        648.0,
+        798.0,
+        1080.0,
+        1316.3999999999999
+      ],
+      [
+        0.0,
+        150.0,
+        388.8,
+        668.4
+      ]
+    ],
+    "source_size": [
+      1024,
+      1536
+    ]
+  },
+  {
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_contrast_heat_20261218_samples\\image_03.png",
+    "source_sha256": "9219cf695a1f7284348354e8cc11947b6efb172555ae4ae155a678b8d31e9786",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_contrast_heat_20261218_samples\\telop_frames_review_v1\\telop_03.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "text": "造影剤が血管に入ると",
+    "characters": 10,
+    "lines": 1,
+    "position": "中央",
+    "x_center": 540,
+    "y_center": 960,
+    "font_px": 64,
+    "highlight": "造影剤",
+    "max_line_width_px": 640,
+    "box": [
+      176,
+      902,
+      904,
+      1018
+    ],
+    "cut": 3,
+    "display_lines": [
+      "造影剤が血管に入ると"
+    ],
+    "face_hair_bounds": [],
+    "source_size": [
+      1051,
+      1496
+    ]
+  },
+  {
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_contrast_heat_20261218_samples\\image_04.png",
+    "source_sha256": "566df0d1aa5430ab830f39a37ab2b3da2e7cb51ead6174f14b9e77607c835734",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_contrast_heat_20261218_samples\\telop_frames_review_v1\\telop_04.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "text": "感じ方は人それぞれ",
+    "characters": 9,
+    "lines": 1,
+    "position": "下中央",
+    "x_center": 540,
+    "y_center": 1400,
+    "font_px": 64,
+    "highlight": "",
+    "max_line_width_px": 576,
+    "box": [
+      208,
+      1342,
+      872,
+      1458
+    ],
+    "cut": 4,
+    "display_lines": [
+      "感じ方は人それぞれ"
+    ],
+    "face_hair_bounds": [
+      [
+        648.0,
+        798.0,
+        1080.0,
+        1284.0
+      ],
+      [
+        0.0,
+        150.0,
+        388.8,
+        668.4
+      ]
+    ],
+    "source_size": [
+      1024,
+      1536
+    ]
+  },
+  {
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_contrast_heat_20261218_samples\\image_05.png",
+    "source_sha256": "e84e53f2d5c50890808be029f67c417ec102163d8c9d8333c925aee8fe3f4cac",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_contrast_heat_20261218_samples\\telop_frames_review_v1\\telop_05.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "text": "股のあたりが温かくなることも",
+    "characters": 14,
+    "lines": 2,
+    "position": "下中央",
+    "x_center": 540,
+    "y_center": 1400,
+    "font_px": 64,
+    "highlight": "",
+    "max_line_width_px": 512,
+    "box": [
+      240,
+      1300,
+      840,
+      1500
+    ],
+    "cut": 5,
+    "display_lines": [
+      "股のあたりが",
+      "温かくなることも"
+    ],
+    "face_hair_bounds": [
+      [
+        648.0,
+        798.0,
+        1080.0,
+        1284.0
+      ],
+      [
+        0.0,
+        150.0,
+        388.8,
+        668.4
+      ]
+    ],
+    "source_size": [
+      1024,
+      1536
+    ]
+  },
+  {
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_contrast_heat_20261218_samples\\image_06.png",
+    "source_sha256": "1c19fb988ff12e0abe407eda5c1f14e005b452cfc6062563a895bdd853bc8cbe",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_contrast_heat_20261218_samples\\telop_frames_review_v1\\telop_06.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "text": "尿を漏らしたように感じることも",
+    "characters": 15,
+    "lines": 2,
+    "position": "下中央",
+    "x_center": 540,
+    "y_center": 1400,
+    "font_px": 64,
+    "highlight": "",
+    "max_line_width_px": 576,
+    "box": [
+      208,
+      1300,
+      872,
+      1500
+    ],
+    "cut": 6,
+    "display_lines": [
+      "尿を漏らしたように",
+      "感じることも"
+    ],
+    "face_hair_bounds": [
+      [
+        648.0,
+        798.0,
+        1080.0,
+        1284.0
+      ],
+      [
+        0.0,
+        150.0,
+        388.8,
+        668.4
+      ]
+    ],
+    "source_size": [
+      1024,
+      1536
+    ]
+  },
+  {
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_contrast_heat_20261218_samples\\image_07.png",
+    "source_sha256": "b2d1ee4d0e50d7dc4d7a46cc657c01e310d6db59e556d5389010f56fd9e0cf50",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_contrast_heat_20261218_samples\\telop_frames_review_v1\\telop_07.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "text": "多くは自然におさまる",
+    "characters": 10,
+    "lines": 1,
+    "position": "下中央",
+    "x_center": 540,
+    "y_center": 1400,
+    "font_px": 64,
+    "highlight": "",
+    "max_line_width_px": 640,
+    "box": [
+      176,
+      1342,
+      904,
+      1458
+    ],
+    "cut": 7,
+    "display_lines": [
+      "多くは自然におさまる"
+    ],
+    "face_hair_bounds": [
+      [
+        648.0,
+        798.0,
+        1080.0,
+        1316.3999999999999
+      ],
+      [
+        0.0,
+        150.0,
+        388.8,
+        668.4
+      ]
+    ],
+    "source_size": [
+      1024,
+      1536
+    ]
+  },
+  {
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_contrast_heat_20261218_samples\\image_08.png",
+    "source_sha256": "07eb78d20d859f79360dda53d36fda6ab0d3c26a184f64220446e4be85d23fa4",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_contrast_heat_20261218_samples\\telop_frames_review_v1\\telop_08.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "text": "気分が悪いときはすぐ伝えて",
+    "characters": 13,
+    "lines": 2,
+    "position": "下中央",
+    "x_center": 540,
+    "y_center": 1400,
+    "font_px": 64,
+    "highlight": "",
+    "max_line_width_px": 512,
+    "box": [
+      240,
+      1300,
+      840,
+      1500
+    ],
+    "cut": 8,
+    "display_lines": [
+      "気分が悪いときは",
+      "すぐ伝えて"
+    ],
+    "face_hair_bounds": [
+      [
+        648.0,
+        798.0,
+        1080.0,
+        1284.0
+      ],
+      [
+        0.0,
+        150.0,
+        388.8,
+        668.4
+      ]
+    ],
+    "source_size": [
+      1024,
+      1536
+    ]
+  },
+  {
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_contrast_heat_20261218_samples\\image_09.png",
+    "source_sha256": "fb63f1a49d92daf1a4f462b8b35a3aa78f611d06aa60e6c26fa4d601b03e901e",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_contrast_heat_20261218_samples\\telop_frames_review_v1\\telop_09.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "text": "気になる熱さも伝えて",
+    "characters": 10,
+    "lines": 1,
+    "position": "下中央",
+    "x_center": 540,
+    "y_center": 1400,
+    "font_px": 64,
+    "highlight": "熱さ",
+    "max_line_width_px": 640,
+    "box": [
+      176,
+      1342,
+      904,
+      1458
+    ],
+    "cut": 9,
+    "display_lines": [
+      "気になる熱さも伝えて"
+    ],
+    "face_hair_bounds": [
+      [
+        648.0,
+        798.0,
+        1080.0,
+        1284.0
+      ],
+      [
+        0.0,
+        150.0,
+        388.8,
+        668.4
+      ]
+    ],
+    "source_size": [
+      1024,
+      1536
+    ]
+  },
+  {
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_contrast_heat_20261218_samples\\image_10.png",
+    "source_sha256": "513ea5e052a0bc8333dea0783b12e9aad5234ed110ba88af7d101f51a06f1d24",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_contrast_heat_20261218_samples\\telop_frames_review_v1\\telop_10.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "text": "熱くなったらどう伝えればいいですか？",
+    "characters": 18,
+    "lines": 2,
+    "position": "下中央",
+    "x_center": 540,
+    "y_center": 1400,
+    "font_px": 64,
+    "highlight": "",
+    "max_line_width_px": 768,
+    "box": [
+      112,
+      1300,
+      968,
+      1500
+    ],
+    "cut": 10,
+    "display_lines": [
+      "熱くなったら",
+      "どう伝えればいいですか？"
+    ],
+    "face_hair_bounds": [
+      [
+        648.0,
+        798.0,
+        1080.0,
+        1284.0
+      ],
+      [
+        0.0,
+        150.0,
+        388.8,
+        668.4
+      ]
+    ],
+    "source_size": [
+      1024,
+      1536
+    ]
+  },
+  {
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_contrast_heat_20261218_samples\\image_11.png",
+    "source_sha256": "02958a1f8525d9855acaa964e756af247ed697ad894bdd14290d3f7f86f6173d",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_contrast_heat_20261218_samples\\telop_frames_review_v1\\telop_11.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "text": "検査前に見返すため保存",
+    "characters": 11,
+    "lines": 1,
+    "position": "中央",
+    "x_center": 540,
+    "y_center": 960,
+    "font_px": 64,
+    "highlight": "保存",
+    "max_line_width_px": 704,
+    "box": [
+      144,
+      902,
+      936,
+      1018
+    ],
+    "cut": 11,
+    "display_lines": [
+      "検査前に見返すため保存"
+    ],
+    "face_hair_bounds": [],
+    "source_size": [
+      1024,
+      1536
+    ]
+  }
+]

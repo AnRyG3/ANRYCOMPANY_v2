@@ -1,0 +1,78 @@
+12月14日 CT中の声 縦型画像確認セット
+01の確認用縦型フレームをユーザーが承認後、02〜09を内蔵image_genで制作。10は09と同一画像。
+全カットはネイティブ縦型構図。横長画像の上下余白・横長インセットなし。
+今回の画像承認前。テロップ、音声、動画は未作成。
+旧横長セットと旧テロップは本セットには使用しない。
+人物照合 PATIENT_F50_001 / RT_TECH_001、承認サンプルとの顔・髪型・年代を目視確認。
+服装基準 F:/ANRYCAMPANY/reel_assets/ct_series/ct_voice_reaches_20261214_samples/portrait_rebuild_v1/sample_01_portrait.png
+患者は承認サンプルと同じ淡い検査着上下と白い靴下、診療放射線技師は紺スクラブと白い靴。
+頭部支持と寝台・ガントリの軸は01・02・05・06・07で目視確認。
+04は採用画像のパネル形状を参照した表現。実機のマイク位置との照合は未実施。
+
+01_opening.png
+採用済み冒頭
+元画像 F:/ANRYCAMPANY/reel_assets/ct_series/ct_voice_reaches_20261214_samples/portrait_rebuild_v1/sample_01_portrait.png
+
+02_door_closed.png
+退室後
+元画像 C:/Users/maruk/.codex/generated_images/01a24a68-0722-7bd0-877f-e8d77ff801f3/exec-7161dfc7-b8ad-4aeb-8e28-4dcf61ca36f9.png
+
+03_control_room.png
+窓越しの操作室
+元画像 C:/Users/maruk/.codex/generated_images/01a24a68-0722-7bd0-877f-e8d77ff801f3/exec-5de99423-7614-44e5-8ba1-dedb110761a9.png
+
+04_audio_panel.png
+装置の音声部分
+元画像 C:/Users/maruk/.codex/generated_images/01a24a68-0722-7bd0-877f-e8d77ff801f3/exec-9b93a206-e8f4-4143-a769-40535484d953.png
+
+05_observation_monitor.png
+観察モニター。画面内の扉も閉じる
+元画像 C:/Users/maruk/.codex/generated_images/01a24a68-0722-7bd0-877f-e8d77ff801f3/exec-7f8f0339-b5e0-456f-a118-fecfa3cadd96.png
+
+06_listening.png
+装置音声の合図を聞く
+元画像 C:/Users/maruk/.codex/generated_images/01a24a68-0722-7bd0-877f-e8d77ff801f3/exec-59eee2fc-cbc0-4675-852f-492e3d94c8fc.png
+
+07_speaking.png
+仰向けのまま声をかける
+元画像 C:/Users/maruk/.codex/generated_images/01a24a68-0722-7bd0-877f-e8d77ff801f3/exec-0c66832d-fbe6-4cb1-b039-e7ee7684d329.png
+
+08_before_exam.png
+更衣室から出た受診者に声かけ
+元画像 C:/Users/maruk/.codex/generated_images/01a24a68-0722-7bd0-877f-e8d77ff801f3/exec-fc49d857-ee61-4853-bf02-8a9e214a60c5.png
+
+09_question.png
+受診者が質問
+元画像 C:/Users/maruk/.codex/generated_images/01a24a68-0722-7bd0-877f-e8d77ff801f3/exec-616f61fa-c1ed-4253-a137-4aa1ed4c3eec.png
+
+10_save_background.png
+09と同一画像。保存案内用
+元画像 C:/Users/maruk/.codex/generated_images/01a24a68-0722-7bd0-877f-e8d77ff801f3/exec-616f61fa-c1ed-4253-a137-4aa1ed4c3eec.png
+
+プロンプト
+pp02
+PATIENT_F50_001 and RT_TECH_001 identity lock. Same registered people from approved reference image, no new person or substitute face. Preserve exact faces, patient age52-58 short brown bob, staff age30 dark low ponytail, body types and clothes. Patient SAME light warm-gray short-sleeve examination top, matching pants, white socks. Staff SAME navy scrubs and white shoes. Patient occiput resting on same gray pillow, no head or neck lifting. SAME CT equipment design, scale, table/bore axial alignment and room. Native PORTRAIT9:16, full-bleed realistic clinical photograph, entire canvas filled by scene. No borders, blank panels, blur extensions, text, logos or extra people. EDIT approved image1: keep camera, patient, pillow, CT and table unchanged. Remove staff from left doorway, then close same tan door with narrow window and silver lever handle. Door at left now fully closed. Patient remains flat on pillow looking upward, do not turn or lift head toward door. No staff visible in examination room. The door is left side of gantry, preserve all scene geometry.
+
+pp03
+PATIENT_F50_001 and RT_TECH_001 identity lock. Same registered people from approved reference image, no new person or substitute face. Preserve exact faces, patient age52-58 short brown bob, staff age30 dark low ponytail, body types and clothes. Patient SAME light warm-gray short-sleeve examination top, matching pants, white socks. Staff SAME navy scrubs and white shoes. Patient occiput resting on same gray pillow, no head or neck lifting. SAME CT equipment design, scale, table/bore axial alignment and room. Native PORTRAIT9:16, full-bleed realistic clinical photograph, entire canvas filled by scene. No borders, blank panels, blur extensions, text, logos or extra people. Scene03, native vertical photo FROM CT exam room looking THROUGH rectangular observation window into control room. Staff alone seated at console behind glass, medium portrait includes head, shoulders, hands at keyboard and two monitors seen from back. Gray window frame, pale green clinical walls. Staff looks attentively toward exam room, relaxed straight spine, no twisting. Image1 approved portrait defines staff identity/clothing, image2 gives control room layout reference only. No patient or CT scanner in frame. Compose full portrait with staff upper-center, console lower half, window frame visible. Do not put horizontal scene into a tall blank background. Same staff, not a new face.
+
+pp04
+Native portrait9:16 full-bleed clinical equipment detail photograph. Use supplied approved CT image as exact equipment design reference. Show close-up of SAME small white rectangular audio module above bore with its SAME narrow black horizontal slot near lower edge. Preserve panel size proportions, seams and slot design exactly as reference. Include surrounding white gantry surface and curved bore rim in lower part so module is clearly integrated into CT gantry. Do not add grille holes or external wall intercom, buttons, microphone stalk, cables or new shapes. No patient or staff in frame. Natural clinical lighting consistent with approved image, native vertical composition fills whole canvas with equipment, no borders, no blank panels, no graphics, labels, text, logos or watermark.
+
+pp05
+PATIENT_F50_001 and RT_TECH_001 identity lock. Same registered people from approved reference image, no new person or substitute face. Preserve exact faces, patient age52-58 short brown bob, staff age30 dark low ponytail, body types and clothes. Patient SAME light warm-gray short-sleeve examination top, matching pants, white socks. Staff SAME navy scrubs and white shoes. Patient occiput resting on same gray pillow, no head or neck lifting. SAME CT equipment design, scale, table/bore axial alignment and room. Native PORTRAIT9:16, full-bleed realistic clinical photograph, entire canvas filled by scene. No borders, blank panels, blur extensions, text, logos or extra people. Scene05: portrait photo in control room showing staff monitoring patient via CCTV. Reference1 approved vertical CT frame defines equipment/patient geometry and reference2 landscape control room reference. Composition primarily ONE observation monitor in lower-middle foreground showing the reference1 patient lying correctly on aligned CT table, head supported on pillow, same gown/socks; on that CCTV view remove staff so patient alone, display proper normal CT proportions and correct axis. Show same technologist in left foreground from behind/three-quarter side, seated naturally and looking toward monitor, ponytail visible, navy scrubs. A small portion of observation window in background. Frame monitor fully inside portrait, screen image clear, avoid recursion (no monitors inside monitor image), no duplicated patients, no readable patient data, no labels or text. Neutral desk, natural keyboard/mouse, no unnatural hands, no dramatic expression.
+
+pp05fix
+RT_TECH_001 and PATIENT_F50_001 identity lock, same registered people, no changes to age, face, hair, body type or clothing. Local edit to supplied portrait photo ONLY INSIDE the CCTV monitor: close the tan door on LEFT side of displayed CT room image. Preserve same door design, silver horizontal lever and narrow window, now fully shut. Do not change any other part of monitor image: same patient, head/pillow contact, CT, table axis, proportions, same camera. Do not change any actual control room image outside monitor, staff pose, hands, keyboard, window or desk. Full-bleed native portrait9:16, no text.
+
+pp06
+PATIENT_F50_001 and RT_TECH_001 identity lock. Same registered people from approved reference image, no new person or substitute face. Preserve exact faces, patient age52-58 short brown bob, staff age30 dark low ponytail, body types and clothes. Patient SAME light warm-gray short-sleeve examination top, matching pants, white socks. Staff SAME navy scrubs and white shoes. Patient occiput resting on same gray pillow, no head or neck lifting. SAME CT equipment design, scale, table/bore axial alignment and room. Native PORTRAIT9:16, full-bleed realistic clinical photograph, entire canvas filled by scene. No borders, blank panels, blur extensions, text, logos or extra people. Scene06: use image1 approved patient/equipment identities and image2 door-closed scene. Native portrait camera composition closer from foot end of CT table, same axis. Show patient from head to knees, her head resting visibly on SAME gray pillow, neck and shoulders unchanged in natural supine posture. Patient quietly listening to prerecorded breath-hold instruction from CT device, lips closed gently, calm attentive face and gaze upward, no exaggerated breath holding. Arms resting by sides. CT gantry behind patient's head, same shape and scale, table longitudinal axis centered in bore. Closed tan door may appear left, no staff in examination room, no hand microphone, no voice waves, no diagrams or labels. Fill portrait with actual scene, keep accurate anatomy and no head lifting.
+
+pp07
+PATIENT_F50_001 and RT_TECH_001 identity lock. Same registered people from approved reference image, no new person or substitute face. Preserve exact faces, patient age52-58 short brown bob, staff age30 dark low ponytail, body types and clothes. Patient SAME light warm-gray short-sleeve examination top, matching pants, white socks. Staff SAME navy scrubs and white shoes. Patient occiput resting on same gray pillow, no head or neck lifting. SAME CT equipment design, scale, table/bore axial alignment and room. Native PORTRAIT9:16, full-bleed realistic clinical photograph, entire canvas filled by scene. No borders, blank panels, blur extensions, text, logos or extra people. EDIT reference1 (scene06) for scene07. Preserve EXACT same camera angle, patient identity, pillow contact, neck position, body pose, gown, pants, hands, table, CT scale and axis, room and closed door. Change ONLY patient's lips to slightly open as she speaks calmly to staff via built-in microphone. Small natural speaking mouth, expression mildly concerned but composed, no pain grimace, no shouting, no head turning/lifting, no raised body. She remains fully lying on same pillow. No staff in exam room, no handheld device, no speech bubbles or graphics. Native full-bleed portrait9:16.
+
+pp08
+PATIENT_F50_001 and RT_TECH_001 identity lock. Same registered people from approved reference image, no new person or substitute face. Preserve exact faces, patient age52-58 short brown bob, staff age30 dark low ponytail, body types and clothes. Patient SAME light warm-gray short-sleeve examination top, matching pants, white socks. Staff SAME navy scrubs and white shoes. Patient occiput resting on same gray pillow, no head or neck lifting. SAME CT equipment design, scale, table/bore axial alignment and room. Native PORTRAIT9:16, full-bleed realistic clinical photograph, entire canvas filled by scene. No borders, blank panels, blur extensions, text, logos or extra people. Scene08 BEFORE examination. Patient has just stepped out of changing cubicle, standing beside pale curtain at left. Registered technologist stands on right and gently addresses patient with small open-hand gesture at waist level. Patient listens attentively, mild neutral expression. Both people same exact faces as portrait approved image1; image2 is patient's registered face reference only (ignore private clothes). Patient wears EXACT SAME examination outfit as image1, simple pale warm-gray short-sleeve V-neck top and matching pants, no cardigan, no additional layers or jewelry. Medium two-person portrait framed head to upper thighs with both people filling vertical frame, no visible feet. Bodies comfortably turned toward each other, feet/hips/shoulders aligned naturally, no twisted necks or crossed limbs. Preparation room with pale green walls and pale curtain, no CT visible. Natural soft clinical light, no extra people, no readable names. Native vertical9:16, full scene throughout canvas, no horizontal inset.
+
+pp09
+PATIENT_F50_001 and RT_TECH_001 identity lock. Same registered people from approved reference image, no new person or substitute face. Preserve exact faces, patient age52-58 short brown bob, staff age30 dark low ponytail, body types and clothes. Patient SAME light warm-gray short-sleeve examination top, matching pants, white socks. Staff SAME navy scrubs and white shoes. Patient occiput resting on same gray pillow, no head or neck lifting. SAME CT equipment design, scale, table/bore axial alignment and room. Native PORTRAIT9:16, full-bleed realistic clinical photograph, entire canvas filled by scene. No borders, blank panels, blur extensions, text, logos or extra people. EDIT supplied scene08 as next scene09. Preserve same two registered people, EXACT same clothing including patient neckline and staff V neck, curtain, room, positions and camera portrait framing. Patient left now asks a question: lips gently parted mid-sentence, curious calm expression looking at technologist, one small natural open hand gesture near her waist. Staff right now LISTENS, closed mouth with reassuring slight smile, hands relaxed naturally together near waist or at sides, no explanatory extended arms. Natural anatomy, shoulders and hips aligned, no dramatic distress. Slightly closer composition from head to hips, both faces well inside portrait. No added speech bubbles, text or labels. Native vertical9:16 full-bleed. Keep clothing and faces exactly as source.

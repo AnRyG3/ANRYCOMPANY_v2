@@ -1,0 +1,310 @@
+[
+  {
+    "cut": 1,
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\mri_series\\mri_buzzer_remake_20261130_samples\\cut01_handover_sample.png",
+    "source_sha256": "c4831bd1bbe239f435dc9d917225a4979cd0704f6277bfc1d2931da461f1920d",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\mri_series\\mri_buzzer_remake_20261130_samples\\telop_frames_review\\telop_01.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "text": "MRIのブザー、いつ押す？",
+    "characters": 13,
+    "lines": 1,
+    "position": "中央",
+    "x_center": 540,
+    "y_center": 960,
+    "font_px": 64,
+    "highlight": "ブザー",
+    "max_line_width_px": 758,
+    "box": [
+      117,
+      902,
+      963,
+      1018
+    ],
+    "head_bounds": []
+  },
+  {
+    "cut": 2,
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\mri_series\\mri_buzzer_remake_20261130_samples\\cut02_image_v1.png",
+    "source_sha256": "83ab7f04daf803eccc94984bdc9cbb64345773b6d2b370d2008d41677519c3e0",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\mri_series\\mri_buzzer_remake_20261130_samples\\telop_frames_review\\telop_02.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "text": "迷うこともあります",
+    "characters": 9,
+    "lines": 1,
+    "position": "中央",
+    "x_center": 540,
+    "y_center": 960,
+    "font_px": 64,
+    "highlight": "",
+    "max_line_width_px": 576,
+    "box": [
+      208,
+      902,
+      872,
+      1018
+    ],
+    "head_bounds": [
+      [
+        270,
+        420,
+        580,
+        780
+      ]
+    ]
+  },
+  {
+    "cut": 3,
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\mri_series\\mri_buzzer_remake_20261130_samples\\cut03_position_sample_v2.png",
+    "source_sha256": "031e4006b53e90ee0061302bdd066cec65b2ff14bffd07f22dfb92facad4d102",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\mri_series\\mri_buzzer_remake_20261130_samples\\telop_frames_review\\telop_03.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "text": "検査中は動かずに",
+    "characters": 8,
+    "lines": 1,
+    "position": "上中央",
+    "x_center": 540,
+    "y_center": 460,
+    "font_px": 64,
+    "highlight": "",
+    "max_line_width_px": 512,
+    "box": [
+      240,
+      402,
+      840,
+      518
+    ],
+    "head_bounds": [
+      [
+        760,
+        900,
+        1040,
+        1160
+      ]
+    ]
+  },
+  {
+    "cut": 4,
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\mri_series\\mri_buzzer_remake_20261130_samples\\cut04_image_v1.png",
+    "source_sha256": "da4f618532794f31882b244eca9b781f54ae51f605506a6728f0c90a2e45cbc3",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\mri_series\\mri_buzzer_remake_20261130_samples\\telop_frames_review\\telop_04.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "text": "気分が悪いときは合図を",
+    "characters": 11,
+    "lines": 1,
+    "position": "上中央",
+    "x_center": 540,
+    "y_center": 460,
+    "font_px": 64,
+    "highlight": "合図",
+    "max_line_width_px": 704,
+    "box": [
+      144,
+      402,
+      936,
+      518
+    ],
+    "head_bounds": [
+      [
+        600,
+        570,
+        1050,
+        1040
+      ]
+    ]
+  },
+  {
+    "cut": 5,
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\mri_series\\mri_buzzer_remake_20261130_samples\\cut05_image_v1.png",
+    "source_sha256": "182341f057e49d4979f7a6475b2b9fbea1bd440f42e20e1e01e3bdcde8509f3a",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\mri_series\\mri_buzzer_remake_20261130_samples\\telop_frames_review\\telop_05.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "text": "続けるのがつらいときも",
+    "characters": 11,
+    "lines": 1,
+    "position": "中央",
+    "x_center": 540,
+    "y_center": 960,
+    "font_px": 64,
+    "highlight": "",
+    "max_line_width_px": 704,
+    "box": [
+      144,
+      902,
+      936,
+      1018
+    ],
+    "head_bounds": []
+  },
+  {
+    "cut": 6,
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\mri_series\\mri_buzzer_remake_20261130_samples\\cut06_image_v1.png",
+    "source_sha256": "2f51f2eddd138e1195b8a9e3f363ddda0eac22528be8029709eb62969f69879f",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\mri_series\\mri_buzzer_remake_20261130_samples\\telop_frames_review\\telop_06.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "text": "マイクで話せる施設も",
+    "characters": 10,
+    "lines": 1,
+    "position": "上中央",
+    "x_center": 540,
+    "y_center": 460,
+    "font_px": 64,
+    "highlight": "マイク",
+    "max_line_width_px": 640,
+    "box": [
+      176,
+      402,
+      904,
+      518
+    ],
+    "head_bounds": [
+      [
+        260,
+        680,
+        710,
+        1130
+      ]
+    ]
+  },
+  {
+    "cut": 7,
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\mri_series\\mri_buzzer_remake_20261130_samples\\cut07_image_v1.png",
+    "source_sha256": "67415433267dc949c0b453d86ee2b3a2dd1de5d8cf823e0ed4b0ccad7fbffd8b",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\mri_series\\mri_buzzer_remake_20261130_samples\\telop_frames_review\\telop_07.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "text": "使い方は当日の説明で",
+    "characters": 10,
+    "lines": 1,
+    "position": "中央",
+    "x_center": 540,
+    "y_center": 960,
+    "font_px": 64,
+    "highlight": "",
+    "max_line_width_px": 640,
+    "box": [
+      176,
+      902,
+      904,
+      1018
+    ],
+    "head_bounds": [
+      [
+        120,
+        320,
+        420,
+        660
+      ],
+      [
+        670,
+        320,
+        1030,
+        660
+      ]
+    ]
+  },
+  {
+    "cut": 8,
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\mri_series\\mri_buzzer_remake_20261130_samples\\cut08_image_v1.png",
+    "source_sha256": "a74752d471124229522f03b326f804c4dda35ba99c551fb9ffa89c6d53f57af9",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\mri_series\\mri_buzzer_remake_20261130_samples\\telop_frames_review\\telop_08.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "text": "迷ったら、早めに合図を",
+    "characters": 11,
+    "lines": 1,
+    "position": "下中央",
+    "x_center": 540,
+    "y_center": 1400,
+    "font_px": 64,
+    "highlight": "合図",
+    "max_line_width_px": 704,
+    "box": [
+      144,
+      1342,
+      936,
+      1458
+    ],
+    "head_bounds": [
+      [
+        190,
+        480,
+        610,
+        925
+      ]
+    ]
+  },
+  {
+    "cut": 9,
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\mri_series\\mri_buzzer_remake_20261130_samples\\cut09_image_v1.png",
+    "source_sha256": "a7845cab40b26255db0738892b6837869aee11659059a23878b7deaa260dd67b",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\mri_series\\mri_buzzer_remake_20261130_samples\\telop_frames_review\\telop_09.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "text": "つらいときもブザーで合図",
+    "characters": 12,
+    "lines": 1,
+    "position": "中央",
+    "x_center": 540,
+    "y_center": 960,
+    "font_px": 64,
+    "highlight": "ブザー",
+    "max_line_width_px": 768,
+    "box": [
+      112,
+      902,
+      968,
+      1018
+    ],
+    "head_bounds": []
+  },
+  {
+    "cut": 10,
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\mri_series\\mri_buzzer_remake_20261130_samples\\cut10_image_v1.png",
+    "source_sha256": "4036ab55f72bee3c565c6144b8124c020ca662aaa6779890adcb0b799a1bdaf4",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\mri_series\\mri_buzzer_remake_20261130_samples\\telop_frames_review\\telop_10.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "text": "検査前に見返せるよう保存",
+    "characters": 12,
+    "lines": 1,
+    "position": "中央",
+    "x_center": 540,
+    "y_center": 960,
+    "font_px": 64,
+    "highlight": "保存",
+    "max_line_width_px": 768,
+    "box": [
+      112,
+      902,
+      968,
+      1018
+    ],
+    "head_bounds": []
+  }
+]

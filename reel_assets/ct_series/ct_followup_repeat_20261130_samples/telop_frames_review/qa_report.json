@@ -1,0 +1,227 @@
+[
+  {
+    "cut": 1,
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_followup_repeat_20261130_samples\\images\\cut_01.png",
+    "source_sha256": "e72404d92bf3d15d3ebb4d8d5b9671ca4bd48a5e1785bb503557b1d1ea7318c6",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_followup_repeat_20261130_samples\\telop_frames_review\\telop_01.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "text": "がんの経過観察でまたCT？",
+    "characters": 13,
+    "lines": 2,
+    "position": "中央",
+    "x_center": 540,
+    "y_center": 960,
+    "font_px": 64,
+    "highlight": "",
+    "max_line_width_px": 512,
+    "box": [
+      240,
+      860,
+      840,
+      1060
+    ]
+  },
+  {
+    "cut": 2,
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_followup_repeat_20261130_samples\\images\\cut_02.png",
+    "source_sha256": "90d1992f2d4e22394d10af105dc7c04b162007af46d3f0998a485282aba01542",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_followup_repeat_20261130_samples\\telop_frames_review\\telop_02.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "text": "被ばくが気になるときも",
+    "characters": 11,
+    "lines": 1,
+    "position": "下中央",
+    "x_center": 540,
+    "y_center": 1400,
+    "font_px": 64,
+    "highlight": "",
+    "max_line_width_px": 704,
+    "box": [
+      144,
+      1342,
+      936,
+      1458
+    ]
+  },
+  {
+    "cut": 3,
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_followup_repeat_20261130_samples\\images\\cut_03.png",
+    "source_sha256": "19d4dd07d5f88ee207b50e720cab8c9b325dd77d3cc10c354ac0217264051f6e",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_followup_repeat_20261130_samples\\telop_frames_review\\telop_03.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "text": "体の断面を画像にする検査",
+    "characters": 12,
+    "lines": 1,
+    "position": "中央",
+    "x_center": 540,
+    "y_center": 960,
+    "font_px": 64,
+    "highlight": "断面",
+    "max_line_width_px": 768,
+    "box": [
+      112,
+      902,
+      968,
+      1018
+    ]
+  },
+  {
+    "cut": 4,
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_followup_repeat_20261130_samples\\images\\cut_04.png",
+    "source_sha256": "f952a687bc1697e30e2e7ac21dc72543182092bc1c610712275e3680afecf6bd",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_followup_repeat_20261130_samples\\telop_frames_review\\telop_04.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "text": "前回からの変化を確認",
+    "characters": 10,
+    "lines": 1,
+    "position": "中央",
+    "x_center": 540,
+    "y_center": 960,
+    "font_px": 64,
+    "highlight": "変化",
+    "max_line_width_px": 640,
+    "box": [
+      176,
+      902,
+      904,
+      1018
+    ]
+  },
+  {
+    "cut": 5,
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_followup_repeat_20261130_samples\\images\\cut_05_clinic_v3.png",
+    "source_sha256": "814152c5a7f2bb835942df5d433346006aecdeda0c9f6177a848f81ddd512f51",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_followup_repeat_20261130_samples\\telop_frames_review\\telop_05.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "text": "検査の間隔は人それぞれ",
+    "characters": 11,
+    "lines": 1,
+    "position": "上中央",
+    "x_center": 540,
+    "y_center": 460,
+    "font_px": 64,
+    "highlight": "間隔",
+    "max_line_width_px": 704,
+    "box": [
+      144,
+      402,
+      936,
+      518
+    ]
+  },
+  {
+    "cut": 6,
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_followup_repeat_20261130_samples\\images\\cut_06_clinic_v4.png",
+    "source_sha256": "0e56650767a2e095152e98201b83f55e7fd12cfc61a285f043769c905e38c06b",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_followup_repeat_20261130_samples\\telop_frames_review\\telop_06.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "text": "気がかりは主治医へ",
+    "characters": 9,
+    "lines": 1,
+    "position": "上中央",
+    "x_center": 540,
+    "y_center": 460,
+    "font_px": 64,
+    "highlight": "主治医",
+    "max_line_width_px": 576,
+    "box": [
+      208,
+      402,
+      872,
+      518
+    ]
+  },
+  {
+    "cut": 7,
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_followup_repeat_20261130_samples\\images\\cut_07_clinic_v4.png",
+    "source_sha256": "9232e33e6069d9b94bfed2b4576b1234a3d51ca557e17f36233e3e0297bb6c16",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_followup_repeat_20261130_samples\\telop_frames_review\\telop_07.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "text": "目的は主治医に聞けます",
+    "characters": 11,
+    "lines": 1,
+    "position": "上中央",
+    "x_center": 540,
+    "y_center": 460,
+    "font_px": 64,
+    "highlight": "目的",
+    "max_line_width_px": 704,
+    "box": [
+      144,
+      402,
+      936,
+      518
+    ]
+  },
+  {
+    "cut": 8,
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_followup_repeat_20261130_samples\\images\\cut_08_clinic_v4.png",
+    "source_sha256": "c78ca4d376f71d0cb23e4a029f2964ed5574dbbad8af1f77e41ab428d07d3ef5",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_followup_repeat_20261130_samples\\telop_frames_review\\telop_08.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "text": "前回と比べて何を確認？",
+    "characters": 11,
+    "lines": 1,
+    "position": "上中央",
+    "x_center": 540,
+    "y_center": 460,
+    "font_px": 64,
+    "highlight": "",
+    "max_line_width_px": 704,
+    "box": [
+      144,
+      402,
+      936,
+      518
+    ]
+  },
+  {
+    "cut": 9,
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_followup_repeat_20261130_samples\\images\\cut_09_clinic_v4.png",
+    "source_sha256": "cb36546055c97ba991265bf0e1fe22ada84b3bc72fdc5cab40ee149135dd3fa7",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_followup_repeat_20261130_samples\\telop_frames_review\\telop_09.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "text": "診察前に見返すため保存",
+    "characters": 11,
+    "lines": 1,
+    "position": "中央",
+    "x_center": 540,
+    "y_center": 960,
+    "font_px": 64,
+    "highlight": "保存",
+    "max_line_width_px": 704,
+    "box": [
+      144,
+      902,
+      936,
+      1018
+    ]
+  }
+]

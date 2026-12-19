@@ -1,0 +1,377 @@
+[
+  {
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_underwear_clasp_20261213_samples\\01_hook_back_clasp_v3.png",
+    "source_sha256": "250392ed7a695ecefaa1da9580fa400c1b7a903a87f05cead12a9710c981a5cc",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_underwear_clasp_20261213_samples\\telop_frames_review_v1\\telop_01.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "text": "腹部CT金具付きの下着で来たら？",
+    "characters": 16,
+    "lines": 2,
+    "position": "下中央",
+    "x_center": 540,
+    "y_center": 1400,
+    "font_px": 64,
+    "highlight": "腹部CT",
+    "max_line_width_px": 768,
+    "box": [
+      112,
+      1300,
+      968,
+      1500
+    ],
+    "cut": "01",
+    "display_lines": [
+      "腹部CT",
+      "金具付きの下着で来たら？"
+    ],
+    "head_bounds": [
+      [
+        216.0,
+        326.23,
+        766.8,
+        997.88
+      ]
+    ],
+    "source_size": [
+      941,
+      1672
+    ]
+  },
+  {
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_underwear_clasp_20261213_samples\\02_back_clasp_detail_v3.png",
+    "source_sha256": "7ba10f98b146e0df4bb16f8a436c1c1f6f4021b4526a7671efde2479772a7789",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_underwear_clasp_20261213_samples\\telop_frames_review_v1\\telop_02.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "text": "来てから気づいても",
+    "characters": 9,
+    "lines": 1,
+    "position": "中央",
+    "x_center": 540,
+    "y_center": 960,
+    "font_px": 64,
+    "highlight": "",
+    "max_line_width_px": 576,
+    "box": [
+      208,
+      902,
+      872,
+      1018
+    ],
+    "cut": "02",
+    "display_lines": [
+      "来てから気づいても"
+    ],
+    "head_bounds": [
+      [
+        0.0,
+        0.0,
+        734.4000000000001,
+        537.32
+      ]
+    ],
+    "source_size": [
+      941,
+      1672
+    ]
+  },
+  {
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_underwear_clasp_20261213_samples\\03_ct_room_windowless_v2.png",
+    "source_sha256": "d6901a9095b69828697fcb4d53ef0ffa2171f0bcb10bcfe32c3f6d65ff702acd",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_underwear_clasp_20261213_samples\\telop_frames_review_v1\\telop_03.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "text": "撮影範囲の金具が画像に影響することも",
+    "characters": 18,
+    "lines": 2,
+    "position": "中央",
+    "x_center": 540,
+    "y_center": 960,
+    "font_px": 64,
+    "highlight": "金具",
+    "max_line_width_px": 640,
+    "box": [
+      176,
+      860,
+      904,
+      1060
+    ],
+    "cut": "03",
+    "display_lines": [
+      "撮影範囲の金具が",
+      "画像に影響することも"
+    ],
+    "head_bounds": [],
+    "source_size": [
+      940,
+      1672
+    ]
+  },
+  {
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_underwear_clasp_20261213_samples\\04_ct_entrance_ctsize_v6.png",
+    "source_sha256": "2ffa27aa3922ccd9badcf5cb531389ac8c54cf3704e31e9c97ae6982dcb577f2",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_underwear_clasp_20261213_samples\\telop_frames_review_v1\\telop_04.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "text": "外せる金属は案内に沿って",
+    "characters": 12,
+    "lines": 1,
+    "position": "下中央",
+    "x_center": 540,
+    "y_center": 1400,
+    "font_px": 64,
+    "highlight": "",
+    "max_line_width_px": 768,
+    "box": [
+      112,
+      1342,
+      968,
+      1458
+    ],
+    "cut": "04",
+    "display_lines": [
+      "外せる金属は案内に沿って"
+    ],
+    "head_bounds": [
+      [
+        75.60000000000001,
+        614.76,
+        496.8,
+        1190.16
+      ]
+    ],
+    "source_size": [
+      941,
+      1671
+    ]
+  },
+  {
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_underwear_clasp_20261213_samples\\05_gown.png",
+    "source_sha256": "0582d0506990575d8ffe8ca8356a359121c06fb1d1f1c1be679a40fa67d49a0e",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_underwear_clasp_20261213_samples\\telop_frames_review_v1\\telop_05.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "text": "必要に応じて検査着へ",
+    "characters": 10,
+    "lines": 1,
+    "position": "中央",
+    "x_center": 540,
+    "y_center": 960,
+    "font_px": 64,
+    "highlight": "検査着",
+    "max_line_width_px": 640,
+    "box": [
+      176,
+      902,
+      904,
+      1018
+    ],
+    "cut": "05",
+    "display_lines": [
+      "必要に応じて検査着へ"
+    ],
+    "head_bounds": [],
+    "source_size": [
+      941,
+      1672
+    ]
+  },
+  {
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_underwear_clasp_20261213_samples\\06_changing_room.png",
+    "source_sha256": "17d7fc46b1e30f3fe70082529052edef357b10f2cc1bce727cd539359d43bc7c",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_underwear_clasp_20261213_samples\\telop_frames_review_v1\\telop_06.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "text": "下着の扱いもその場で確認",
+    "characters": 12,
+    "lines": 1,
+    "position": "下中央",
+    "x_center": 540,
+    "y_center": 1400,
+    "font_px": 64,
+    "highlight": "",
+    "max_line_width_px": 768,
+    "box": [
+      112,
+      1342,
+      968,
+      1458
+    ],
+    "cut": "06",
+    "display_lines": [
+      "下着の扱いもその場で確認"
+    ],
+    "head_bounds": [
+      [
+        216.0,
+        461.32,
+        604.8000000000001,
+        1075.0800000000002
+      ]
+    ],
+    "source_size": [
+      941,
+      1671
+    ]
+  },
+  {
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_underwear_clasp_20261213_samples\\07_home_clothes.png",
+    "source_sha256": "17dca1e50674e6673dee3159bc4186be840117f156ab3a5567eaf2587c1c5414",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_underwear_clasp_20261213_samples\\telop_frames_review_v1\\telop_07.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "text": "金属のない服を勧める施設も",
+    "characters": 13,
+    "lines": 2,
+    "position": "中央",
+    "x_center": 540,
+    "y_center": 960,
+    "font_px": 64,
+    "highlight": "",
+    "max_line_width_px": 448,
+    "box": [
+      272,
+      860,
+      808,
+      1060
+    ],
+    "cut": "07",
+    "display_lines": [
+      "金属のない服を",
+      "勧める施設も"
+    ],
+    "head_bounds": [],
+    "source_size": [
+      941,
+      1672
+    ]
+  },
+  {
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_underwear_clasp_20261213_samples\\08_appointment.png",
+    "source_sha256": "8b40fa32606ab028b8f3921676cb0d5f7f7d2bcd243d93668e0a4b9f7d62d747",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_underwear_clasp_20261213_samples\\telop_frames_review_v1\\telop_08.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "text": "予約票の服装案内を確認",
+    "characters": 11,
+    "lines": 1,
+    "position": "下中央",
+    "x_center": 540,
+    "y_center": 1400,
+    "font_px": 64,
+    "highlight": "予約票",
+    "max_line_width_px": 704,
+    "box": [
+      144,
+      1342,
+      936,
+      1458
+    ],
+    "cut": "08",
+    "display_lines": [
+      "予約票の服装案内を確認"
+    ],
+    "head_bounds": [
+      [
+        32.4,
+        422.18,
+        1036.8,
+        1228.16
+      ]
+    ],
+    "source_size": [
+      941,
+      1672
+    ]
+  },
+  {
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_underwear_clasp_20261213_samples\\09_reassurance.png",
+    "source_sha256": "a86f17c1331c5f17802a27676524c463b13b9684d035e0dcdcc4d750b4d222d3",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_underwear_clasp_20261213_samples\\telop_frames_review_v1\\telop_09.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "text": "迷ったらスタッフに確認",
+    "characters": 11,
+    "lines": 1,
+    "position": "下中央",
+    "x_center": 540,
+    "y_center": 1400,
+    "font_px": 64,
+    "highlight": "スタッフ",
+    "max_line_width_px": 704,
+    "box": [
+      144,
+      1342,
+      936,
+      1458
+    ],
+    "cut": "09",
+    "display_lines": [
+      "迷ったらスタッフに確認"
+    ],
+    "head_bounds": [
+      [
+        216.0,
+        383.8,
+        745.1999999999999,
+        1036.26
+      ]
+    ],
+    "source_size": [
+      941,
+      1672
+    ]
+  },
+  {
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_underwear_clasp_20261213_samples\\10_save.png",
+    "source_sha256": "a768981853c8d965ca9a4aab4f27f757c428fee80ed890fd99c7155fd31e0ff7",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_underwear_clasp_20261213_samples\\telop_frames_review_v1\\telop_10.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "text": "CT前に見返せるよう保存",
+    "characters": 12,
+    "lines": 1,
+    "position": "中央",
+    "x_center": 540,
+    "y_center": 960,
+    "font_px": 64,
+    "highlight": "保存",
+    "max_line_width_px": 722,
+    "box": [
+      135,
+      902,
+      945,
+      1018
+    ],
+    "cut": "10",
+    "display_lines": [
+      "CT前に見返せるよう保存"
+    ],
+    "head_bounds": [],
+    "source_size": [
+      941,
+      1672
+    ]
+  }
+]

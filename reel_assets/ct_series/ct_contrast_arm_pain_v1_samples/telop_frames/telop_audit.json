@@ -1,0 +1,167 @@
+[
+  {
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_contrast_arm_pain_v1_samples\\image_review_20261115_v2\\01.png",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_contrast_arm_pain_v1_samples\\telop_frames\\01_telop.png",
+    "text": "造影CT中、腕が痛い？すぐ伝えて",
+    "characters": 16,
+    "lines": 2,
+    "position": "上中央",
+    "x_center": 540,
+    "y_center": 430,
+    "font_px": 64,
+    "size": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_contrast_arm_pain_v1_samples\\image_review_20261115_v2\\02.png",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_contrast_arm_pain_v1_samples\\telop_frames\\02_telop.png",
+    "text": "声が出しにくいですよね",
+    "characters": 11,
+    "lines": 1,
+    "position": "上中央",
+    "x_center": 540,
+    "y_center": 430,
+    "font_px": 64,
+    "size": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_contrast_arm_pain_v1_samples\\image_review_20261115_v2\\03.png",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_contrast_arm_pain_v1_samples\\telop_frames\\03_telop.png",
+    "text": "造影剤は腕から入ります",
+    "characters": 11,
+    "lines": 1,
+    "position": "中央",
+    "x_center": 540,
+    "y_center": 960,
+    "font_px": 64,
+    "size": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_contrast_arm_pain_v1_samples\\image_review_20261115_v2\\04.png",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_contrast_arm_pain_v1_samples\\telop_frames\\04_telop.png",
+    "text": "スタッフも腕を確認",
+    "characters": 9,
+    "lines": 1,
+    "position": "上中央",
+    "x_center": 540,
+    "y_center": 430,
+    "font_px": 64,
+    "size": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_contrast_arm_pain_v1_samples\\image_review_20261115_v2\\05.png",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_contrast_arm_pain_v1_samples\\telop_frames\\05_telop.png",
+    "text": "痛みは本人にしか分かりません",
+    "characters": 14,
+    "lines": 2,
+    "position": "中央",
+    "x_center": 540,
+    "y_center": 960,
+    "font_px": 64,
+    "size": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_contrast_arm_pain_v1_samples\\image_review_20261115_v2\\06.png",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_contrast_arm_pain_v1_samples\\telop_frames\\06_telop.png",
+    "text": "注入中の痛みも伝えてください",
+    "characters": 14,
+    "lines": 2,
+    "position": "上中央",
+    "x_center": 540,
+    "y_center": 430,
+    "font_px": 64,
+    "size": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_contrast_arm_pain_v1_samples\\image_review_20261115_v2\\07.png",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_contrast_arm_pain_v1_samples\\telop_frames\\07_telop.png",
+    "text": "早めに伝えると確認できます",
+    "characters": 13,
+    "lines": 2,
+    "position": "上中央",
+    "x_center": 540,
+    "y_center": 430,
+    "font_px": 64,
+    "size": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_contrast_arm_pain_v1_samples\\image_review_20261115_v2\\08.png",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_contrast_arm_pain_v1_samples\\telop_frames\\08_telop.png",
+    "text": "原因は自分で考えなくて大丈夫",
+    "characters": 14,
+    "lines": 2,
+    "position": "上中央",
+    "x_center": 540,
+    "y_center": 430,
+    "font_px": 64,
+    "size": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_contrast_arm_pain_v1_samples\\image_review_20261115_v2\\09.png",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_contrast_arm_pain_v1_samples\\telop_frames\\09_telop.png",
+    "text": "近くのスタッフへそのまま伝えて",
+    "characters": 15,
+    "lines": 2,
+    "position": "上中央",
+    "x_center": 540,
+    "y_center": 430,
+    "font_px": 64,
+    "size": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_contrast_arm_pain_v1_samples\\image_review_20261115_v2\\10.png",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_contrast_arm_pain_v1_samples\\telop_frames\\10_telop.png",
+    "text": "「腕が痛くなってきました」",
+    "characters": 13,
+    "lines": 2,
+    "position": "上中央",
+    "x_center": 540,
+    "y_center": 430,
+    "font_px": 64,
+    "size": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_contrast_arm_pain_v1_samples\\image_review_20261115_v2\\11.png",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_contrast_arm_pain_v1_samples\\telop_frames\\11_telop.png",
+    "text": "検査前に見返せるよう保存してください",
+    "characters": 18,
+    "lines": 2,
+    "position": "上中央",
+    "x_center": 540,
+    "y_center": 430,
+    "font_px": 64,
+    "size": [
+      1080,
+      1920
+    ]
+  }
+]

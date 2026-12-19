@@ -1,0 +1,137 @@
+{
+  "speaker": "もち子さん",
+  "speaker_id": 20,
+  "speedScale": 1.15,
+  "additional_speed_change": false,
+  "duration_seconds": 40.7,
+  "cuts": [
+    {
+      "cut": 1,
+      "source": "F:\\ANRYCAMPANY\\reel_assets\\mri_series\\mri_buzzer_remake_20261130_samples\\cut01_handover_sample.png",
+      "source_sha256": "c4831bd1bbe239f435dc9d917225a4979cd0704f6277bfc1d2931da461f1920d",
+      "telop": "F:\\ANRYCAMPANY\\reel_assets\\mri_series\\mri_buzzer_remake_20261130_samples\\telop_frames_review\\telop_01.png",
+      "telop_sha256": "67bf25cf02745fa4faa6d6560c6e7ed40ff0e14ca64c973ef46da9a5654d453a",
+      "narration": "気分が悪いときは、ブザーで合図を。",
+      "voice_seconds": 2.6453333333333333,
+      "start_seconds": 0,
+      "cut_seconds": 2.6666666666666665
+    },
+    {
+      "cut": 2,
+      "source": "F:\\ANRYCAMPANY\\reel_assets\\mri_series\\mri_buzzer_remake_20261130_samples\\cut02_image_v1.png",
+      "source_sha256": "83ab7f04daf803eccc94984bdc9cbb64345773b6d2b370d2008d41677519c3e0",
+      "telop": "F:\\ANRYCAMPANY\\reel_assets\\mri_series\\mri_buzzer_remake_20261130_samples\\telop_frames_review\\telop_02.png",
+      "telop_sha256": "fecbca6ca858b9eca0c7af817368651985eab3bcb62774e6f4ff6980d086d52f",
+      "narration": "初めてだと、いつ使っていいのか、迷うことがあります。",
+      "voice_seconds": 3.7653333333333334,
+      "start_seconds": 2.6666666666666665,
+      "cut_seconds": 3.7666666666666666
+    },
+    {
+      "cut": 3,
+      "source": "F:\\ANRYCAMPANY\\reel_assets\\mri_series\\mri_buzzer_remake_20261130_samples\\cut03_position_sample_v2.png",
+      "source_sha256": "031e4006b53e90ee0061302bdd066cec65b2ff14bffd07f22dfb92facad4d102",
+      "telop": "F:\\ANRYCAMPANY\\reel_assets\\mri_series\\mri_buzzer_remake_20261130_samples\\telop_frames_review\\telop_03.png",
+      "telop_sha256": "71a3df918770b3d3af643ed181f3a8de5f7df153ebd3b80e46d0141f7f25da0d",
+      "narration": "検査中は、装置の中で、大きな音がするなかで、動かずに過ごします。",
+      "voice_seconds": 5.344,
+      "start_seconds": 6.433333333333334,
+      "cut_seconds": 5.366666666666666
+    },
+    {
+      "cut": 4,
+      "source": "F:\\ANRYCAMPANY\\reel_assets\\mri_series\\mri_buzzer_remake_20261130_samples\\cut04_image_v1.png",
+      "source_sha256": "da4f618532794f31882b244eca9b781f54ae51f605506a6728f0c90a2e45cbc3",
+      "telop": "F:\\ANRYCAMPANY\\reel_assets\\mri_series\\mri_buzzer_remake_20261130_samples\\telop_frames_review\\telop_04.png",
+      "telop_sha256": "937faaae3f896732e47f1c84c8f6897828b50fe8a5f0e45b2fe860d5f96a18c6",
+      "narration": "その間に、気分が悪くなったら、ブザーで合図してください。",
+      "voice_seconds": 4.2026666666666666,
+      "start_seconds": 11.799999999999999,
+      "cut_seconds": 4.233333333333333
+    },
+    {
+      "cut": 5,
+      "source": "F:\\ANRYCAMPANY\\reel_assets\\mri_series\\mri_buzzer_remake_20261130_samples\\cut05_image_v1.png",
+      "source_sha256": "182341f057e49d4979f7a6475b2b9fbea1bd440f42e20e1e01e3bdcde8509f3a",
+      "telop": "F:\\ANRYCAMPANY\\reel_assets\\mri_series\\mri_buzzer_remake_20261130_samples\\telop_frames_review\\telop_05.png",
+      "telop_sha256": "4bfb9d0bfcbbcf9b98e1ff95fc8032731f818ce28990b10bb0e315b79545044b",
+      "narration": "続けるのがつらくなったときも、同じように合図してください。",
+      "voice_seconds": 3.6373333333333333,
+      "start_seconds": 16.03333333333333,
+      "cut_seconds": 3.6666666666666665
+    },
+    {
+      "cut": 6,
+      "source": "F:\\ANRYCAMPANY\\reel_assets\\mri_series\\mri_buzzer_remake_20261130_samples\\cut06_image_v1.png",
+      "source_sha256": "2f51f2eddd138e1195b8a9e3f363ddda0eac22528be8029709eb62969f69879f",
+      "telop": "F:\\ANRYCAMPANY\\reel_assets\\mri_series\\mri_buzzer_remake_20261130_samples\\telop_frames_review\\telop_06.png",
+      "telop_sha256": "1f5da033aa7e8f192a81574d6193b0f1d82afbfaaf32971375d1a7356b179877",
+      "narration": "ブザーはスタッフへの合図です。マイクでスタッフと話せる施設もあります。",
+      "voice_seconds": 4.565333333333333,
+      "start_seconds": 19.7,
+      "cut_seconds": 4.566666666666666
+    },
+    {
+      "cut": 7,
+      "source": "F:\\ANRYCAMPANY\\reel_assets\\mri_series\\mri_buzzer_remake_20261130_samples\\cut07_image_v1.png",
+      "source_sha256": "67415433267dc949c0b453d86ee2b3a2dd1de5d8cf823e0ed4b0ccad7fbffd8b",
+      "telop": "F:\\ANRYCAMPANY\\reel_assets\\mri_series\\mri_buzzer_remake_20261130_samples\\telop_frames_review\\telop_07.png",
+      "telop_sha256": "c4bd51a548940cb7f74e6da67ca28aa445c126264d2efb29695132108efad6bd",
+      "narration": "ブザーの形や使い方は、検査の前に、スタッフから説明があります。",
+      "voice_seconds": 4.693333333333333,
+      "start_seconds": 24.266666666666666,
+      "cut_seconds": 4.7
+    },
+    {
+      "cut": 8,
+      "source": "F:\\ANRYCAMPANY\\reel_assets\\mri_series\\mri_buzzer_remake_20261130_samples\\cut08_image_v1.png",
+      "source_sha256": "a74752d471124229522f03b326f804c4dda35ba99c551fb9ffa89c6d53f57af9",
+      "telop": "F:\\ANRYCAMPANY\\reel_assets\\mri_series\\mri_buzzer_remake_20261130_samples\\telop_frames_review\\telop_08.png",
+      "telop_sha256": "793db70754e12b6ce17dd438ff76b0d2d32755159f304d1083e738ca34952a8a",
+      "narration": "迷ったら、早めに合図してください。",
+      "voice_seconds": 2.592,
+      "start_seconds": 28.966666666666665,
+      "cut_seconds": 2.6
+    },
+    {
+      "cut": 9,
+      "source": "F:\\ANRYCAMPANY\\reel_assets\\mri_series\\mri_buzzer_remake_20261130_samples\\cut09_image_v1.png",
+      "source_sha256": "a7845cab40b26255db0738892b6837869aee11659059a23878b7deaa260dd67b",
+      "telop": "F:\\ANRYCAMPANY\\reel_assets\\mri_series\\mri_buzzer_remake_20261130_samples\\telop_frames_review\\telop_09.png",
+      "telop_sha256": "7ee785559ff15a49b22d23a5c0aa3579c0d150312f6f97a75291a7b302a43b3a",
+      "narration": "気分が悪いときも、つらいときも、迷ったらブザーで合図してください。",
+      "voice_seconds": 4.693333333333333,
+      "start_seconds": 31.566666666666666,
+      "cut_seconds": 4.7
+    },
+    {
+      "cut": 10,
+      "source": "F:\\ANRYCAMPANY\\reel_assets\\mri_series\\mri_buzzer_remake_20261130_samples\\cut10_image_v1.png",
+      "source_sha256": "4036ab55f72bee3c565c6144b8124c020ca662aaa6779890adcb0b799a1bdaf4",
+      "telop": "F:\\ANRYCAMPANY\\reel_assets\\mri_series\\mri_buzzer_remake_20261130_samples\\telop_frames_review\\telop_10.png",
+      "telop_sha256": "f3e89d6a74a3c53c7dfb55e0a2f0e203800820a5c6939e616ab9922ce41b5081",
+      "narration": "検査前に見返せるよう、保存しておいてください。",
+      "voice_seconds": 3.4133333333333336,
+      "start_seconds": 36.266666666666666,
+      "cut_seconds": 4.433333333333334
+    }
+  ],
+  "bgm": "F:\\ANRYCAMPANY\\01_ショート動画_リール_YouTubeShorts\\インスタリール用\\BGM フリー素材\\Kind_Heart.mp3",
+  "bgm_gain_db": -34,
+  "tail_seconds": 1.0,
+  "voice_loudness_target_lufs": -18,
+  "normalization": {
+    "input_i": "-24.56",
+    "input_tp": "-7.09",
+    "input_lra": "3.80",
+    "input_thresh": "-34.82",
+    "output_i": "-18.08",
+    "output_tp": "-2.00",
+    "output_lra": "2.40",
+    "output_thresh": "-28.31",
+    "normalization_type": "dynamic",
+    "target_offset": "0.08"
+  },
+  "video": "F:\\ANRYCAMPANY\\reel_assets\\mri_series\\mri_buzzer_remake_20261130_samples\\video\\MRIのブザー_もち子さん1p15_確認用.mp4",
+  "auditory_review": "未実施。読み・波形・無音区間を確認。"
+}

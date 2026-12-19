@@ -11,10 +11,14 @@ Use this file before audio generation or narration reading edits.
 
 Use these substitutions in voice-only narration text. Image text may keep normal kanji or English.
 
+- Before finalizing generated narration, check the VOICEVOX reading, accent, and intonation, then audition the WAV. Specify kana or adjust the VOICEVOX query when needed while keeping approved script text unchanged.
+- Before synthesis, inspect the VOICEVOX kana reading for every narration segment against the intended meaning. If a reading is unfamiliar or uncertain, verify it before generating audio; ask the user when the intended reading cannot be determined reliably. Do not treat the engine's proposed reading as proof that it is correct.
+
 - 骨密度: こつみつど
 - 骨密度検査: こつみつど検査
 - DXA: できさ
 - 乳房: にゅうぼう
+- 重なり: かさなり
 - 値: あたい
 - 方: かた
 - 他にも: ほかにも

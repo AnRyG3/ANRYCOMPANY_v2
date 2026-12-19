@@ -1,0 +1,29 @@
+{
+  "status": "承認待ち",
+  "frames": 2199,
+  "fps": 60,
+  "video_duration": 36.65,
+  "container_duration": 36.65,
+  "black_frames": 360,
+  "black_start_frame": 1839,
+  "all_frames_matched": true,
+  "timestamps_verified": true,
+  "max_frame_mean_absolute_error": 2.0402371883392334,
+  "audio_duration": 30.642666666666667,
+  "audio_correlation": 0.9999632238830227,
+  "audio_final_second_correlation": 0.9999510519380994,
+  "source_hashes": {
+    "F:\\ANRYCAMPANY\\reel_assets\\mri_longform_youtube_samples\\scene07_cut03_telop_preview_v1.png": "9b52d733e6f3639ef55f0f408ab10996ae7be48dac235e02a560eb6bce9815d2",
+    "F:\\ANRYCAMPANY\\reel_assets\\mri_longform_youtube_samples\\scene07_cut02_telop_preview_v1.png": "0036086222427be7b09e9c71d5e070fc790293529bacc0f5c38711337fbfb45f",
+    "F:\\ANRYCAMPANY\\reel_assets\\mri_longform_youtube_samples\\scene04_cut03_candidate_v1.png": "d9c062798ebec57a054397eff9aadb876e2cba545f24c982d2b73724d43d4141",
+    "F:\\ANRYCAMPANY\\reel_assets\\mri_longform_youtube_samples\\scene01_cut04_candidate_v1.png": "f3d1d9f94d759eef2a304e55cc38f8cc22fa12815579d54666d9e1f35e2595f5",
+    "F:\\ANRYCAMPANY\\reel_assets\\mri_longform_youtube_samples\\scene07_cut05_telop_preview_v1.png": "ea3ae20ebf61b4fc5928f35063a9d010f42064091808a0961bbb8cfbb12d3e0f",
+    "F:\\ANRYCAMPANY\\reel_assets\\mri_longform_youtube_samples\\scene02_cut15_candidate_v1.png": "75f0a7fdb72832cab3e960ed045d54c900f2be1e125b0939271508af775dfa38",
+    "F:\\ANRYCAMPANY\\reel_assets\\mri_longform_youtube_samples\\scene02_cut03_candidate_v1.png": "c223ba9ba00be6a6c8fbc9e1bbe8bcce95a0a704f4549227fad979fa6521b7e1",
+    "F:\\ANRYCAMPANY\\reel_assets\\mri_longform_youtube_samples\\scene07_voice_preview_v1\\scene07_mochiko_speed1p10_preview_v1.wav": "a1a0524a1a6557755def5bfd763937a5fb2bd675186727be4b15ec937484b653",
+    "F:\\ANRYCAMPANY\\reel_assets\\mri_longform_youtube_samples\\scene01_cut07_candidate_v1.png": "98f934eb419c3aef21396cf5a834cebc417befcfe6752ecd4953d1647104e79e",
+    "F:\\ANRYCAMPANY\\reel_assets\\mri_longform_youtube_samples\\scene07_cut04_telop_preview_v1.png": "994f591991ce0c59d5a9dcd5602d869282d403d5d925a4cbbc42d31cda34cba7",
+    "F:\\ANRYCAMPANY\\reel_assets\\mri_longform_youtube_samples\\scene07_cut01_telop_preview_v1.png": "fa9443504da6bdf0698ba6090ca810fcd37ecaa97d94685a0e0a75f914b7d059",
+    "F:\\ANRYCAMPANY\\reel_assets\\mri_longform_youtube_samples\\scene07_cut06_end_card_candidate_v1.png": "e098dbe15177374973bffa9796c6f1561086366709fe6f248a9f875a6c8b09a0"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "status": "正式承認済み",
+  "speaker": "もち子さん・ノーマル",
+  "speaker_id": 20,
+  "speedScale": 1.1,
+  "pitchScale": 0.0,
+  "intonationScale": 1.0,
+  "sample_rate": 24000,
+  "inserted_sentence_gap_seconds": 0.45,
+  "prePhonemeLength": 0.1,
+  "postPhonemeLength": 0.1,
+  "duration_seconds": 36.82066666666667,
+  "timing_note": "各文の区間は合成WAVの前後余白を含む。文間に別途0.45秒を挿入。",
+  "sentences": [
+    {
+      "sentence": 1,
+      "text": "「MRI検査って、どんなことをするんだろう？」",
+      "start_seconds": 0.0,
+      "end_seconds": 3.072,
+      "duration_seconds": 3.072
+    },
+    {
+      "sentence": 2,
+      "text": "初めてMRI検査を受けるとき、検査中の音や時間など、不安に感じることもあると思います。",
+      "start_seconds": 3.522,
+      "end_seconds": 10.199333,
+      "duration_seconds": 6.677333
+    },
+    {
+      "sentence": 3,
+      "text": "MRIは、強い磁石と電波を利用して、体の内部を詳しく調べる検査です。",
+      "start_seconds": 10.649333,
+      "end_seconds": 16.452,
+      "duration_seconds": 5.802667
+    },
+    {
+      "sentence": 4,
+      "text": "CT検査とは違い、X線による被ばくはありません。",
+      "start_seconds": 16.902,
+      "end_seconds": 21.062,
+      "duration_seconds": 4.16
+    },
+    {
+      "sentence": 5,
+      "text": "ただし、強い磁石を使うため、検査前にはいくつかの確認が必要です。",
+      "start_seconds": 21.512,
+      "end_seconds": 26.76,
+      "duration_seconds": 5.248
+    },
+    {
+      "sentence": 6,
+      "text": "今回は、造影剤を使用しない単純MRI検査について、検査前の準備から検査終了までの流れを、分かりやすくご紹介します。",
+      "start_seconds": 27.21,
+      "end_seconds": 36.820667,
+      "duration_seconds": 9.610667
+    }
+  ],
+  "approved_on": "2026-11-20",
+  "approved_wav": "F:\\ANRYCAMPANY\\reel_assets\\mri_longform_youtube_samples\\scene01_voice_preview_v1\\scene01_mochiko_speed1p10_approved_v2.wav",
+  "first_sentence_source": "line01_short_ending_v2.wav",
+  "unchanged_tail_sha256": "22b5f53a98efd849023e22a0669fecd29b09f64715a278ad25ef2acdbfeba398"
+}

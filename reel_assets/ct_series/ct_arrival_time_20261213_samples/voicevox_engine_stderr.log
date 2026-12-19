@@ -1,0 +1,7 @@
+voicevox_engine\cpu_execution.py:37: UserWarning: cpu_num_threads is set to 0. Setting it to an appropriate value.
+INFO:     Started server process [7240]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+ERROR:    [Errno 10048] error while attempting to bind on address ('127.0.0.1', 50021): [winerror 10048] 通常、各ソケット アドレスに対してプロトコル、ネットワーク アドレス、またはポートのどれか 1 つのみを使用できます。
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.

@@ -1,0 +1,72 @@
+[
+  {
+    "file": "01_opening.png",
+    "size": [
+      941,
+      1672
+    ]
+  },
+  {
+    "file": "02_door_closed.png",
+    "size": [
+      941,
+      1671
+    ]
+  },
+  {
+    "file": "03_control_room.png",
+    "size": [
+      941,
+      1672
+    ]
+  },
+  {
+    "file": "04_audio_panel.png",
+    "size": [
+      941,
+      1672
+    ]
+  },
+  {
+    "file": "05_observation_monitor.png",
+    "size": [
+      941,
+      1672
+    ]
+  },
+  {
+    "file": "06_listening.png",
+    "size": [
+      941,
+      1672
+    ]
+  },
+  {
+    "file": "07_speaking.png",
+    "size": [
+      941,
+      1672
+    ]
+  },
+  {
+    "file": "08_before_exam.png",
+    "size": [
+      941,
+      1672
+    ]
+  },
+  {
+    "file": "09_question.png",
+    "size": [
+      941,
+      1671
+    ]
+  },
+  {
+    "file": "10_save_background.png",
+    "size": [
+      941,
+      1671
+    ]
+  }
+]

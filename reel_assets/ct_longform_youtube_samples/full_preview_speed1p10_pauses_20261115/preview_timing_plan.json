@@ -1,0 +1,1373 @@
+{
+  "fps": 60,
+  "audio_samples": 8951716,
+  "video_frames": 22379,
+  "scenes": [
+    {
+      "scene": 1,
+      "start_frame": 0,
+      "end_frame": 3461,
+      "start_sample": 0,
+      "end_sample": 1384404
+    },
+    {
+      "scene": 2,
+      "start_frame": 3461,
+      "end_frame": 7533,
+      "start_sample": 1384404,
+      "end_sample": 3013302
+    },
+    {
+      "scene": 3,
+      "start_frame": 7533,
+      "end_frame": 10792,
+      "start_sample": 3013302,
+      "end_sample": 4317046
+    },
+    {
+      "scene": 4,
+      "start_frame": 10792,
+      "end_frame": 14918,
+      "start_sample": 4317046,
+      "end_sample": 5967500
+    },
+    {
+      "scene": 5,
+      "start_frame": 14918,
+      "end_frame": 19128,
+      "start_sample": 5967500,
+      "end_sample": 7651575
+    },
+    {
+      "scene": 6,
+      "start_frame": 19128,
+      "end_frame": 21222,
+      "start_sample": 7651575,
+      "end_sample": 8489092
+    },
+    {
+      "scene": 7,
+      "start_frame": 21222,
+      "end_frame": 22379,
+      "start_sample": 8489092,
+      "end_sample": 8951716
+    }
+  ],
+  "cuts": [
+    {
+      "scene": 1,
+      "cut": 1,
+      "start_frame": 0,
+      "end_frame": 394,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\img_01_20261024\\scene01_cut01_patient_waiting_anxious_16x9.png"
+    },
+    {
+      "scene": 1,
+      "cut": 2,
+      "start_frame": 394,
+      "end_frame": 610,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\img_01_20261024\\IMG-03_ge_ct_patient_view.png"
+    },
+    {
+      "scene": 1,
+      "cut": 3,
+      "start_frame": 610,
+      "end_frame": 994,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\img_01_20261024\\scene01_cut01_patient_waiting_anxious_16x9.png"
+    },
+    {
+      "scene": 1,
+      "cut": 4,
+      "start_frame": 994,
+      "end_frame": 1466,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene01_screen04_candidate_20261029\\scene01_screen04_patient_waiting_closeup_PATIENT_F50_001_1920x1080.png"
+    },
+    {
+      "scene": 1,
+      "cut": 5,
+      "start_frame": 1466,
+      "end_frame": 1818,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\img_01_20261024\\scene02_cut05_patient_clothing_consult_PATIENT_F50_001_RT_TECH_001_16x9.png"
+    },
+    {
+      "scene": 1,
+      "cut": 6,
+      "start_frame": 1818,
+      "end_frame": 2339,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\img_01_20261024\\IMG-01_ge_ct_opening.png"
+    },
+    {
+      "scene": 1,
+      "cut": 7,
+      "start_frame": 2339,
+      "end_frame": 2903,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\img_01_20261024\\IMG-02_ge_ct_entrance.png"
+    },
+    {
+      "scene": 1,
+      "cut": 8,
+      "start_frame": 2903,
+      "end_frame": 3461,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\img_01_20261024\\scene03_cut01_patient_rt_enter_ge_ct_PATIENT_F50_001_RT_TECH_001_16x9_v2.png"
+    },
+    {
+      "scene": 2,
+      "cut": 1,
+      "start_frame": 3461,
+      "end_frame": 3670,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\img_01_20261024\\scene02_cut01_patient_reception_PATIENT_F50_001_16x9.png"
+    },
+    {
+      "scene": 2,
+      "cut": 2,
+      "start_frame": 3670,
+      "end_frame": 4013,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\production_bg_sample5\\bg_04_radiology_waiting.png"
+    },
+    {
+      "scene": 2,
+      "cut": 3,
+      "start_frame": 4013,
+      "end_frame": 4920,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\production_bg_sample5\\bg_05_metal_clothing_16x9.jpg"
+    },
+    {
+      "scene": 2,
+      "cut": 4,
+      "start_frame": 4920,
+      "end_frame": 5248,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene02_screen04_candidate_20261105\\scene02_screen04_gown_guidance_PATIENT_F50_001_RT_TECH_001_1920x1080.png"
+    },
+    {
+      "scene": 2,
+      "cut": 5,
+      "start_frame": 5248,
+      "end_frame": 6058,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\production_bg_sample5\\bg_05_metal_check_tray.png"
+    },
+    {
+      "scene": 2,
+      "cut": 6,
+      "start_frame": 6058,
+      "end_frame": 7190,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\img_01_20261024\\scene02_cut05_patient_clothing_consult_PATIENT_F50_001_RT_TECH_001_16x9.png"
+    },
+    {
+      "scene": 2,
+      "cut": 7,
+      "start_frame": 7190,
+      "end_frame": 7533,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene02_screen07_candidate_20261105\\scene02_screen07_pre_exam_consult_PATIENT_F30_001_RT_TECH_001_1920x1080.png"
+    },
+    {
+      "scene": 3,
+      "cut": 1,
+      "start_frame": 7533,
+      "end_frame": 7747,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\img_01_20261024\\scene03_cut01_patient_rt_enter_ge_ct_PATIENT_F50_001_RT_TECH_001_16x9_v2.png"
+    },
+    {
+      "scene": 3,
+      "cut": 2,
+      "start_frame": 7747,
+      "end_frame": 8177,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\img_01_20261024\\IMG-02_ge_ct_entrance.png"
+    },
+    {
+      "scene": 3,
+      "cut": 3,
+      "start_frame": 8177,
+      "end_frame": 8656,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\img_01_20261024\\IMG-03_ge_ct_patient_view.png"
+    },
+    {
+      "scene": 3,
+      "cut": 4,
+      "start_frame": 8656,
+      "end_frame": 9427,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\img_01_20261024\\scene04_cut01_patient_table_enter_ge_ct_PATIENT_F50_001_16x9.png"
+    },
+    {
+      "scene": 3,
+      "cut": 5,
+      "start_frame": 9427,
+      "end_frame": 9867,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\img_01_20261024\\scene03_cut04_patient_positioning_no_cardigan_PATIENT_F50_001_RT_TECH_001_16x9.png"
+    },
+    {
+      "scene": 3,
+      "cut": 6,
+      "start_frame": 9867,
+      "end_frame": 10513,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene03_screen06_candidate_20261109\\scene03_screen06_still_PATIENT_F50_001_1920x1080_v2.png"
+    },
+    {
+      "scene": 3,
+      "cut": 7,
+      "start_frame": 10513,
+      "end_frame": 10792,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene03_screen07_candidate_20261110\\scene03_screen07_patient_consults_rt_screen06_ref_PATIENT_F50_001_RT_TECH_001_1920x1080.png"
+    },
+    {
+      "scene": 4,
+      "cut": 1,
+      "start_frame": 10792,
+      "end_frame": 11173,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\img_01_20261024\\scene04_cut01_patient_table_enter_ge_ct_PATIENT_F50_001_16x9.png"
+    },
+    {
+      "scene": 4,
+      "cut": 2,
+      "start_frame": 11173,
+      "end_frame": 11912,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\img_01_20261024\\IMG-13_ct_flow_diagram_v2.png"
+    },
+    {
+      "scene": 4,
+      "cut": 3,
+      "start_frame": 11912,
+      "end_frame": 12640,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene03_screen06_candidate_20261109\\scene03_screen06_still_PATIENT_F50_001_1920x1080_v2.png"
+    },
+    {
+      "scene": 4,
+      "cut": 4,
+      "start_frame": 12640,
+      "end_frame": 13409,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene04_new_screens_candidate_20261110\\scene04_screen04_breathing_comparison_PATIENT_F50_001_1920x1080.png"
+    },
+    {
+      "scene": 4,
+      "cut": 5,
+      "start_frame": 13409,
+      "end_frame": 14110,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene04_new_screens_candidate_20261110\\scene04_screen05_listening_PATIENT_F50_001_1920x1080.png"
+    },
+    {
+      "scene": 4,
+      "cut": 6,
+      "start_frame": 14110,
+      "end_frame": 14399,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\img_01_20261024\\scene04_cut05_rt_monitor_patient_RT_TECH_001_PATIENT_F50_001_16x9.png"
+    },
+    {
+      "scene": 4,
+      "cut": 7,
+      "start_frame": 14399,
+      "end_frame": 14918,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene04_new_screens_candidate_20261110\\scene04_screen07_intercom_PATIENT_F50_001_RT_TECH_001_1920x1080_v2.png"
+    },
+    {
+      "scene": 5,
+      "cut": 1,
+      "start_frame": 14918,
+      "end_frame": 15566,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\img_01_20261024\\IMG-01_ge_ct_opening.png"
+    },
+    {
+      "scene": 5,
+      "cut": 2,
+      "start_frame": 15566,
+      "end_frame": 16309,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene05_new_screens_candidate_20261111\\scene05_screen02_doctor_explains_PATIENT_F50_001_DOCTOR_001_1920x1080_v3.png"
+    },
+    {
+      "scene": 5,
+      "cut": 3,
+      "start_frame": 16309,
+      "end_frame": 16929,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\img_01_20261024\\IMG-15_ct_dose_consideration.png"
+    },
+    {
+      "scene": 5,
+      "cut": 4,
+      "start_frame": 16929,
+      "end_frame": 17324,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene05_new_screens_candidate_20261111\\scene05_screen04_rt_scanning_RT_TECH_001_1920x1080.png"
+    },
+    {
+      "scene": 5,
+      "cut": 5,
+      "start_frame": 17324,
+      "end_frame": 17698,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene05_new_screens_candidate_20261111\\scene05_screen05_radiation_consult_PATIENT_F50_001_RT_TECH_001_1920x1080.png"
+    },
+    {
+      "scene": 5,
+      "cut": 6,
+      "start_frame": 17698,
+      "end_frame": 17955,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene02_screen07_candidate_20261105\\scene02_screen07_pre_exam_consult_PATIENT_F30_001_RT_TECH_001_1920x1080.png"
+    },
+    {
+      "scene": 5,
+      "cut": 7,
+      "start_frame": 17955,
+      "end_frame": 18488,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene05_new_screens_candidate_20261111\\scene05_screen07_exam_history_consult_PATIENT_F50_001_DOCTOR_001_1920x1080.png"
+    },
+    {
+      "scene": 5,
+      "cut": 8,
+      "start_frame": 18488,
+      "end_frame": 19128,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene05_new_screens_candidate_20261111\\scene05_screen08_doctor_listens_PATIENT_F50_001_DOCTOR_001_1920x1080.png"
+    },
+    {
+      "scene": 6,
+      "cut": 1,
+      "start_frame": 19128,
+      "end_frame": 19625,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\img_01_20261024\\IMG-16_ct_exam_finished.png"
+    },
+    {
+      "scene": 6,
+      "cut": 2,
+      "start_frame": 19625,
+      "end_frame": 19960,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\img_01_20261024\\scene06_cut02_patient_ct_exit_img16_ref_16x9.png"
+    },
+    {
+      "scene": 6,
+      "cut": 3,
+      "start_frame": 19960,
+      "end_frame": 20250,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\img_01_20261024\\IMG-17_ct_doctor_review_v2.png"
+    },
+    {
+      "scene": 6,
+      "cut": 4,
+      "start_frame": 20250,
+      "end_frame": 20467,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene06_new_screens_candidate_20261114\\scene06_screen04_outpatient_wait_PATIENT_F50_001_1920x1080.png"
+    },
+    {
+      "scene": 6,
+      "cut": 5,
+      "start_frame": 20467,
+      "end_frame": 20888,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene06_new_screens_candidate_20261114\\scene06_screen05_home_appointment_PATIENT_F50_001_1920x1080.png"
+    },
+    {
+      "scene": 6,
+      "cut": 6,
+      "start_frame": 20888,
+      "end_frame": 21222,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene06_new_screens_candidate_20261114\\scene06_screen06_timing_consult_PATIENT_F50_001_DOCTOR_002_1920x1080.png"
+    },
+    {
+      "scene": 7,
+      "cut": 1,
+      "start_frame": 21222,
+      "end_frame": 21800,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\img_01_20261024\\IMG-11_ge_ct_positioning.png"
+    },
+    {
+      "scene": 7,
+      "cut": 2,
+      "start_frame": 21800,
+      "end_frame": 22379,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene07_end_card_candidate_20261114\\scene07_cut02_end_card_C_glow_revised_1920x1080.png"
+    }
+  ],
+  "telops": [
+    {
+      "scene": 1,
+      "cut": 1,
+      "start_frame": 31,
+      "end_frame": 298,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene01_telop_y900_previews_20261029\\scene01_screen01_telop_y900.png"
+    },
+    {
+      "scene": 1,
+      "cut": 3,
+      "start_frame": 619,
+      "end_frame": 982,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene01_telop_y900_previews_20261029\\scene01_screen03_telop_y900.png"
+    },
+    {
+      "scene": 1,
+      "cut": 6,
+      "start_frame": 1902,
+      "end_frame": 2161,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene01_telop_y900_previews_20261029\\scene01_screen06_telop_y900.png"
+    },
+    {
+      "scene": 1,
+      "cut": 8,
+      "start_frame": 2939,
+      "end_frame": 3210,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene01_telop_y900_previews_20261029\\scene01_screen08_telop_y900.png"
+    },
+    {
+      "scene": 2,
+      "cut": 2,
+      "start_frame": 3690,
+      "end_frame": 4000,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene02_telop_y900_previews_20261105\\scene02_screen02_telop_y900.png"
+    },
+    {
+      "scene": 2,
+      "cut": 3,
+      "start_frame": 4582,
+      "end_frame": 4854,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene02_telop_y900_previews_20261105\\scene02_screen03_telop_y900.png"
+    },
+    {
+      "scene": 2,
+      "cut": 6,
+      "start_frame": 6073,
+      "end_frame": 6268,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene02_telop_y900_previews_20261105\\scene02_screen06_telop_y900_revised.png"
+    },
+    {
+      "scene": 2,
+      "cut": 7,
+      "start_frame": 7221,
+      "end_frame": 7527,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene02_telop_y900_previews_20261105\\scene02_screen07_telop_y900.png"
+    },
+    {
+      "scene": 3,
+      "cut": 4,
+      "start_frame": 9196,
+      "end_frame": 9406,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene03_telop_y900_previews_20261110\\scene03_screen04_telop_y900_preview.png"
+    },
+    {
+      "scene": 3,
+      "cut": 6,
+      "start_frame": 10240,
+      "end_frame": 10473,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene03_telop_y900_previews_20261110\\scene03_screen06_telop_y900_preview.png"
+    },
+    {
+      "scene": 3,
+      "cut": 7,
+      "start_frame": 10520,
+      "end_frame": 10783,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene03_telop_y900_previews_20261110\\scene03_screen07_telop_y900_preview.png"
+    },
+    {
+      "scene": 4,
+      "cut": 1,
+      "start_frame": 10925,
+      "end_frame": 11158,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene04_telop_y900_previews_20261111\\scene04_screen01_telop_y900_preview.png"
+    },
+    {
+      "scene": 4,
+      "cut": 4,
+      "start_frame": 12809,
+      "end_frame": 13055,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene04_telop_y900_previews_20261111\\scene04_screen04_telop_y900_preview.png"
+    },
+    {
+      "scene": 4,
+      "cut": 5,
+      "start_frame": 13580,
+      "end_frame": 13740,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene04_telop_y900_previews_20261111\\scene04_screen05_telop_y900_preview.png"
+    },
+    {
+      "scene": 4,
+      "cut": 7,
+      "start_frame": 14468,
+      "end_frame": 14696,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene04_telop_y900_previews_20261111\\scene04_screen07_telop_y900_preview.png"
+    },
+    {
+      "scene": 5,
+      "cut": 1,
+      "start_frame": 15344,
+      "end_frame": 15559,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene05_telop_y900_previews_20261111\\scene05_screen01_telop_y900_preview.png"
+    },
+    {
+      "scene": 5,
+      "cut": 2,
+      "start_frame": 15744,
+      "end_frame": 15938,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene05_telop_y900_previews_20261111\\scene05_screen02_telop_y900_preview.png"
+    },
+    {
+      "scene": 5,
+      "cut": 3,
+      "start_frame": 16745,
+      "end_frame": 16908,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene05_telop_y900_previews_20261111\\scene05_screen03_telop_y900_preview.png"
+    },
+    {
+      "scene": 5,
+      "cut": 5,
+      "start_frame": 17358,
+      "end_frame": 17665,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene05_telop_y900_previews_20261111\\scene05_screen05_telop_y900_preview.png"
+    },
+    {
+      "scene": 5,
+      "cut": 6,
+      "start_frame": 17698,
+      "end_frame": 17948,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene05_telop_y900_previews_20261111\\scene05_screen06_telop_y900_preview.png"
+    },
+    {
+      "scene": 5,
+      "cut": 8,
+      "start_frame": 18844,
+      "end_frame": 19118,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene05_telop_y900_previews_20261111\\scene05_screen08_telop_y900_preview.png"
+    },
+    {
+      "scene": 6,
+      "cut": 1,
+      "start_frame": 19376,
+      "end_frame": 19610,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene06_telop_y900_previews_20261114\\scene06_screen01_telop_y900_preview.png"
+    },
+    {
+      "scene": 6,
+      "cut": 2,
+      "start_frame": 19649,
+      "end_frame": 19922,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene06_telop_y900_previews_20261114\\scene06_screen02_telop_y900_preview.png"
+    },
+    {
+      "scene": 6,
+      "cut": 3,
+      "start_frame": 19975,
+      "end_frame": 20235,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene06_telop_y900_previews_20261114\\scene06_screen03_telop_y900_preview.png"
+    },
+    {
+      "scene": 6,
+      "cut": 4,
+      "start_frame": 20283,
+      "end_frame": 20457,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene06_telop_y900_previews_20261114\\scene06_screen04_telop_y900_preview.png"
+    },
+    {
+      "scene": 6,
+      "cut": 5,
+      "start_frame": 20480,
+      "end_frame": 20872,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene06_telop_y900_previews_20261114\\scene06_screen05_telop_y900_preview.png"
+    },
+    {
+      "scene": 6,
+      "cut": 6,
+      "start_frame": 20914,
+      "end_frame": 21204,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene06_telop_y900_previews_20261114\\scene06_screen06_telop_y900_preview.png"
+    },
+    {
+      "scene": 7,
+      "cut": 1,
+      "start_frame": 21522,
+      "end_frame": 21794,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene07_telop_y900_preview_20261114\\scene07_cut01_telop_y900_preview.png"
+    }
+  ],
+  "pieces": [
+    {
+      "scene": 1,
+      "cut": 1,
+      "start_frame": 0,
+      "end_frame": 31,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\img_01_20261024\\scene01_cut01_patient_waiting_anxious_16x9.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\f8ce5756677cc507.png"
+    },
+    {
+      "scene": 1,
+      "cut": 1,
+      "start_frame": 31,
+      "end_frame": 298,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene01_telop_y900_previews_20261029\\scene01_screen01_telop_y900.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\0a77cbfc18ca4679.png"
+    },
+    {
+      "scene": 1,
+      "cut": 1,
+      "start_frame": 298,
+      "end_frame": 394,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\img_01_20261024\\scene01_cut01_patient_waiting_anxious_16x9.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\f8ce5756677cc507.png"
+    },
+    {
+      "scene": 1,
+      "cut": 2,
+      "start_frame": 394,
+      "end_frame": 610,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\img_01_20261024\\IMG-03_ge_ct_patient_view.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\03522f7f826eecaf.png"
+    },
+    {
+      "scene": 1,
+      "cut": 3,
+      "start_frame": 610,
+      "end_frame": 619,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\img_01_20261024\\scene01_cut01_patient_waiting_anxious_16x9.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\f8ce5756677cc507.png"
+    },
+    {
+      "scene": 1,
+      "cut": 3,
+      "start_frame": 619,
+      "end_frame": 982,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene01_telop_y900_previews_20261029\\scene01_screen03_telop_y900.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\c052ba9bf8b5ed27.png"
+    },
+    {
+      "scene": 1,
+      "cut": 3,
+      "start_frame": 982,
+      "end_frame": 994,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\img_01_20261024\\scene01_cut01_patient_waiting_anxious_16x9.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\f8ce5756677cc507.png"
+    },
+    {
+      "scene": 1,
+      "cut": 4,
+      "start_frame": 994,
+      "end_frame": 1466,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene01_screen04_candidate_20261029\\scene01_screen04_patient_waiting_closeup_PATIENT_F50_001_1920x1080.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\bd42124bdee599bb.png"
+    },
+    {
+      "scene": 1,
+      "cut": 5,
+      "start_frame": 1466,
+      "end_frame": 1818,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\img_01_20261024\\scene02_cut05_patient_clothing_consult_PATIENT_F50_001_RT_TECH_001_16x9.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\185a97a4129bc1fe.png"
+    },
+    {
+      "scene": 1,
+      "cut": 6,
+      "start_frame": 1818,
+      "end_frame": 1902,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\img_01_20261024\\IMG-01_ge_ct_opening.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\2a4aadf1e4c8b1d1.png"
+    },
+    {
+      "scene": 1,
+      "cut": 6,
+      "start_frame": 1902,
+      "end_frame": 2161,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene01_telop_y900_previews_20261029\\scene01_screen06_telop_y900.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\471d6d83efc24f40.png"
+    },
+    {
+      "scene": 1,
+      "cut": 6,
+      "start_frame": 2161,
+      "end_frame": 2339,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\img_01_20261024\\IMG-01_ge_ct_opening.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\2a4aadf1e4c8b1d1.png"
+    },
+    {
+      "scene": 1,
+      "cut": 7,
+      "start_frame": 2339,
+      "end_frame": 2903,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\img_01_20261024\\IMG-02_ge_ct_entrance.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\96c4ee5c1f38da53.png"
+    },
+    {
+      "scene": 1,
+      "cut": 8,
+      "start_frame": 2903,
+      "end_frame": 2939,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\img_01_20261024\\scene03_cut01_patient_rt_enter_ge_ct_PATIENT_F50_001_RT_TECH_001_16x9_v2.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\4cd7d52183ad34b5.png"
+    },
+    {
+      "scene": 1,
+      "cut": 8,
+      "start_frame": 2939,
+      "end_frame": 3210,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene01_telop_y900_previews_20261029\\scene01_screen08_telop_y900.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\6136ad0fa272a71d.png"
+    },
+    {
+      "scene": 1,
+      "cut": 8,
+      "start_frame": 3210,
+      "end_frame": 3461,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\img_01_20261024\\scene03_cut01_patient_rt_enter_ge_ct_PATIENT_F50_001_RT_TECH_001_16x9_v2.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\4cd7d52183ad34b5.png"
+    },
+    {
+      "scene": 2,
+      "cut": 1,
+      "start_frame": 3461,
+      "end_frame": 3670,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\img_01_20261024\\scene02_cut01_patient_reception_PATIENT_F50_001_16x9.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\afa9d53d8eabe2d1.png"
+    },
+    {
+      "scene": 2,
+      "cut": 2,
+      "start_frame": 3670,
+      "end_frame": 3690,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\production_bg_sample5\\bg_04_radiology_waiting.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\4b09b0c2695988f4.png"
+    },
+    {
+      "scene": 2,
+      "cut": 2,
+      "start_frame": 3690,
+      "end_frame": 4000,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene02_telop_y900_previews_20261105\\scene02_screen02_telop_y900.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\56839cdac87b5878.png"
+    },
+    {
+      "scene": 2,
+      "cut": 2,
+      "start_frame": 4000,
+      "end_frame": 4013,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\production_bg_sample5\\bg_04_radiology_waiting.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\4b09b0c2695988f4.png"
+    },
+    {
+      "scene": 2,
+      "cut": 3,
+      "start_frame": 4013,
+      "end_frame": 4582,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\production_bg_sample5\\bg_05_metal_clothing_16x9.jpg",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\c84a2a7cd2ca7937.png"
+    },
+    {
+      "scene": 2,
+      "cut": 3,
+      "start_frame": 4582,
+      "end_frame": 4854,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene02_telop_y900_previews_20261105\\scene02_screen03_telop_y900.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\179753c75c948956.png"
+    },
+    {
+      "scene": 2,
+      "cut": 3,
+      "start_frame": 4854,
+      "end_frame": 4920,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\production_bg_sample5\\bg_05_metal_clothing_16x9.jpg",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\c84a2a7cd2ca7937.png"
+    },
+    {
+      "scene": 2,
+      "cut": 4,
+      "start_frame": 4920,
+      "end_frame": 5248,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene02_screen04_candidate_20261105\\scene02_screen04_gown_guidance_PATIENT_F50_001_RT_TECH_001_1920x1080.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\96c6c515a6eac090.png"
+    },
+    {
+      "scene": 2,
+      "cut": 5,
+      "start_frame": 5248,
+      "end_frame": 6058,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\production_bg_sample5\\bg_05_metal_check_tray.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\bd0f9dd490a41e54.png"
+    },
+    {
+      "scene": 2,
+      "cut": 6,
+      "start_frame": 6058,
+      "end_frame": 6073,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\img_01_20261024\\scene02_cut05_patient_clothing_consult_PATIENT_F50_001_RT_TECH_001_16x9.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\185a97a4129bc1fe.png"
+    },
+    {
+      "scene": 2,
+      "cut": 6,
+      "start_frame": 6073,
+      "end_frame": 6268,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene02_telop_y900_previews_20261105\\scene02_screen06_telop_y900_revised.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\fabd77811de00546.png"
+    },
+    {
+      "scene": 2,
+      "cut": 6,
+      "start_frame": 6268,
+      "end_frame": 7190,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\img_01_20261024\\scene02_cut05_patient_clothing_consult_PATIENT_F50_001_RT_TECH_001_16x9.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\185a97a4129bc1fe.png"
+    },
+    {
+      "scene": 2,
+      "cut": 7,
+      "start_frame": 7190,
+      "end_frame": 7221,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene02_screen07_candidate_20261105\\scene02_screen07_pre_exam_consult_PATIENT_F30_001_RT_TECH_001_1920x1080.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\881d85d9ec54c9e2.png"
+    },
+    {
+      "scene": 2,
+      "cut": 7,
+      "start_frame": 7221,
+      "end_frame": 7527,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene02_telop_y900_previews_20261105\\scene02_screen07_telop_y900.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\7ba39cccce9a1544.png"
+    },
+    {
+      "scene": 2,
+      "cut": 7,
+      "start_frame": 7527,
+      "end_frame": 7533,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene02_screen07_candidate_20261105\\scene02_screen07_pre_exam_consult_PATIENT_F30_001_RT_TECH_001_1920x1080.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\881d85d9ec54c9e2.png"
+    },
+    {
+      "scene": 3,
+      "cut": 1,
+      "start_frame": 7533,
+      "end_frame": 7747,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\img_01_20261024\\scene03_cut01_patient_rt_enter_ge_ct_PATIENT_F50_001_RT_TECH_001_16x9_v2.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\4cd7d52183ad34b5.png"
+    },
+    {
+      "scene": 3,
+      "cut": 2,
+      "start_frame": 7747,
+      "end_frame": 8177,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\img_01_20261024\\IMG-02_ge_ct_entrance.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\96c4ee5c1f38da53.png"
+    },
+    {
+      "scene": 3,
+      "cut": 3,
+      "start_frame": 8177,
+      "end_frame": 8656,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\img_01_20261024\\IMG-03_ge_ct_patient_view.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\03522f7f826eecaf.png"
+    },
+    {
+      "scene": 3,
+      "cut": 4,
+      "start_frame": 8656,
+      "end_frame": 9196,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\img_01_20261024\\scene04_cut01_patient_table_enter_ge_ct_PATIENT_F50_001_16x9.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\ee85fc3a21167692.png"
+    },
+    {
+      "scene": 3,
+      "cut": 4,
+      "start_frame": 9196,
+      "end_frame": 9406,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene03_telop_y900_previews_20261110\\scene03_screen04_telop_y900_preview.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\86e159db7020539b.png"
+    },
+    {
+      "scene": 3,
+      "cut": 4,
+      "start_frame": 9406,
+      "end_frame": 9427,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\img_01_20261024\\scene04_cut01_patient_table_enter_ge_ct_PATIENT_F50_001_16x9.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\ee85fc3a21167692.png"
+    },
+    {
+      "scene": 3,
+      "cut": 5,
+      "start_frame": 9427,
+      "end_frame": 9867,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\img_01_20261024\\scene03_cut04_patient_positioning_no_cardigan_PATIENT_F50_001_RT_TECH_001_16x9.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\4afe3f0f959fda63.png"
+    },
+    {
+      "scene": 3,
+      "cut": 6,
+      "start_frame": 9867,
+      "end_frame": 10240,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene03_screen06_candidate_20261109\\scene03_screen06_still_PATIENT_F50_001_1920x1080_v2.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\94489b4419dff088.png"
+    },
+    {
+      "scene": 3,
+      "cut": 6,
+      "start_frame": 10240,
+      "end_frame": 10473,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene03_telop_y900_previews_20261110\\scene03_screen06_telop_y900_preview.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\e0a10cce077fb0ae.png"
+    },
+    {
+      "scene": 3,
+      "cut": 6,
+      "start_frame": 10473,
+      "end_frame": 10513,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene03_screen06_candidate_20261109\\scene03_screen06_still_PATIENT_F50_001_1920x1080_v2.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\94489b4419dff088.png"
+    },
+    {
+      "scene": 3,
+      "cut": 7,
+      "start_frame": 10513,
+      "end_frame": 10520,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene03_screen07_candidate_20261110\\scene03_screen07_patient_consults_rt_screen06_ref_PATIENT_F50_001_RT_TECH_001_1920x1080.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\25b3302ae20988f5.png"
+    },
+    {
+      "scene": 3,
+      "cut": 7,
+      "start_frame": 10520,
+      "end_frame": 10783,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene03_telop_y900_previews_20261110\\scene03_screen07_telop_y900_preview.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\e3cbae10feb56cc1.png"
+    },
+    {
+      "scene": 3,
+      "cut": 7,
+      "start_frame": 10783,
+      "end_frame": 10792,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene03_screen07_candidate_20261110\\scene03_screen07_patient_consults_rt_screen06_ref_PATIENT_F50_001_RT_TECH_001_1920x1080.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\25b3302ae20988f5.png"
+    },
+    {
+      "scene": 4,
+      "cut": 1,
+      "start_frame": 10792,
+      "end_frame": 10925,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\img_01_20261024\\scene04_cut01_patient_table_enter_ge_ct_PATIENT_F50_001_16x9.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\ee85fc3a21167692.png"
+    },
+    {
+      "scene": 4,
+      "cut": 1,
+      "start_frame": 10925,
+      "end_frame": 11158,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene04_telop_y900_previews_20261111\\scene04_screen01_telop_y900_preview.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\7fe62116b678bf2f.png"
+    },
+    {
+      "scene": 4,
+      "cut": 1,
+      "start_frame": 11158,
+      "end_frame": 11173,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\img_01_20261024\\scene04_cut01_patient_table_enter_ge_ct_PATIENT_F50_001_16x9.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\ee85fc3a21167692.png"
+    },
+    {
+      "scene": 4,
+      "cut": 2,
+      "start_frame": 11173,
+      "end_frame": 11912,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\img_01_20261024\\IMG-13_ct_flow_diagram_v2.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\9d7127a7515cbd87.png"
+    },
+    {
+      "scene": 4,
+      "cut": 3,
+      "start_frame": 11912,
+      "end_frame": 12640,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene03_screen06_candidate_20261109\\scene03_screen06_still_PATIENT_F50_001_1920x1080_v2.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\94489b4419dff088.png"
+    },
+    {
+      "scene": 4,
+      "cut": 4,
+      "start_frame": 12640,
+      "end_frame": 12809,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene04_new_screens_candidate_20261110\\scene04_screen04_breathing_comparison_PATIENT_F50_001_1920x1080.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\9b8441b0e594825c.png"
+    },
+    {
+      "scene": 4,
+      "cut": 4,
+      "start_frame": 12809,
+      "end_frame": 13055,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene04_telop_y900_previews_20261111\\scene04_screen04_telop_y900_preview.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\3dc0de1d872a832a.png"
+    },
+    {
+      "scene": 4,
+      "cut": 4,
+      "start_frame": 13055,
+      "end_frame": 13409,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene04_new_screens_candidate_20261110\\scene04_screen04_breathing_comparison_PATIENT_F50_001_1920x1080.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\9b8441b0e594825c.png"
+    },
+    {
+      "scene": 4,
+      "cut": 5,
+      "start_frame": 13409,
+      "end_frame": 13580,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene04_new_screens_candidate_20261110\\scene04_screen05_listening_PATIENT_F50_001_1920x1080.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\9f0596dcb1815d60.png"
+    },
+    {
+      "scene": 4,
+      "cut": 5,
+      "start_frame": 13580,
+      "end_frame": 13740,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene04_telop_y900_previews_20261111\\scene04_screen05_telop_y900_preview.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\582a9a9b999a6d83.png"
+    },
+    {
+      "scene": 4,
+      "cut": 5,
+      "start_frame": 13740,
+      "end_frame": 14110,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene04_new_screens_candidate_20261110\\scene04_screen05_listening_PATIENT_F50_001_1920x1080.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\9f0596dcb1815d60.png"
+    },
+    {
+      "scene": 4,
+      "cut": 6,
+      "start_frame": 14110,
+      "end_frame": 14399,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\img_01_20261024\\scene04_cut05_rt_monitor_patient_RT_TECH_001_PATIENT_F50_001_16x9.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\52d8c4414387166d.png"
+    },
+    {
+      "scene": 4,
+      "cut": 7,
+      "start_frame": 14399,
+      "end_frame": 14468,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene04_new_screens_candidate_20261110\\scene04_screen07_intercom_PATIENT_F50_001_RT_TECH_001_1920x1080_v2.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\8ffbcba756344bd7.png"
+    },
+    {
+      "scene": 4,
+      "cut": 7,
+      "start_frame": 14468,
+      "end_frame": 14696,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene04_telop_y900_previews_20261111\\scene04_screen07_telop_y900_preview.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\f1858e307536cc70.png"
+    },
+    {
+      "scene": 4,
+      "cut": 7,
+      "start_frame": 14696,
+      "end_frame": 14918,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene04_new_screens_candidate_20261110\\scene04_screen07_intercom_PATIENT_F50_001_RT_TECH_001_1920x1080_v2.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\8ffbcba756344bd7.png"
+    },
+    {
+      "scene": 5,
+      "cut": 1,
+      "start_frame": 14918,
+      "end_frame": 15344,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\img_01_20261024\\IMG-01_ge_ct_opening.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\2a4aadf1e4c8b1d1.png"
+    },
+    {
+      "scene": 5,
+      "cut": 1,
+      "start_frame": 15344,
+      "end_frame": 15559,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene05_telop_y900_previews_20261111\\scene05_screen01_telop_y900_preview.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\9268b6bdb6fe778f.png"
+    },
+    {
+      "scene": 5,
+      "cut": 1,
+      "start_frame": 15559,
+      "end_frame": 15566,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\img_01_20261024\\IMG-01_ge_ct_opening.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\2a4aadf1e4c8b1d1.png"
+    },
+    {
+      "scene": 5,
+      "cut": 2,
+      "start_frame": 15566,
+      "end_frame": 15744,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene05_new_screens_candidate_20261111\\scene05_screen02_doctor_explains_PATIENT_F50_001_DOCTOR_001_1920x1080_v3.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\f0218fdeb61dd56a.png"
+    },
+    {
+      "scene": 5,
+      "cut": 2,
+      "start_frame": 15744,
+      "end_frame": 15938,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene05_telop_y900_previews_20261111\\scene05_screen02_telop_y900_preview.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\6e9c5defcb77bf5b.png"
+    },
+    {
+      "scene": 5,
+      "cut": 2,
+      "start_frame": 15938,
+      "end_frame": 16309,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene05_new_screens_candidate_20261111\\scene05_screen02_doctor_explains_PATIENT_F50_001_DOCTOR_001_1920x1080_v3.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\f0218fdeb61dd56a.png"
+    },
+    {
+      "scene": 5,
+      "cut": 3,
+      "start_frame": 16309,
+      "end_frame": 16745,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\img_01_20261024\\IMG-15_ct_dose_consideration.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\82d7f2daeefac09c.png"
+    },
+    {
+      "scene": 5,
+      "cut": 3,
+      "start_frame": 16745,
+      "end_frame": 16908,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene05_telop_y900_previews_20261111\\scene05_screen03_telop_y900_preview.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\ac77ad133244e34b.png"
+    },
+    {
+      "scene": 5,
+      "cut": 3,
+      "start_frame": 16908,
+      "end_frame": 16929,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\img_01_20261024\\IMG-15_ct_dose_consideration.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\82d7f2daeefac09c.png"
+    },
+    {
+      "scene": 5,
+      "cut": 4,
+      "start_frame": 16929,
+      "end_frame": 17324,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene05_new_screens_candidate_20261111\\scene05_screen04_rt_scanning_RT_TECH_001_1920x1080.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\ba35f9fc36d69d46.png"
+    },
+    {
+      "scene": 5,
+      "cut": 5,
+      "start_frame": 17324,
+      "end_frame": 17358,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene05_new_screens_candidate_20261111\\scene05_screen05_radiation_consult_PATIENT_F50_001_RT_TECH_001_1920x1080.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\1d5818c716f3b14b.png"
+    },
+    {
+      "scene": 5,
+      "cut": 5,
+      "start_frame": 17358,
+      "end_frame": 17665,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene05_telop_y900_previews_20261111\\scene05_screen05_telop_y900_preview.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\e200b99f874fd93f.png"
+    },
+    {
+      "scene": 5,
+      "cut": 5,
+      "start_frame": 17665,
+      "end_frame": 17698,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene05_new_screens_candidate_20261111\\scene05_screen05_radiation_consult_PATIENT_F50_001_RT_TECH_001_1920x1080.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\1d5818c716f3b14b.png"
+    },
+    {
+      "scene": 5,
+      "cut": 6,
+      "start_frame": 17698,
+      "end_frame": 17948,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene05_telop_y900_previews_20261111\\scene05_screen06_telop_y900_preview.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\345240eb874353b4.png"
+    },
+    {
+      "scene": 5,
+      "cut": 6,
+      "start_frame": 17948,
+      "end_frame": 17955,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene02_screen07_candidate_20261105\\scene02_screen07_pre_exam_consult_PATIENT_F30_001_RT_TECH_001_1920x1080.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\881d85d9ec54c9e2.png"
+    },
+    {
+      "scene": 5,
+      "cut": 7,
+      "start_frame": 17955,
+      "end_frame": 18488,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene05_new_screens_candidate_20261111\\scene05_screen07_exam_history_consult_PATIENT_F50_001_DOCTOR_001_1920x1080.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\fc2b87a72a360903.png"
+    },
+    {
+      "scene": 5,
+      "cut": 8,
+      "start_frame": 18488,
+      "end_frame": 18844,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene05_new_screens_candidate_20261111\\scene05_screen08_doctor_listens_PATIENT_F50_001_DOCTOR_001_1920x1080.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\96ae2b00a6d0785f.png"
+    },
+    {
+      "scene": 5,
+      "cut": 8,
+      "start_frame": 18844,
+      "end_frame": 19118,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene05_telop_y900_previews_20261111\\scene05_screen08_telop_y900_preview.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\130f43873747c206.png"
+    },
+    {
+      "scene": 5,
+      "cut": 8,
+      "start_frame": 19118,
+      "end_frame": 19128,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene05_new_screens_candidate_20261111\\scene05_screen08_doctor_listens_PATIENT_F50_001_DOCTOR_001_1920x1080.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\96ae2b00a6d0785f.png"
+    },
+    {
+      "scene": 6,
+      "cut": 1,
+      "start_frame": 19128,
+      "end_frame": 19376,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\img_01_20261024\\IMG-16_ct_exam_finished.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\d1555355fa568c2a.png"
+    },
+    {
+      "scene": 6,
+      "cut": 1,
+      "start_frame": 19376,
+      "end_frame": 19610,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene06_telop_y900_previews_20261114\\scene06_screen01_telop_y900_preview.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\e946089ed957e316.png"
+    },
+    {
+      "scene": 6,
+      "cut": 1,
+      "start_frame": 19610,
+      "end_frame": 19625,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\img_01_20261024\\IMG-16_ct_exam_finished.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\d1555355fa568c2a.png"
+    },
+    {
+      "scene": 6,
+      "cut": 2,
+      "start_frame": 19625,
+      "end_frame": 19649,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\img_01_20261024\\scene06_cut02_patient_ct_exit_img16_ref_16x9.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\c4c7bbe18ef77583.png"
+    },
+    {
+      "scene": 6,
+      "cut": 2,
+      "start_frame": 19649,
+      "end_frame": 19922,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene06_telop_y900_previews_20261114\\scene06_screen02_telop_y900_preview.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\6e1958ff1f0cc72e.png"
+    },
+    {
+      "scene": 6,
+      "cut": 2,
+      "start_frame": 19922,
+      "end_frame": 19960,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\img_01_20261024\\scene06_cut02_patient_ct_exit_img16_ref_16x9.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\c4c7bbe18ef77583.png"
+    },
+    {
+      "scene": 6,
+      "cut": 3,
+      "start_frame": 19960,
+      "end_frame": 19975,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\img_01_20261024\\IMG-17_ct_doctor_review_v2.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\1544f417a19dfc58.png"
+    },
+    {
+      "scene": 6,
+      "cut": 3,
+      "start_frame": 19975,
+      "end_frame": 20235,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene06_telop_y900_previews_20261114\\scene06_screen03_telop_y900_preview.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\a47b5e07aa090013.png"
+    },
+    {
+      "scene": 6,
+      "cut": 3,
+      "start_frame": 20235,
+      "end_frame": 20250,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\img_01_20261024\\IMG-17_ct_doctor_review_v2.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\1544f417a19dfc58.png"
+    },
+    {
+      "scene": 6,
+      "cut": 4,
+      "start_frame": 20250,
+      "end_frame": 20283,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene06_new_screens_candidate_20261114\\scene06_screen04_outpatient_wait_PATIENT_F50_001_1920x1080.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\d9b359b7199354ad.png"
+    },
+    {
+      "scene": 6,
+      "cut": 4,
+      "start_frame": 20283,
+      "end_frame": 20457,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene06_telop_y900_previews_20261114\\scene06_screen04_telop_y900_preview.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\66d1cf47c9c90fcc.png"
+    },
+    {
+      "scene": 6,
+      "cut": 4,
+      "start_frame": 20457,
+      "end_frame": 20467,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene06_new_screens_candidate_20261114\\scene06_screen04_outpatient_wait_PATIENT_F50_001_1920x1080.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\d9b359b7199354ad.png"
+    },
+    {
+      "scene": 6,
+      "cut": 5,
+      "start_frame": 20467,
+      "end_frame": 20480,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene06_new_screens_candidate_20261114\\scene06_screen05_home_appointment_PATIENT_F50_001_1920x1080.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\515e1e7a4a83f185.png"
+    },
+    {
+      "scene": 6,
+      "cut": 5,
+      "start_frame": 20480,
+      "end_frame": 20872,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene06_telop_y900_previews_20261114\\scene06_screen05_telop_y900_preview.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\7ec44aa7cd90b48c.png"
+    },
+    {
+      "scene": 6,
+      "cut": 5,
+      "start_frame": 20872,
+      "end_frame": 20888,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene06_new_screens_candidate_20261114\\scene06_screen05_home_appointment_PATIENT_F50_001_1920x1080.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\515e1e7a4a83f185.png"
+    },
+    {
+      "scene": 6,
+      "cut": 6,
+      "start_frame": 20888,
+      "end_frame": 20914,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene06_new_screens_candidate_20261114\\scene06_screen06_timing_consult_PATIENT_F50_001_DOCTOR_002_1920x1080.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\79f6da3e39467b9f.png"
+    },
+    {
+      "scene": 6,
+      "cut": 6,
+      "start_frame": 20914,
+      "end_frame": 21204,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene06_telop_y900_previews_20261114\\scene06_screen06_telop_y900_preview.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\4e87178d92db31d1.png"
+    },
+    {
+      "scene": 6,
+      "cut": 6,
+      "start_frame": 21204,
+      "end_frame": 21222,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene06_new_screens_candidate_20261114\\scene06_screen06_timing_consult_PATIENT_F50_001_DOCTOR_002_1920x1080.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\79f6da3e39467b9f.png"
+    },
+    {
+      "scene": 7,
+      "cut": 1,
+      "start_frame": 21222,
+      "end_frame": 21522,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\img_01_20261024\\IMG-11_ge_ct_positioning.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\3659450cfca326de.png"
+    },
+    {
+      "scene": 7,
+      "cut": 1,
+      "start_frame": 21522,
+      "end_frame": 21794,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene07_telop_y900_preview_20261114\\scene07_cut01_telop_y900_preview.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\608319aff8ccbcf8.png"
+    },
+    {
+      "scene": 7,
+      "cut": 1,
+      "start_frame": 21794,
+      "end_frame": 21800,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\img_01_20261024\\IMG-11_ge_ct_positioning.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\3659450cfca326de.png"
+    },
+    {
+      "scene": 7,
+      "cut": 2,
+      "start_frame": 21800,
+      "end_frame": 22379,
+      "path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\scene07_end_card_candidate_20261114\\scene07_cut02_end_card_C_glow_revised_1920x1080.png",
+      "render_path": "F:\\ANRYCAMPANY\\reel_assets\\ct_longform_youtube_samples\\full_preview_speed1p10_pauses_20261115\\preview_stills_normalized\\9b803bd0bfc3d388.png"
+    }
+  ]
+}

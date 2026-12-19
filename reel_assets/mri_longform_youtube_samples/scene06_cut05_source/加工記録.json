@@ -1,0 +1,38 @@
+{
+  "source_sha256": "5cbe235acfdccd9b6f406a6f5a6f5bd61483ead7789c8d7ec6167dc64cb3c7bc",
+  "shape": [
+    192,
+    256,
+    256
+  ],
+  "slice_indices_zero_based": [
+    210,
+    190,
+    170,
+    150
+  ],
+  "display": "元撮像の横断面、上方を前方、左右反転で放射線学的表示",
+  "window": [
+    0,
+    721.0038452148438
+  ],
+  "monitor_polygon": [
+    [
+      253,
+      225
+    ],
+    [
+      928,
+      251
+    ],
+    [
+      934,
+      667
+    ],
+    [
+      261,
+      684
+    ]
+  ],
+  "unchanged_outside_monitor": true
+}

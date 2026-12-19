@@ -1,0 +1,62 @@
+[aist#0:0/pcm_s16le @ 00000221121c8d80] Guessed Channel Layout: stereo
+Input #0, wav, from 'F:\ANRYCAMPANY\reel_assets\ct_series\ct_voice_reaches_20261214_samples\portrait_rebuild_v1\audio\voice_all.wav':
+  Metadata:
+    encoder         : Lavf62.12.101
+  Duration: 00:00:37.50, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_s16le ([1][0][0][0] / 0x0001), 48000 Hz, stereo, s16, 1536 kb/s
+[Parsed_volumedetect_1 @ 000002211064b3c0] n_samples: 0
+Stream mapping:
+  Stream #0:0 -> #0:0 (pcm_s16le (native) -> pcm_s16le (native))
+Press [q] to stop, [?] for help
+Output #0, null, to 'pipe:':
+  Metadata:
+    encoder         : Lavf62.12.101
+  Stream #0:0: Audio: pcm_s16le, 48000 Hz, stereo, s16, 1536 kb/s
+    Metadata:
+      encoder         : Lavc62.28.101 pcm_s16le
+[Parsed_silencedetect_0 @ 000002211064c3c0] silence_start: 1.531833
+[Parsed_silencedetect_0 @ 000002211064c3c0] silence_end: 1.894417 | silence_duration: 0.362583
+[Parsed_silencedetect_0 @ 000002211064c3c0] silence_start: 3.512729
+[Parsed_silencedetect_0 @ 000002211064c3c0] silence_end: 3.890187 | silence_duration: 0.377458
+[Parsed_silencedetect_0 @ 000002211064c3c0] silence_start: 5.397083
+[Parsed_silencedetect_0 @ 000002211064c3c0] silence_end: 5.868875 | silence_duration: 0.471792
+[Parsed_silencedetect_0 @ 000002211064c3c0] silence_start: 7.793271
+[Parsed_silencedetect_0 @ 000002211064c3c0] silence_end: 8.184 | silence_duration: 0.390729
+[Parsed_silencedetect_0 @ 000002211064c3c0] silence_start: 9.036938
+[Parsed_silencedetect_0 @ 000002211064c3c0] silence_end: 9.39875 | silence_duration: 0.361812
+[Parsed_silencedetect_0 @ 000002211064c3c0] silence_start: 10.907333
+[Parsed_silencedetect_0 @ 000002211064c3c0] silence_end: 11.285292 | silence_duration: 0.377958
+[Parsed_silencedetect_0 @ 000002211064c3c0] silence_start: 13.399333
+[Parsed_silencedetect_0 @ 000002211064c3c0] silence_end: 13.780125 | silence_duration: 0.380792
+[Parsed_silencedetect_0 @ 000002211064c3c0] silence_start: 16.459583
+[Parsed_silencedetect_0 @ 000002211064c3c0] silence_end: 16.834437 | silence_duration: 0.374854
+[Parsed_silencedetect_0 @ 000002211064c3c0] silence_start: 17.994292
+[Parsed_silencedetect_0 @ 000002211064c3c0] silence_end: 18.374729 | silence_duration: 0.380437
+[Parsed_silencedetect_0 @ 000002211064c3c0] silence_start: 21.356729
+[Parsed_silencedetect_0 @ 000002211064c3c0] silence_end: 21.728542 | silence_duration: 0.371812
+[Parsed_silencedetect_0 @ 000002211064c3c0] silence_start: 22.796271
+[Parsed_silencedetect_0 @ 000002211064c3c0] silence_end: 23.143083 | silence_duration: 0.346812
+[Parsed_silencedetect_0 @ 000002211064c3c0] silence_start: 25.372125
+[Parsed_silencedetect_0 @ 000002211064c3c0] silence_end: 25.785979 | silence_duration: 0.413854
+[Parsed_silencedetect_0 @ 000002211064c3c0] silence_start: 26.610771
+[Parsed_silencedetect_0 @ 000002211064c3c0] silence_end: 26.970562 | silence_duration: 0.359792
+[Parsed_silencedetect_0 @ 000002211064c3c0] silence_start: 29.382708
+[Parsed_silencedetect_0 @ 000002211064c3c0] silence_end: 29.790396 | silence_duration: 0.407687
+[Parsed_silencedetect_0 @ 000002211064c3c0] silence_start: 30.373146
+[Parsed_silencedetect_0 @ 000002211064c3c0] silence_end: 30.857458 | silence_duration: 0.484312
+[Parsed_silencedetect_0 @ 000002211064c3c0] silence_start: 32.660417
+[Parsed_silencedetect_0 @ 000002211064c3c0] silence_end: 32.990417 | silence_duration: 0.33
+[Parsed_silencedetect_0 @ 000002211064c3c0] silence_start: 34.601521
+[Parsed_silencedetect_0 @ 000002211064c3c0] silence_end: 34.962333 | silence_duration: 0.360812
+[Parsed_silencedetect_0 @ 000002211064c3c0] silence_start: 36.176479
+[Parsed_silencedetect_0 @ 000002211064c3c0] silence_end: 37.5 | silence_duration: 1.323521
+[Parsed_volumedetect_1 @ 000002211064be80] n_samples: 3600000
+[Parsed_volumedetect_1 @ 000002211064be80] mean_volume: -27.0 dB
+[Parsed_volumedetect_1 @ 000002211064be80] max_volume: -7.2 dB
+[Parsed_volumedetect_1 @ 000002211064be80] histogram_7db: 56
+[Parsed_volumedetect_1 @ 000002211064be80] histogram_8db: 334
+[Parsed_volumedetect_1 @ 000002211064be80] histogram_9db: 1136
+[Parsed_volumedetect_1 @ 000002211064be80] histogram_10db: 1836
+[Parsed_volumedetect_1 @ 000002211064be80] histogram_11db: 2808
+[out#0/null @ 000002211064c080] video:0KiB audio:7031KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+size=N/A time=00:00:37.50 bitrate=N/A speed=2.09e+03x elapsed=0:00:00.01    

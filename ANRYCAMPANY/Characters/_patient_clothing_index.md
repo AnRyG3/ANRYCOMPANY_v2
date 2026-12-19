@@ -1,5 +1,10 @@
 # Patient Clothing Index
 
+## 2026-12-13承認の追加服装
+
+- PATIENT_F30_001の来院・受付用。CT予約時刻回の確認用フレーム承認により採用。くすみブルーの長袖クルーネックニット、チャコールのストレートパンツ、黒のフラットシューズ。
+- 服装参照は `F:\ANRYCAMPANY\reel_assets\ct_series\ct_arrival_time_20261213_samples\sample_01_hook_v2.png`。受付の一致確認は同フォルダの `sample_08_reception_v3.png`。
+
 患者キャラクターの服装参照先。画像生成時は年代と季節、または検査着を指定して使う。
 
 ## Common Rules
@@ -52,9 +57,15 @@
 | 秋の私服 | `F:\ANRYCAMPANY\reel_assets\character_references\patients\PATIENT_F30_001\PATIENT_F30_001_autumn_ref.png` |
 | 秋の来院用・グレージュ | `F:\ANRYCAMPANY\reel_assets\character_references\patients\PATIENT_F30_001\PATIENT_F30_001_autumn_arrival_greige_ref.png` |
 | 秋の来院用・モダンレイヤード | `F:\ANRYCAMPANY\reel_assets\character_references\patients\PATIENT_F30_001\PATIENT_F30_001_autumn_modern_layered_ref.png` |
+| 秋の来院用・深緑とキャメル（2026-11-09承認） | `F:\ANRYCAMPANY\reel_assets\character_references\patients\PATIENT_F30_001\PATIENT_F30_001_autumn_forest_caramel_ref.png` |
+| 次回候補・チョコレートとアイボリー（今回未使用） | `F:\ANRYCAMPANY\reel_assets\character_references\patients\PATIENT_F30_001\PATIENT_F30_001_autumn_chocolate_ivory_future.png` |
+| 健診の胸部X線・ブラトップ回（2026-11-10ユーザー指定） | `F:\ANRYCAMPANY\reel_assets\pre_exam_series\29_screening_chest_xray_bratop_v1\clothing_reference_user_20261110.png` |
+| 次回候補・ブルーとブラウン（今回未使用） | `F:\ANRYCAMPANY\reel_assets\character_references\patients\PATIENT_F30_001\PATIENT_F30_001_autumn_blue_brown_future.png` |
+| 小児レントゲン前の保護者役・ブルーとブラウン（2026-11-10承認） | `F:\ANRYCAMPANY\reel_assets\pre_exam_series\28_child_xray_words_v1\mother_outfit_reference_user_20261110.png` |
 | バリウム検査後・青カーディガン（2026-10-26承認） | `F:\ANRYCAMPANY\reel_assets\character_references\patients\PATIENT_F30_001\PATIENT_F30_001_barium_aftercare_blue_cardigan_ref.png` |
 | 来院・受付用・ワンピース | `F:\ANRYCAMPANY\reel_assets\character_references\patients\PATIENT_F30_001\PATIENT_F30_001_onepiece_arrival_dusty_rose_ref.png` |
 | 冬の私服 | `F:\ANRYCAMPANY\reel_assets\character_references\patients\PATIENT_F30_001\PATIENT_F30_001_winter_ref.png` |
+| 親の検査着への着替え回・娘役C（2026-11-16ユーザー指定） | `F:\ANRYCAMPANY\reel_assets\pre_exam_series\30_parent_gown_help_v1\daughter_outfit_C_approved_ref.png` |
 | 検査着 | `F:\ANRYCAMPANY\ANRYCAMPANY\Characters\_clothing_variants_20260630\PATIENT_F30_001_exam_gown.png` |
 
 ## PATIENT_F40_001
@@ -79,6 +90,7 @@
 | 用途 | 参照画像 |
 | --- | --- |
 | 現在の私服 | `F:\ANRYCAMPANY\ANRYCAMPANY\Characters\PATIENT_F60_001\reference_sheet.png` |
+| 親の検査着への着替え回・母親役B（2026-11-16ユーザー指定） | `F:\ANRYCAMPANY\reel_assets\pre_exam_series\30_parent_gown_help_v1\mother_outfit_B_approved_ref.png` |
 
 ## PATIENT_F10_001
 
@@ -91,6 +103,7 @@
 | 用途 | 参照画像 |
 | --- | --- |
 | 基準服 | `F:\ANRYCAMPANY\ANRYCAMPANY\Characters\PATIENT_M02_001\reference_sheet.png` |
+| 小児レントゲン前・青緑の長袖と靴（2026-11-10承認） | `F:\ANRYCAMPANY\reel_assets\pre_exam_series\28_child_xray_words_v1\sample_01_hook_outfit_v2.png` |
 
 ## Other Clothing Variants
 

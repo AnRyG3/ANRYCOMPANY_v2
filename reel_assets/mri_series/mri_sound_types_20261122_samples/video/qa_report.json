@@ -1,0 +1,78 @@
+{
+  "decode_pass": true,
+  "audio_checks": [
+    {
+      "cut": 1,
+      "leading_seconds": 0.05,
+      "trailing_seconds": 0.2,
+      "max_internal_silence_seconds": 0.36,
+      "peak": 0.53692626953125,
+      "voice_seconds": 3.232,
+      "scene_seconds": 3.3333333333333335
+    },
+    {
+      "cut": 2,
+      "leading_seconds": 0.11,
+      "trailing_seconds": 0.18,
+      "max_internal_silence_seconds": 0.35000000000000003,
+      "peak": 0.48052978515625,
+      "voice_seconds": 3.52,
+      "scene_seconds": 3.6
+    },
+    {
+      "cut": 3,
+      "leading_seconds": 0.05,
+      "trailing_seconds": 0.2,
+      "max_internal_silence_seconds": 0.33,
+      "peak": 0.56201171875,
+      "voice_seconds": 4.309333333333333,
+      "scene_seconds": 4.4
+    },
+    {
+      "cut": 4,
+      "leading_seconds": 0.07,
+      "trailing_seconds": 0.19,
+      "max_internal_silence_seconds": 0.3,
+      "peak": 0.623077392578125,
+      "voice_seconds": 3.904,
+      "scene_seconds": 4.0
+    },
+    {
+      "cut": 5,
+      "leading_seconds": 0.06,
+      "trailing_seconds": 0.2,
+      "max_internal_silence_seconds": 0.32,
+      "peak": 0.43585205078125,
+      "voice_seconds": 3.7013333333333334,
+      "scene_seconds": 3.8
+    },
+    {
+      "cut": 6,
+      "leading_seconds": 0.09,
+      "trailing_seconds": 0.2,
+      "max_internal_silence_seconds": 0.4,
+      "peak": 0.3900146484375,
+      "voice_seconds": 3.04,
+      "scene_seconds": 3.1333333333333333
+    },
+    {
+      "cut": 7,
+      "leading_seconds": 0.05,
+      "trailing_seconds": 0.2,
+      "max_internal_silence_seconds": 0.31,
+      "peak": 0.5174560546875,
+      "voice_seconds": 3.3706666666666667,
+      "scene_seconds": 3.466666666666667
+    },
+    {
+      "cut": 8,
+      "leading_seconds": 0.11,
+      "trailing_seconds": 0.22,
+      "max_internal_silence_seconds": 0.4,
+      "peak": 0.50421142578125,
+      "voice_seconds": 3.4346666666666668,
+      "scene_seconds": 4.466666666666667
+    }
+  ],
+  "auditory_review": "Unavailable in current tool environment"
+}

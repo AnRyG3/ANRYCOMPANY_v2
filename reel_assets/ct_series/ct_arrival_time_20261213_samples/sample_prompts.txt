@@ -1,0 +1,5 @@
+sample_01_hook.png
+PATIENT_F30_001 identity lock: same registered person, no new person, no substitute face. Reference 1 controls face, age 32-38, light brown long hair and average body type. Reference 2 controls exact clothing: greige tailored blazer, muted olive knit, navy wide trousers, dark brown loafers, no additional accessories. Use these references faithfully. Photorealistic-natural vertical 9:16 single cinematic medical communications photograph. At her home entrance just before leaving, patient stands calmly looking down at a single appointment paper held naturally with both hands at chest height. Mild thoughtful expression, no distress. Medium three-quarter view, paper visible as a concrete object, doorway soft background, upper area uncluttered for later captions. Soft daylight, realistic Japanese home. Paper contains only faint indistinct gray lines, no readable letters or numbers. No captions, no text overlays, no logos, no other people, no different person, hairstyle, age or clothing. Save output local file and return file path if supported.
+
+sample_08_reception.png
+undefined

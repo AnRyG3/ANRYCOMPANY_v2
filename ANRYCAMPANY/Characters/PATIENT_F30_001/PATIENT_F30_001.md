@@ -81,6 +81,10 @@
 | `F:\ANRYCAMPANY\reel_assets\character_references\patients\PATIENT_F30_001\PATIENT_F30_001_autumn_ref.png` | 秋の私服参考。 |
 | `F:\ANRYCAMPANY\reel_assets\character_references\patients\PATIENT_F30_001\PATIENT_F30_001_autumn_arrival_greige_ref.png` | 承認済みの秋の来院用私服。グレージュのテーラードジャケット、くすみオリーブの薄手ニット、ネイビーのワイドパンツ、ダークブラウンのローファー。 |
 | `F:\ANRYCAMPANY\reel_assets\character_references\patients\PATIENT_F30_001\PATIENT_F30_001_autumn_modern_layered_ref.png` | 承認済みの秋の来院用私服。チャコールブラックのゆったりしたクルーネックニット、アイボリーのレイヤード裾、ミディアムグレーのワイドパンツ、黒のレザーローファー。 |
+| `F:\ANRYCAMPANY\reel_assets\character_references\patients\PATIENT_F30_001\PATIENT_F30_001_autumn_forest_caramel_ref.png` | 2026-11-09承認の秋の来院用私服。深緑ニット、キャメルのプリーツスカート、茶のショートブーツ。撮影室での本人確認動画に使用。 |
+| `F:\ANRYCAMPANY\reel_assets\character_references\patients\PATIENT_F30_001\PATIENT_F30_001_autumn_chocolate_ivory_future.png` | 次回用に保存。チョコレート色のワンピース、アイボリーの短丈カーディガン。今回の動画には使用しない。 |
+| `F:\ANRYCAMPANY\reel_assets\pre_exam_series\29_screening_chest_xray_bratop_v1\clothing_reference_user_20261110.png` | 2026-11-10ユーザー指定。健診の胸部X線・ブラトップ回ではチョコレート色のワンピースとアイボリーの短丈カーディガンを固定。自宅カットでは靴を脱いでダークブラウンの靴下、健診会場では参照画像のダークブラウンのローファー。 |
+| `F:\ANRYCAMPANY\reel_assets\character_references\patients\PATIENT_F30_001\PATIENT_F30_001_autumn_blue_brown_future.png` | 次回用に保存。淡いブルーのシャツ、ブラウンのニットベスト、濃紺のワイドパンツ。今回の動画には使用しない。 |
 | `F:\ANRYCAMPANY\reel_assets\character_references\patients\PATIENT_F30_001\PATIENT_F30_001_barium_aftercare_blue_cardigan_ref.png` | 2026-10-26承認の新規私服。くすみブルーのカーディガン、オフホワイトのクルーネック、ダークブラウンのストレートパンツ、白いローカットスニーカー。バリウム検査後の便色動画内では全人物カットで固定。 |
 | `F:\ANRYCAMPANY\reel_assets\character_references\patients\PATIENT_F30_001\PATIENT_F30_001_onepiece_arrival_dusty_rose_ref.png` | 承認済みの来院・受付用私服。くすみローズの無地ワンピース（半袖、膝下丈）、濃茶のフラットシューズ、装飾のないベージュのバッグ。心臓エコーのワンピース回で使用。顔は基準画像を優先する。 |
 | `F:\ANRYCAMPANY\reel_assets\character_references\patients\PATIENT_F30_001\PATIENT_F30_001_winter_ref.png` | 冬の私服参考。 |

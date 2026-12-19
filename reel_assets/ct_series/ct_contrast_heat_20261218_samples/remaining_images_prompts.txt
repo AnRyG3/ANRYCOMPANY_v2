@@ -1,0 +1,39 @@
+内蔵ImageGen使用。各カットを個別生成。全カット共通の参照画像
+F:/ANRYCAMPANY/reel_assets/ct_series/ct_contrast_heat_20261218_samples/sample_01_hook_v2_no_armboard.png
+F:/ANRYCAMPANY/ANRYCAMPANY/Characters/PATIENT_F40_001/front.png
+F:/ANRYCAMPANY/ANRYCAMPANY/Characters/DOCTOR_001/front.png
+F:/ANRYCAMPANY/ANRYCAMPANY/Characters/_clothing_variants_20260630/PATIENT_F40_001_exam_gown.png
+
+共通プロンプト
+Character identity lock FIRST: PATIENT_F40_001 and DOCTOR_001. Same registered persons, no new person, no substitute face. Reference1 is the USER APPROVED scene, preserve exact patient and physician identities, clothing, room and ceiling-mounted MEDRAD dual syringe injector. Reference2 patient face identity: Japanese woman age42-48 shoulder-above brown bob, same face, hair, age, healthy average build. Reference3 physician face and clothing identity, 40-45 male white coat lightblue shirt dark trousers. Reference4 exact patient pale warmgray tunic and matching trousers. No different person, hairstyle, face shape, age, body type, clothing or generic staff. Photorealistic natural clinical photograph, portrait matching approved frame composition proportions, no text, no overlays or logos. Patient supine on CT couch with LOW thin head pad, neck and torso naturally flat, never lift neck to show expression. Patient's IV forearm and hand rest DIRECTLY on main couch mattress beside torso, NO separate armboard, NO arm support pad, NO side extension. Existing secured cannula with transparent tubing, same arm. Physician beside patient during infusion, medical technologist offscreen in control room. No other people. No heat glow, no medical diagrams, no genital emphasis. Keep same room neutral lighting equipment and wardrobe. Create ONE single photograph for this cut, no collage.
+MANDATORY OUTPUT: TALL VERTICAL PORTRAIT canvas, width 1024 height1536 or taller 9:16. Never landscape. All key content arranged vertically.
+
+CUT 2
+Medium close-up of patient's face in natural side profile while lying flat. A tiny widening of eyes and slightly raised brows as she notices sudden warmth, mouth closed, mild realistic surprise, no panic. Physician remains at bedside but may be partly outside crop. CT bore rim and low pillow visible. Change camera to patient head-side close shot, preserving spatial continuity.
+
+CUT 3
+Close detail photograph of the SAME patient's forearm resting on main couch mattress, secured IV cannula dressing and clear tubing, with ceiling MEDRAD dual syringe injector clearly visible in upper background. Crop excludes faces and centers on equipment and arm. Accurate skin and five fingers when visible, no blood or fresh needle insertion. Preserve exact same room device and outfit. No armboard.
+
+CUT 4
+Medium portrait at slightly elevated oblique side angle of same supine patient quietly noticing how she feels, neutral reflective expression, relaxed mouth, eyes looking softly upward. Same IV arm directly on couch. Same doctor standing beside couch can be partly cropped at left, visible white coat. Calm matter of fact scene.
+
+CUT 5
+Medium side photograph of same patient lying flat, modestly clothed torso and face in focus, lower body loosely covered with a simple pale neutral clinical sheet. Mild curious expression as she notices warmth, no grimace, no looking or pointing at crotch, no anatomical highlight. Same doctor beside couch, medical context visible.
+
+CUT 6
+Medium two-person photograph, patient remains supine naturally and shifts only her eyes slightly toward the same doctor, lips just parting to ask a quiet question about an unfamiliar sensation. Physician listens gently, same bedside position. Natural unembarrassed expression, no shame or comedic reaction. Modest patient gown, IV arm on couch.
+
+CUT 7
+Close side profile photo of patient relaxed with a small relieved expression, eyes softly resting, lips relaxed, natural breathing. Same low pillow, same flat supine posture, same face and gown. No head raising. Doctor partly visible beside her in background, calm bedside presence.
+
+CUT 8
+Medium clinical photo of patient speaking to bedside physician, mouth slightly open mid-sentence, physician turns attention to her with alert calm listening expression. She stays supine, IV forearm and hand resting on mattress and still, no hand waving. Communicate immediate approachable staff response without alarm.
+
+CUT 9
+Closer two-person portrait, same physician listening warmly and answering a mild concern, gentle reassuring face, patient looks toward him with relaxed attentive eyes and a subtle nod-like expression without lifting her head. Keep both registered faces accurate and patient flat on low pillow, no hands in air.
+
+CUT 10
+BEFORE infusion discussion in same CT room. Patient in identical gown reclines flat on same couch with low pillow and asks doctor a calm preparatory question, physician beside couch explaining gently with one small open-hand gesture at waist height, away from IV. Cannula already secured, no visible flow depiction. Same room injector equipment. Medium wider composition, both faces.
+
+CUT 11
+Empty matching CT room for later save end card. NO PEOPLE. Same white CT scanner and couch, same ceiling-mounted MEDRAD dual syringe injector near head end, soft bright neutral daylight clinical lighting. Clean realistic room photograph, generous clear light wall in upper center for future text, but render NO TEXT now. No arms or body parts, no armboard, no decorations or abstract graphics.

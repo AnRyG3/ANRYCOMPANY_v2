@@ -1,0 +1,395 @@
+[
+  {
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_voice_reaches_20261214_samples\\portrait_rebuild_v1\\01_opening.png",
+    "source_sha256": "37bad40e0db109db99f5a7950777e14a4fd55de8da981f668bd426d47aafd946",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_voice_reaches_20261214_samples\\portrait_rebuild_v1\\telop_frames_review_v1\\telop_01.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "text": "CT中も、声は届きます",
+    "characters": 11,
+    "lines": 1,
+    "position": "中央",
+    "x_center": 540,
+    "y_center": 960,
+    "font_px": 64,
+    "highlight": "声",
+    "max_line_width_px": 658,
+    "box": [
+      167,
+      902,
+      913,
+      1018
+    ],
+    "cut": 1,
+    "display_lines": [
+      "CT中も、声は届きます"
+    ],
+    "center_face_overlap": false,
+    "face_boxes": [
+      [
+        594.0,
+        691.1999999999999,
+        788.4,
+        864.0
+      ],
+      [
+        162.0,
+        364.8,
+        313.2,
+        595.2
+      ]
+    ]
+  },
+  {
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_voice_reaches_20261214_samples\\portrait_rebuild_v1\\02_door_closed.png",
+    "source_sha256": "88c46224ec1c0c148595b4821c6e933f75eb98bf427f1390cf1e2b188e0dc689",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_voice_reaches_20261214_samples\\portrait_rebuild_v1\\telop_frames_review_v1\\telop_02.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "text": "心細く感じることも",
+    "characters": 9,
+    "lines": 1,
+    "position": "中央",
+    "x_center": 540,
+    "y_center": 960,
+    "font_px": 64,
+    "highlight": "",
+    "max_line_width_px": 576,
+    "box": [
+      208,
+      902,
+      872,
+      1018
+    ],
+    "cut": 2,
+    "display_lines": [
+      "心細く感じることも"
+    ],
+    "center_face_overlap": false,
+    "face_boxes": [
+      [
+        594.0,
+        691.1999999999999,
+        788.4,
+        864.0
+      ]
+    ]
+  },
+  {
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_voice_reaches_20261214_samples\\portrait_rebuild_v1\\03_control_room_wide_window_v2.png",
+    "source_sha256": "4accb40019cabaa54d2998410d4364daa059cfe451026e82488f6a842adb8406",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_voice_reaches_20261214_samples\\portrait_rebuild_v1\\telop_frames_review_v1\\telop_03.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "text": "撮影中は操作室に",
+    "characters": 8,
+    "lines": 1,
+    "position": "下中央",
+    "x_center": 540,
+    "y_center": 1400,
+    "font_px": 64,
+    "highlight": "操作室",
+    "max_line_width_px": 512,
+    "box": [
+      240,
+      1342,
+      840,
+      1458
+    ],
+    "cut": 3,
+    "display_lines": [
+      "撮影中は操作室に"
+    ],
+    "center_face_overlap": true,
+    "face_boxes": [
+      [
+        475.2,
+        595.2,
+        723.6,
+        960.0
+      ]
+    ]
+  },
+  {
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_voice_reaches_20261214_samples\\portrait_rebuild_v1\\04_audio_panel.png",
+    "source_sha256": "48e1df5f8b7ae06cfe9bd102e012430ff692a2fe09debf3a418af01c0453dfd5",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_voice_reaches_20261214_samples\\portrait_rebuild_v1\\telop_frames_review_v1\\telop_04.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "text": "マイクで声が届く",
+    "characters": 8,
+    "lines": 1,
+    "position": "中央",
+    "x_center": 540,
+    "y_center": 960,
+    "font_px": 64,
+    "highlight": "マイク",
+    "max_line_width_px": 512,
+    "box": [
+      240,
+      902,
+      840,
+      1018
+    ],
+    "cut": 4,
+    "display_lines": [
+      "マイクで声が届く"
+    ],
+    "center_face_overlap": false,
+    "face_boxes": []
+  },
+  {
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_voice_reaches_20261214_samples\\portrait_rebuild_v1\\05_observation_monitor.png",
+    "source_sha256": "dee81457647aa12328a11b79d64723c088ce0db03b30f85a2d6bdee0af5b4f34",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_voice_reaches_20261214_samples\\portrait_rebuild_v1\\telop_frames_review_v1\\telop_05.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "text": "カメラで見守る病院も",
+    "characters": 10,
+    "lines": 1,
+    "position": "下中央",
+    "x_center": 540,
+    "y_center": 1400,
+    "font_px": 64,
+    "highlight": "カメラ",
+    "max_line_width_px": 640,
+    "box": [
+      176,
+      1342,
+      904,
+      1458
+    ],
+    "cut": 5,
+    "display_lines": [
+      "カメラで見守る病院も"
+    ],
+    "center_face_overlap": true,
+    "face_boxes": [
+      [
+        0.0,
+        384.0,
+        432.0,
+        1171.2
+      ],
+      [
+        766.8,
+        844.8,
+        864.0,
+        960.0
+      ]
+    ]
+  },
+  {
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_voice_reaches_20261214_samples\\portrait_rebuild_v1\\06_listening.png",
+    "source_sha256": "00c5cf0565d9e5a9e9515c33c038092c9e8fdbe76e2d234f54d958f86f3cd8ea",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_voice_reaches_20261214_samples\\portrait_rebuild_v1\\telop_frames_review_v1\\telop_06.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "text": "息止めの合図は装置から",
+    "characters": 11,
+    "lines": 1,
+    "position": "下中央",
+    "x_center": 540,
+    "y_center": 1400,
+    "font_px": 64,
+    "highlight": "装置",
+    "max_line_width_px": 704,
+    "box": [
+      144,
+      1342,
+      936,
+      1458
+    ],
+    "cut": 6,
+    "display_lines": [
+      "息止めの合図は装置から"
+    ],
+    "center_face_overlap": true,
+    "face_boxes": [
+      [
+        486.0,
+        729.6,
+        766.8,
+        998.4000000000001
+      ]
+    ]
+  },
+  {
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_voice_reaches_20261214_samples\\portrait_rebuild_v1\\07_speaking.png",
+    "source_sha256": "05bcecc17f8dcd1ef5591a0aea7b660634f6b39297db1bb98575a3854e4ebcd9",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_voice_reaches_20261214_samples\\portrait_rebuild_v1\\telop_frames_review_v1\\telop_07.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "text": "気分が悪いときは声で",
+    "characters": 10,
+    "lines": 1,
+    "position": "下中央",
+    "x_center": 540,
+    "y_center": 1400,
+    "font_px": 64,
+    "highlight": "声",
+    "max_line_width_px": 640,
+    "box": [
+      176,
+      1342,
+      904,
+      1458
+    ],
+    "cut": 7,
+    "display_lines": [
+      "気分が悪いときは声で"
+    ],
+    "center_face_overlap": true,
+    "face_boxes": [
+      [
+        486.0,
+        729.6,
+        766.8,
+        998.4000000000001
+      ]
+    ]
+  },
+  {
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_voice_reaches_20261214_samples\\portrait_rebuild_v1\\08_before_exam.png",
+    "source_sha256": "68891305b064ad73e82c01e4e76df8e53088ca31cefb0113504152e6b51b8736",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_voice_reaches_20261214_samples\\portrait_rebuild_v1\\telop_frames_review_v1\\telop_08.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "text": "横になる前に一言",
+    "characters": 8,
+    "lines": 1,
+    "position": "中央",
+    "x_center": 540,
+    "y_center": 960,
+    "font_px": 64,
+    "highlight": "",
+    "max_line_width_px": 512,
+    "box": [
+      240,
+      902,
+      840,
+      1018
+    ],
+    "cut": 8,
+    "display_lines": [
+      "横になる前に一言"
+    ],
+    "center_face_overlap": false,
+    "face_boxes": [
+      [
+        75.60000000000001,
+        288.0,
+        388.8,
+        652.8000000000001
+      ],
+      [
+        702.0,
+        268.8,
+        1069.2,
+        672.0
+      ]
+    ]
+  },
+  {
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_voice_reaches_20261214_samples\\portrait_rebuild_v1\\09_question.png",
+    "source_sha256": "6816b65bc15381586025f4d437e8f25b6a1082a892551f050548f0f8e0412ade",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_voice_reaches_20261214_samples\\portrait_rebuild_v1\\telop_frames_review_v1\\telop_09.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "text": "声は操作室に届きますか？",
+    "characters": 12,
+    "lines": 1,
+    "position": "中央",
+    "x_center": 540,
+    "y_center": 960,
+    "font_px": 64,
+    "highlight": "",
+    "max_line_width_px": 768,
+    "box": [
+      112,
+      902,
+      968,
+      1018
+    ],
+    "cut": 9,
+    "display_lines": [
+      "声は操作室に届きますか？"
+    ],
+    "center_face_overlap": false,
+    "face_boxes": [
+      [
+        43.2,
+        288.0,
+        410.4,
+        729.6
+      ],
+      [
+        691.2,
+        268.8,
+        1069.2,
+        768.0
+      ]
+    ]
+  },
+  {
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_voice_reaches_20261214_samples\\portrait_rebuild_v1\\10_save_background.png",
+    "source_sha256": "6816b65bc15381586025f4d437e8f25b6a1082a892551f050548f0f8e0412ade",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_voice_reaches_20261214_samples\\portrait_rebuild_v1\\telop_frames_review_v1\\telop_10.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "text": "検査前に見返すため保存",
+    "characters": 11,
+    "lines": 1,
+    "position": "中央",
+    "x_center": 540,
+    "y_center": 960,
+    "font_px": 64,
+    "highlight": "保存",
+    "max_line_width_px": 704,
+    "box": [
+      144,
+      902,
+      936,
+      1018
+    ],
+    "cut": 10,
+    "display_lines": [
+      "検査前に見返すため保存"
+    ],
+    "center_face_overlap": false,
+    "face_boxes": [
+      [
+        43.2,
+        288.0,
+        410.4,
+        729.6
+      ],
+      [
+        691.2,
+        268.8,
+        1069.2,
+        768.0
+      ]
+    ]
+  }
+]

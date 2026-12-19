@@ -1,0 +1,33 @@
+画像計画 2026年12月14日 CT中の声
+最新の確認方針（以下の旧生成条件に優先）
+ユーザー承認済み長尺画像をそのまま確認用としてコピー。
+review_A_approved_longform_staff_patient.png は長尺S3 C5の元画像。
+review_B_approved_longform_patient.png は長尺S4 C1の元画像。
+人物は長尺のPATIENT_F50_001とRT_TECH_001に合わせる。
+承認済み元画像の同一検査着・白い靴下を基準とする。
+後頭部が枕または寝台に接して支えられていればよい。枕の除去や頭部の一律水平化を要求しない。
+寝台の移動軸がガントリ開口部の中心を通ること、装置・寝台・人物の比率を承認済み画像に合わせる。
+今回の2枚は横長1920x1080の元画像を維持。縦長構成は未確定。
+Aはスタッフがそばで確認する場面。承認台本の「扉へ向かう」動作は含まれないため、今回の候補の差分として明示する。
+旧v2〜v5は今回の採用対象から外す。下記は旧計画・旧生成条件の記録。
+
+確認用は01のみ。縦9:16、実写調。
+患者 PATIENT_F40_001。全カット共通服装 F:/ANRYCAMPANY/ANRYCAMPANY/Characters/_clothing_variants_20260630/PATIENT_F40_001_exam_gown.png
+診療放射線技師 RT_TECH_001。服装参照 F:/ANRYCAMPANY/ANRYCAMPANY/Characters/RT_TECH_001/front.png
+01 検査台で自然に仰向けになる受診者。診療放射線技師が扉へ向かう。確認用 sample_01_hook_v2.png。
+02 受診者側から閉まる扉を見る。表情を見せるために首を上げない。
+03 操作室の窓越しの診療放射線技師。
+04 CT装置のマイク部分の寄り。実機の位置を確認して構図決定。
+05 操作室の患者観察モニター。氏名・ID・病院名は表示しない。
+06 検査台で装置内の録音音声による息止めの合図を聞く受診者。診療放射線技師のマイク操作は描かない。部位に合った姿勢はこのカット制作前に確認。
+07 仰向けのまま声をかける受診者。首と上体は上げない。
+08 検査前、更衣室から出た受診者に診療放射線技師が声をかける。同一検査着。
+09 受診者が診療放射線技師に声の届き方を尋ねる。
+10 09とつながる落ち着いた実写背景。質問と保存案内の配置は後工程。
+今回の人物と服装はCodexの選択。確認用01の人物照合は両名合格。初回案は頭部挙上があるため不採用、修正版v2を提示。
+
+生成方式 image_gen 内蔵ツール
+確認用01 最終プロンプト
+PATIENT_F40_001 and RT_TECH_001 identity lock. Same registered people, no new person, no substitute face. Use reference 1 for patient's exact face, reference 2 for technologist's exact face and navy scrubs/white shoes/unreadable badge, reference 3 for patient's exact warm light-gray examination tunic and matching pants. Do not change age, hairstyle, body type or required clothing. Patient Japanese woman 42-48 with shoulder-above dark brown bob; technologist Japanese woman 30 with low ponytail. Photorealistic-natural clinical photo, portrait 9:16 single image, no collage, no text, no captions or logos. Scene 01: bright calm realistic modern CT room. Patient lies completely supine on narrow CT table head toward short donut CT gantry, neck neutral on very low head support, body flat, arms resting by sides during preparation, bare feet on table, no slippers on table. Three-quarter side wide view shows CT gantry/table and both people. Technologist near open doorway turns gently toward patient while departing for control room, reassuring neutral expression. Natural anatomy and realistic equipment. No raised head, no sitting or neck craning, no long MRI tunnel, no extra people, no fear drama. Faces must retain reference identity even from natural side angles. Keep coherent room spatial layout. No graphic sound waves.
+CRITICAL POSTURE OVERRIDE: Patient's torso, shoulders, neck and head must all rest horizontally at the same level. Camera looks slightly down from side. Her face points directly upward at ceiling, back of skull resting on head support only 1-2cm thick. NO thick pillow, NO wedge, NO raised backrest, NO flexed neck, NO head lifted for eye contact. Shoulders flat against mattress and chin neutral. Patient is not looking at technologist. Keep patient's registered identity in a natural upward-facing profile. CT table is flat horizontal, no angled section. The first attempt raised her head and upper torso; avoid that completely.
+

@@ -1,0 +1,337 @@
+[
+  {
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\mri_series\\mri_magnetic_denture_reservation_20261213_samples\\sample_01_reservation.png",
+    "source_sha256": "3a5054d5e7dbdb9071c1078d9bc395c29836f06550325d032a326139b0d08702",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\mri_series\\mri_magnetic_denture_reservation_20261213_samples\\telop_review_v1\\telop_01.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "text": "磁石式の入れ歯はMRI予約時に伝える",
+    "characters": 18,
+    "lines": 2,
+    "position": "上中央",
+    "x_center": 540,
+    "y_center": 460,
+    "font_px": 64,
+    "highlight": "磁石式",
+    "max_line_width_px": 566,
+    "box": [
+      213,
+      360,
+      867,
+      560
+    ],
+    "source_size": [
+      941,
+      1672
+    ],
+    "canvas_fit": "contain; aspect ratio preserved; centered plain margins",
+    "cut": 1,
+    "display_lines": [
+      "磁石式の入れ歯は",
+      "MRI予約時に伝える"
+    ]
+  },
+  {
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\mri_series\\mri_magnetic_denture_reservation_20261213_samples\\cut_02_case_question.png",
+    "source_sha256": "4a4fcbb7d749d813b4c557b2bb2e8f05fdfc678173b685b65c3e9554a2546d3c",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\mri_series\\mri_magnetic_denture_reservation_20261213_samples\\telop_review_v1\\telop_02.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "text": "入れ歯も伝えるの？",
+    "characters": 9,
+    "lines": 1,
+    "position": "上中央",
+    "x_center": 540,
+    "y_center": 460,
+    "font_px": 64,
+    "highlight": "",
+    "max_line_width_px": 576,
+    "box": [
+      208,
+      402,
+      872,
+      518
+    ],
+    "source_size": [
+      941,
+      1672
+    ],
+    "canvas_fit": "contain; aspect ratio preserved; centered plain margins",
+    "cut": 2,
+    "display_lines": [
+      "入れ歯も伝えるの？"
+    ]
+  },
+  {
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\mri_series\\mri_magnetic_denture_reservation_20261213_samples\\cut_03_mri_v2.png",
+    "source_sha256": "5fa5117d1bf0a41c4c2e10f9fa7d01eb3822d19345dc17bf00ab501656807c95",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\mri_series\\mri_magnetic_denture_reservation_20261213_samples\\telop_review_v1\\telop_03.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "text": "MRIは強い磁石を使う",
+    "characters": 11,
+    "lines": 1,
+    "position": "中央",
+    "x_center": 540,
+    "y_center": 960,
+    "font_px": 64,
+    "highlight": "磁石",
+    "max_line_width_px": 630,
+    "box": [
+      181,
+      902,
+      899,
+      1018
+    ],
+    "source_size": [
+      941,
+      1672
+    ],
+    "canvas_fit": "contain; aspect ratio preserved; centered plain margins",
+    "cut": 3,
+    "display_lines": [
+      "MRIは強い磁石を使う"
+    ]
+  },
+  {
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\mri_series\\mri_magnetic_denture_reservation_20261213_samples\\cut_04_case_questionnaire.png",
+    "source_sha256": "f832570a29aa435596a79d56d109149a5c65fac25d50ca103ebf40bda6ca023b",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\mri_series\\mri_magnetic_denture_reservation_20261213_samples\\telop_review_v1\\telop_04.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "text": "磁石式かどうかを確認",
+    "characters": 10,
+    "lines": 1,
+    "position": "中央",
+    "x_center": 540,
+    "y_center": 960,
+    "font_px": 64,
+    "highlight": "磁石式",
+    "max_line_width_px": 640,
+    "box": [
+      176,
+      902,
+      904,
+      1018
+    ],
+    "source_size": [
+      941,
+      1672
+    ],
+    "canvas_fit": "contain; aspect ratio preserved; centered plain margins",
+    "cut": 4,
+    "display_lines": [
+      "磁石式かどうかを確認"
+    ]
+  },
+  {
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\mri_series\\mri_magnetic_denture_reservation_20261213_samples\\cut_05_denture_case.png",
+    "source_sha256": "24d7d911837e971984bd8240628f560155b7472cf51a142537285518671e2c51",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\mri_series\\mri_magnetic_denture_reservation_20261213_samples\\telop_review_v1\\telop_05.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "text": "取り外せる入れ歯は案内に沿って外す",
+    "characters": 17,
+    "lines": 2,
+    "position": "中央",
+    "x_center": 540,
+    "y_center": 960,
+    "font_px": 64,
+    "highlight": "",
+    "max_line_width_px": 576,
+    "box": [
+      208,
+      860,
+      872,
+      1060
+    ],
+    "source_size": [
+      941,
+      1672
+    ],
+    "canvas_fit": "contain; aspect ratio preserved; centered plain margins",
+    "cut": 5,
+    "display_lines": [
+      "取り外せる入れ歯は",
+      "案内に沿って外す"
+    ]
+  },
+  {
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\mri_series\\mri_magnetic_denture_reservation_20261213_samples\\sample_06_interview.png",
+    "source_sha256": "a2f625a2c88bbf6fc89c4448cf1202f340d9475fb6de9553ecb8e0dfbf3b9d49",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\mri_series\\mri_magnetic_denture_reservation_20261213_samples\\telop_review_v1\\telop_06.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "text": "口に残る土台も確認する場合があります",
+    "characters": 18,
+    "lines": 2,
+    "position": "下中央",
+    "x_center": 540,
+    "y_center": 1400,
+    "font_px": 64,
+    "highlight": "土台",
+    "max_line_width_px": 704,
+    "box": [
+      144,
+      1300,
+      936,
+      1500
+    ],
+    "source_size": [
+      941,
+      1672
+    ],
+    "canvas_fit": "contain; aspect ratio preserved; centered plain margins",
+    "cut": 6,
+    "display_lines": [
+      "口に残る土台も",
+      "確認する場合があります"
+    ]
+  },
+  {
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\mri_series\\mri_magnetic_denture_reservation_20261213_samples\\cut_07_phone_question_v2.png",
+    "source_sha256": "1675e760e8e74d90b75c69769c7f2a9c0da481fd9c9c15aa12ea2714a4821790",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\mri_series\\mri_magnetic_denture_reservation_20261213_samples\\telop_review_v1\\telop_07.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "text": "種類が不明でも予約先へ",
+    "characters": 11,
+    "lines": 1,
+    "position": "中央",
+    "x_center": 540,
+    "y_center": 960,
+    "font_px": 64,
+    "highlight": "",
+    "max_line_width_px": 704,
+    "box": [
+      144,
+      902,
+      936,
+      1018
+    ],
+    "source_size": [
+      992,
+      1586
+    ],
+    "canvas_fit": "contain; aspect ratio preserved; centered plain margins",
+    "cut": 7,
+    "display_lines": [
+      "種類が不明でも予約先へ"
+    ]
+  },
+  {
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\mri_series\\mri_magnetic_denture_reservation_20261213_samples\\cut_08_phone_listening_v2.png",
+    "source_sha256": "2126f5faf2844fea55493870425eabc9194fe41d26c84b10a01046875b3f8a17",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\mri_series\\mri_magnetic_denture_reservation_20261213_samples\\telop_review_v1\\telop_08.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "text": "準備は予約先の案内で",
+    "characters": 10,
+    "lines": 1,
+    "position": "中央",
+    "x_center": 540,
+    "y_center": 960,
+    "font_px": 64,
+    "highlight": "",
+    "max_line_width_px": 640,
+    "box": [
+      176,
+      902,
+      904,
+      1018
+    ],
+    "source_size": [
+      941,
+      1672
+    ],
+    "canvas_fit": "contain; aspect ratio preserved; centered plain margins",
+    "cut": 8,
+    "display_lines": [
+      "準備は予約先の案内で"
+    ]
+  },
+  {
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\mri_series\\mri_magnetic_denture_reservation_20261213_samples\\cut_09_10_phone_cta.png",
+    "source_sha256": "75b5d5aeba3e8ba1a54bd43328310bc6c37d21b89d01ca16b1bba5aaeaeb3a50",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\mri_series\\mri_magnetic_denture_reservation_20261213_samples\\telop_review_v1\\telop_09.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "text": "磁石式の入れ歯ですMRI前の準備は？",
+    "characters": 18,
+    "lines": 2,
+    "position": "上中央",
+    "x_center": 540,
+    "y_center": 460,
+    "font_px": 64,
+    "highlight": "磁石式",
+    "max_line_width_px": 576,
+    "box": [
+      208,
+      360,
+      872,
+      560
+    ],
+    "source_size": [
+      941,
+      1672
+    ],
+    "canvas_fit": "contain; aspect ratio preserved; centered plain margins",
+    "cut": 9,
+    "display_lines": [
+      "磁石式の入れ歯です",
+      "MRI前の準備は？"
+    ]
+  },
+  {
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\mri_series\\mri_magnetic_denture_reservation_20261213_samples\\cut_09_10_phone_cta.png",
+    "source_sha256": "75b5d5aeba3e8ba1a54bd43328310bc6c37d21b89d01ca16b1bba5aaeaeb3a50",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\mri_series\\mri_magnetic_denture_reservation_20261213_samples\\telop_review_v1\\telop_10.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "text": "予約の電話で見返せるよう保存",
+    "characters": 14,
+    "lines": 2,
+    "position": "上中央",
+    "x_center": 540,
+    "y_center": 460,
+    "font_px": 64,
+    "highlight": "保存",
+    "max_line_width_px": 512,
+    "box": [
+      240,
+      360,
+      840,
+      560
+    ],
+    "source_size": [
+      941,
+      1672
+    ],
+    "canvas_fit": "contain; aspect ratio preserved; centered plain margins",
+    "cut": 10,
+    "display_lines": [
+      "予約の電話で",
+      "見返せるよう保存"
+    ]
+  }
+]

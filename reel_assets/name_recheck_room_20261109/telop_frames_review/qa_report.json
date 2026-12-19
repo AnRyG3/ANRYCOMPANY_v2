@@ -1,0 +1,277 @@
+[
+  {
+    "cut": 1,
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\name_recheck_room_20261109\\sample_01_room_entrance_v3_A.png",
+    "source_sha256": "f5dfa4dbe7cc3302943505b1710b50824230e42510f0b4e2cb88ee2ed81ccd5a",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\name_recheck_room_20261109\\telop_frames_review\\telop_01.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "text": "撮影室でまた名前？",
+    "characters": 9,
+    "lines": 1,
+    "position": "下中央",
+    "x_center": 540,
+    "y_center": 1400,
+    "font_px": 64,
+    "highlight": "",
+    "max_line_width_px": 576,
+    "box": [
+      208,
+      1342,
+      872,
+      1458
+    ]
+  },
+  {
+    "cut": 2,
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\name_recheck_room_20261109\\cut_02_patient_puzzled.png",
+    "source_sha256": "37775f83b0398ad4a4cc9132002d224f8ffa6d69ef641ccc5876addb1be98d49",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\name_recheck_room_20261109\\telop_frames_review\\telop_02.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "text": "取り違えを防ぐため",
+    "characters": 9,
+    "lines": 1,
+    "position": "下中央",
+    "x_center": 540,
+    "y_center": 1400,
+    "font_px": 64,
+    "highlight": "取り違え",
+    "max_line_width_px": 576,
+    "box": [
+      208,
+      1342,
+      872,
+      1458
+    ]
+  },
+  {
+    "cut": 3,
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\name_recheck_room_20261109\\cut_03_technologist_asks.png",
+    "source_sha256": "a2344bbb7956715831cae779841844523dde991c67cbc68095bfbd0cec64722c",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\name_recheck_room_20261109\\telop_frames_review\\telop_03.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "text": "撮影前にも本人確認",
+    "characters": 9,
+    "lines": 1,
+    "position": "下中央",
+    "x_center": 540,
+    "y_center": 1400,
+    "font_px": 64,
+    "highlight": "",
+    "max_line_width_px": 576,
+    "box": [
+      208,
+      1342,
+      872,
+      1458
+    ]
+  },
+  {
+    "cut": 4,
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\name_recheck_room_20261109\\cut_04_technologist_checks.png",
+    "source_sha256": "842c15219b2421cf77a5c24f0072019dc1dfe3b56f3c5432ec25e74d74a75d94",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\name_recheck_room_20261109\\telop_frames_review\\telop_04.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "text": "似た名前の方もいます",
+    "characters": 10,
+    "lines": 1,
+    "position": "下中央",
+    "x_center": 540,
+    "y_center": 1400,
+    "font_px": 64,
+    "highlight": "",
+    "max_line_width_px": 640,
+    "box": [
+      176,
+      1342,
+      904,
+      1458
+    ]
+  },
+  {
+    "cut": 5,
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\name_recheck_room_20261109\\cut_05_patient_looks_up.png",
+    "source_sha256": "d9910384ead6cc2d3f2f6a29712d0aac2d5d1ddf4ca4d6bc672e21bedec9c1ac",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\name_recheck_room_20261109\\telop_frames_review\\telop_05.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "text": "「はい」だけでは確かめにくい",
+    "characters": 14,
+    "lines": 2,
+    "position": "下中央",
+    "x_center": 540,
+    "y_center": 1400,
+    "font_px": 64,
+    "highlight": "",
+    "max_line_width_px": 512,
+    "box": [
+      240,
+      1300,
+      840,
+      1500
+    ]
+  },
+  {
+    "cut": 6,
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\name_recheck_room_20261109\\sample_06_self_identification_v3_A.png",
+    "source_sha256": "8f0641b7f36d5276c8d2161927d53e2b6f66719e56030c6e76e8b672682f2da5",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\name_recheck_room_20261109\\telop_frames_review\\telop_06.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "text": "フルネームで名乗る",
+    "characters": 9,
+    "lines": 1,
+    "position": "下中央",
+    "x_center": 540,
+    "y_center": 1400,
+    "font_px": 64,
+    "highlight": "フルネーム",
+    "max_line_width_px": 576,
+    "box": [
+      208,
+      1342,
+      872,
+      1458
+    ]
+  },
+  {
+    "cut": 7,
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\name_recheck_room_20261109\\cut_07_additional_check.png",
+    "source_sha256": "a3623028c81c042646cfc67e1c9f9d97921a55fa896f2cfdf38c6a8d12cf200d",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\name_recheck_room_20261109\\telop_frames_review\\telop_07.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "text": "生年月日なども確認",
+    "characters": 9,
+    "lines": 1,
+    "position": "下中央",
+    "x_center": 540,
+    "y_center": 1400,
+    "font_px": 64,
+    "highlight": "生年月日",
+    "max_line_width_px": 576,
+    "box": [
+      208,
+      1342,
+      872,
+      1458
+    ]
+  },
+  {
+    "cut": 8,
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\name_recheck_room_20261109\\cut_08_follow_guidance.png",
+    "source_sha256": "33f88c6b3409b45fe560755f6989e933af7e27d34d31367b09399fc046407d0c",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\name_recheck_room_20261109\\telop_frames_review\\telop_08.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "text": "案内に沿って答える",
+    "characters": 9,
+    "lines": 1,
+    "position": "下中央",
+    "x_center": 540,
+    "y_center": 1400,
+    "font_px": 64,
+    "highlight": "",
+    "max_line_width_px": 576,
+    "box": [
+      208,
+      1342,
+      872,
+      1458
+    ]
+  },
+  {
+    "cut": 9,
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\name_recheck_room_20261109\\cut_09_patient_reassured.png",
+    "source_sha256": "91ce9b5b2ebc0e168bdd751d1111aa5176453448c4107c9c42627242e63a437a",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\name_recheck_room_20261109\\telop_frames_review\\telop_09.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "text": "確認には理由があります",
+    "characters": 11,
+    "lines": 1,
+    "position": "中央",
+    "x_center": 540,
+    "y_center": 960,
+    "font_px": 64,
+    "highlight": "",
+    "max_line_width_px": 704,
+    "box": [
+      144,
+      902,
+      936,
+      1018
+    ]
+  },
+  {
+    "cut": 10,
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\name_recheck_room_20261109\\cut_10_self_identification_reprise.png",
+    "source_sha256": "f5496099a12c3876d9ecd9add9e3de1341d209c105b3724ffc286de529a30cd8",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\name_recheck_room_20261109\\telop_frames_review\\telop_10.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "text": "自分の言葉で名乗る",
+    "characters": 9,
+    "lines": 1,
+    "position": "中央",
+    "x_center": 540,
+    "y_center": 960,
+    "font_px": 64,
+    "highlight": "名乗る",
+    "max_line_width_px": 576,
+    "box": [
+      208,
+      902,
+      872,
+      1018
+    ]
+  },
+  {
+    "cut": 11,
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\name_recheck_room_20261109\\cut_11_save_cta_background.png",
+    "source_sha256": "a980c791ae1ecf594d43845910b7e97354e0d67687fcd3ffcc0799354038ebaf",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\name_recheck_room_20261109\\telop_frames_review\\telop_11.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "text": "次に聞かれたら見返せるよう保存",
+    "characters": 15,
+    "lines": 2,
+    "position": "中央",
+    "x_center": 540,
+    "y_center": 960,
+    "font_px": 64,
+    "highlight": "保存",
+    "max_line_width_px": 512,
+    "box": [
+      240,
+      860,
+      840,
+      1060
+    ]
+  }
+]

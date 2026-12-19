@@ -1,0 +1,176 @@
+{
+  "speaker": "もち子さん",
+  "style": {
+    "name": "ノーマル",
+    "id": 20,
+    "type": "streaming_talk"
+  },
+  "speedScale": 1.15,
+  "additional_speed_change": false,
+  "duration_seconds": 38.13333333333333,
+  "voice_gain_db": 6.5,
+  "bgm_db": -40,
+  "bgm": "F:\\ANRYCAMPANY\\01_ショート動画_リール_YouTubeShorts\\インスタリール用\\BGM フリー素材\\Kind_Heart.mp3",
+  "final_bgm_tail_seconds": 1,
+  "cuts": [
+    {
+      "cut": 1,
+      "source": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_underwear_clasp_20261213_samples\\01_hook_back_clasp_v3.png",
+      "source_sha256": "250392ed7a695ecefaa1da9580fa400c1b7a903a87f05cead12a9710c981a5cc",
+      "telop": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_underwear_clasp_20261213_samples\\telop_frames_review_v1\\telop_01.png",
+      "telop_sha256": "b77441d104144a320eead7add760adeaa997b2561bb23a4fa9e1c0fd82066db3",
+      "voice": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_underwear_clasp_20261213_samples\\audio\\voice_01.wav",
+      "voice_sha256": "8f13f9c8248a875d7ea4fe8aa6b937d1b26b3bdb0da33d01b92689be5521a839",
+      "narration": "迷ったら、検査スタッフへ。",
+      "voice_seconds": 2.1333333333333333,
+      "cut_seconds": 2.1333333333333333,
+      "start_seconds": 0
+    },
+    {
+      "cut": 2,
+      "source": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_underwear_clasp_20261213_samples\\02_back_clasp_detail_v3.png",
+      "source_sha256": "7ba10f98b146e0df4bb16f8a436c1c1f6f4021b4526a7671efde2479772a7789",
+      "telop": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_underwear_clasp_20261213_samples\\telop_frames_review_v1\\telop_02.png",
+      "telop_sha256": "de5d46beb0a168389224609671c6e3f89983411a0eaa9474157aedca31fc0ae5",
+      "voice": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_underwear_clasp_20261213_samples\\audio\\voice_02.wav",
+      "voice_sha256": "34f5220d0bfc1134f1c971138d4dcff97f4edf3e47ddf246595b31782427d120",
+      "narration": "来てから気づくと、どうしようと迷いますよね。",
+      "voice_seconds": 3.2746666666666666,
+      "cut_seconds": 3.3,
+      "start_seconds": 2.1333333333333333
+    },
+    {
+      "cut": 3,
+      "source": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_underwear_clasp_20261213_samples\\03_ct_room_windowless_v2.png",
+      "source_sha256": "d6901a9095b69828697fcb4d53ef0ffa2171f0bcb10bcfe32c3f6d65ff702acd",
+      "telop": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_underwear_clasp_20261213_samples\\telop_frames_review_v1\\telop_03.png",
+      "telop_sha256": "6eac85d1d4a9f9463d6f84ffbffd53ddee6b0792499d30411b94f5ee547cb99b",
+      "voice": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_underwear_clasp_20261213_samples\\audio\\voice_03.wav",
+      "voice_sha256": "8c83c59d4aafb776922f3bb694cab5b734bda0d97503b9b542b0b290cecef592",
+      "narration": "撮影する範囲に金具があると、画像が見えにくくなることがあります。",
+      "voice_seconds": 4.565333333333333,
+      "cut_seconds": 4.566666666666666,
+      "start_seconds": 5.433333333333334
+    },
+    {
+      "cut": 4,
+      "source": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_underwear_clasp_20261213_samples\\04_ct_entrance_ctsize_v6.png",
+      "source_sha256": "2ffa27aa3922ccd9badcf5cb531389ac8c54cf3704e31e9c97ae6982dcb577f2",
+      "telop": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_underwear_clasp_20261213_samples\\telop_frames_review_v1\\telop_04.png",
+      "telop_sha256": "f61f26fdd16225fbd43c92f0f97239c4ccef6a2dc1f62139326b34e7380cc6b4",
+      "voice": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_underwear_clasp_20261213_samples\\audio\\voice_04.wav",
+      "voice_sha256": "002d999cb7c597d253e762969749f69057d2694ede4e15d766823cae4e8c1286",
+      "narration": "外せる金属は、スタッフの案内に沿って外します。",
+      "voice_seconds": 3.5733333333333333,
+      "cut_seconds": 3.6,
+      "start_seconds": 10.0
+    },
+    {
+      "cut": 5,
+      "source": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_underwear_clasp_20261213_samples\\05_gown.png",
+      "source_sha256": "0582d0506990575d8ffe8ca8356a359121c06fb1d1f1c1be679a40fa67d49a0e",
+      "telop": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_underwear_clasp_20261213_samples\\telop_frames_review_v1\\telop_05.png",
+      "telop_sha256": "a461fe0e4b92700867a71d1ed467cc0498e68058112e22d495e51ac0ed9bc85a",
+      "voice": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_underwear_clasp_20261213_samples\\audio\\voice_05.wav",
+      "voice_sha256": "69ac5aff14d0246ab5dfc57ac3469638b1f60a5883b9ac6004f76162a8126fdf",
+      "narration": "衣類に金具がある場合は、検査着に着替えることもあります。",
+      "voice_seconds": 3.8826666666666667,
+      "cut_seconds": 3.9,
+      "start_seconds": 13.6
+    },
+    {
+      "cut": 6,
+      "source": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_underwear_clasp_20261213_samples\\06_changing_room.png",
+      "source_sha256": "17d7fc46b1e30f3fe70082529052edef357b10f2cc1bce727cd539359d43bc7c",
+      "telop": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_underwear_clasp_20261213_samples\\telop_frames_review_v1\\telop_06.png",
+      "telop_sha256": "52648cbc056851058b89060f850c96dda2c54bd7582ff578f4bd61596b82da86",
+      "voice": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_underwear_clasp_20261213_samples\\audio\\voice_06.wav",
+      "voice_sha256": "be700bd3e1c425d4e04c3c2cbd78ea4fff8cdfe8b2db0b4d671302db3f67551e",
+      "narration": "着替えの場所や下着の扱いは、その場で案内があります。",
+      "voice_seconds": 3.808,
+      "cut_seconds": 3.8333333333333335,
+      "start_seconds": 17.5
+    },
+    {
+      "cut": 7,
+      "source": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_underwear_clasp_20261213_samples\\07_home_clothes.png",
+      "source_sha256": "17dca1e50674e6673dee3159bc4186be840117f156ab3a5567eaf2587c1c5414",
+      "telop": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_underwear_clasp_20261213_samples\\telop_frames_review_v1\\telop_07.png",
+      "telop_sha256": "199edf383c7b0ab64084ac48278168c0005a9503df523c5d90406e1f5334ec3a",
+      "voice": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_underwear_clasp_20261213_samples\\audio\\voice_07.wav",
+      "voice_sha256": "33ef5b4b2f45fca2731d744fbbdf7b0782602c483cfd34640ab7b096c225168a",
+      "narration": "金属のない服での来院を、勧める案内もあります。",
+      "voice_seconds": 3.6373333333333333,
+      "cut_seconds": 3.6666666666666665,
+      "start_seconds": 21.333333333333332
+    },
+    {
+      "cut": 8,
+      "source": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_underwear_clasp_20261213_samples\\08_appointment.png",
+      "source_sha256": "8b40fa32606ab028b8f3921676cb0d5f7f7d2bcd243d93668e0a4b9f7d62d747",
+      "telop": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_underwear_clasp_20261213_samples\\telop_frames_review_v1\\telop_08.png",
+      "telop_sha256": "4d3625ee794ad53d93daeb40b7c819b6cee3cce623f6ca79330038844eaa4f07",
+      "voice": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_underwear_clasp_20261213_samples\\audio\\voice_08.wav",
+      "voice_sha256": "a454c274d56d0e341652706fb7306252b165cffb2fada364392c763145f455ef",
+      "narration": "予約票に服装の案内があるときは、そこを見てください。",
+      "voice_seconds": 3.9146666666666667,
+      "cut_seconds": 3.933333333333333,
+      "start_seconds": 25.0
+    },
+    {
+      "cut": 9,
+      "source": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_underwear_clasp_20261213_samples\\09_reassurance.png",
+      "source_sha256": "a86f17c1331c5f17802a27676524c463b13b9684d035e0dcdcc4d750b4d222d3",
+      "telop": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_underwear_clasp_20261213_samples\\telop_frames_review_v1\\telop_09.png",
+      "telop_sha256": "90120ad3b6a1eca8cc214a765e24381788310d0883bb2951fbc7bb555c34ca06",
+      "voice": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_underwear_clasp_20261213_samples\\audio\\voice_09.wav",
+      "voice_sha256": "ef50e2e05fd895a7e9e5ac1d74f8de8e020ad196372395b6c12f1321d37399cd",
+      "narration": "下着をどうするか迷ったら、その場でスタッフに聞いて大丈夫です。",
+      "voice_seconds": 4.224,
+      "cut_seconds": 4.233333333333333,
+      "start_seconds": 28.933333333333334
+    },
+    {
+      "cut": 10,
+      "source": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_underwear_clasp_20261213_samples\\10_save.png",
+      "source_sha256": "a768981853c8d965ca9a4aab4f27f757c428fee80ed890fd99c7155fd31e0ff7",
+      "telop": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_underwear_clasp_20261213_samples\\telop_frames_review_v1\\telop_10.png",
+      "telop_sha256": "dfed2060d6c15e2ff19b8501ca78df9fa1eec62dfc01d96f14c9d464edefe816",
+      "voice": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_underwear_clasp_20261213_samples\\audio\\voice_10.wav",
+      "voice_sha256": "a43699940fecdf27d548c452cf4ffc180124709c29551796ce7edcf9b5cd19e5",
+      "narration": "次のCTの前に見返せるよう、保存しておいてください。",
+      "voice_seconds": 3.957333333333333,
+      "cut_seconds": 4.966666666666667,
+      "start_seconds": 33.166666666666664
+    }
+  ],
+  "video": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_underwear_clasp_20261213_samples\\video\\腹部CT_金具付きの下着_もち子さん1p15_1080x1920.mp4",
+  "verification": {
+    "full_decode": true,
+    "ten_cuts_extracted": true,
+    "locked_hashes_unchanged": true,
+    "reading_and_accent_query_review": true,
+    "auditory_review": "unverified_audio_input_not_supported",
+    "max_internal_silence_seconds": 0.518687,
+    "final_audio_loudness": {
+      "input_i": "-17.90",
+      "input_tp": "-0.34",
+      "input_lra": "3.50",
+      "input_thresh": "-28.46",
+      "output_i": "-17.66",
+      "output_tp": "-1.50",
+      "output_lra": "2.20",
+      "output_thresh": "-28.08",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.34"
+    },
+    "video_tool_full_window_review": {
+      "window_seconds": [
+        0,
+        38.133
+      ],
+      "frames_reviewed": 10,
+      "audio_returned_but_not_perceivable": true
+    }
+  }
+}

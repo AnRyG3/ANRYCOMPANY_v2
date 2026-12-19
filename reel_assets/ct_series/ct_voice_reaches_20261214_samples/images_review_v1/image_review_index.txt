@@ -1,0 +1,64 @@
+12月14日 CT中の声 画像確認用一覧
+01は採用済み。02〜10は今回の確認対象。
+横長の画像セット。縦長化とテロップは別段階。
+患者 PATIENT_F50_001。承認済み長尺の検査着と白い靴下を維持。
+患者服装・姿勢基準 F:/ANRYCAMPANY/reel_assets/ct_series/ct_voice_reaches_20261214_samples/sample_01_staff_pose_v2.png
+診療放射線技師 RT_TECH_001。ネイビースクラブ、白い靴。
+04の細部は長尺採用画像を基準に生成した音声パネル。実機のマイク位置は未照合。
+10は09と同一画像。
+
+01_staff_at_door.png
+採用済み冒頭。扉の手前で声かけ
+元画像 F:/ANRYCAMPANY/reel_assets/ct_series/ct_voice_reaches_20261214_samples/sample_01_staff_pose_v2.png
+
+02_door_closed.png
+退室後の閉まった扉
+元画像 C:/Users/maruk/.codex/generated_images/01a24a68-0722-7bd0-877f-e8d77ff801f3/exec-e3338b83-29b1-433e-847e-8bbd5652fcbd.png
+
+03_control_room_window.png
+窓越しの操作室
+元画像 C:/Users/maruk/.codex/generated_images/01a24a68-0722-7bd0-877f-e8d77ff801f3/exec-150a1e14-8c6f-4a28-8476-7814e437602d.png
+
+04_gantry_audio_panel.png
+長尺画像の装置内音声パネルの寄り。実機のマイク位置の照合は未実施
+元画像 C:/Users/maruk/.codex/generated_images/01a24a68-0722-7bd0-877f-e8d77ff801f3/exec-cc8d0839-1d6b-4a60-a915-6a78b54e0020.png
+
+05_observation_monitor.png
+長尺採用画像。観察モニター
+元画像 F:/ANRYCAMPANY/reel_assets/ct_longform_youtube_samples/img_01_20261024/scene04_cut05_rt_monitor_patient_RT_TECH_001_PATIENT_F50_001_16x9.png
+
+06_listening_audio.png
+長尺採用画像。装置音声の合図を聞く
+元画像 F:/ANRYCAMPANY/reel_assets/ct_longform_youtube_samples/scene04_new_screens_candidate_20261110/scene04_screen05_listening_PATIENT_F50_001_1920x1080.png
+
+07_speaking_on_table.png
+長尺採用画像。仰向けのまま声をかける
+元画像 F:/ANRYCAMPANY/reel_assets/ct_longform_youtube_samples/scene04_new_screens_candidate_20261110/scene04_screen07_intercom_PATIENT_F50_001_RT_TECH_001_1920x1080_v2.png
+
+08_before_exam.png
+更衣室から出た受診者への声かけ
+元画像 C:/Users/maruk/.codex/generated_images/01a24a68-0722-7bd0-877f-e8d77ff801f3/exec-5c80efca-839e-4707-bcd9-874b51988428.png
+
+09_patient_question.png
+受診者が質問
+元画像 C:/Users/maruk/.codex/generated_images/01a24a68-0722-7bd0-877f-e8d77ff801f3/exec-4221e253-5bca-45b7-b8f4-790f2e207336.png
+
+10_save_background.png
+09と同一背景。保存案内の文字は後工程
+元画像 C:/Users/maruk/.codex/generated_images/01a24a68-0722-7bd0-877f-e8d77ff801f3/exec-4221e253-5bca-45b7-b8f4-790f2e207336.png
+
+新規生成プロンプト（内蔵image_gen）
+p02
+PATIENT_F50_001 and RT_TECH_001 identity lock, same registered people, no new person, no substitute face. Exact faces, ages (patient 52-58, staff 30), hairstyles, body types and clothing. Image 1 is accepted CT scene: patient in light warm-gray short-sleeve examination tunic and matching pants with white socks, staff in navy scrubs white shoes. No changes to patient clothes, no cardigan. Same CT and room. No raised head: occiput rests visibly on same flat gray pillow as accepted frame, preserve natural patient posture. Photorealistic clinical image, landscape 16:9, no text, labels, logos, no extra people. EDIT image 1, same exact camera and scene. Keep patient, pillow, CT, table, carts and ALL geometry unchanged. Remove technologist from doorway, no staff in examination room. Close the same tan door on left with same metal silver horizontal lever handle, same narrow window, same frame. Closed door visible on left. Patient's head remains on gray pillow, face toward ceiling, never twist or lift neck to look at door. Calm mild reflective expression unchanged. This depicts door after staff exits. No other edits, preserve landscape composition.
+
+p03
+RT_TECH_001 identity lock. Same registered person as image 1 and image 2, no new person or substitute face, preserve exact face, age30, low dark ponytail, navy scrubs, body type. Reference1 defines control room and operator identity. Create view FROM examination room looking THROUGH control-room observation window: same technologist seated at console behind glass. Show staff face in natural three-quarter view, looking attentively down toward console then toward examination room, relaxed shoulders, both hands resting naturally near keyboard, no microphone handling. Main subject framed waist-up through window. Gray metal window frame along edges, two monitors seen from back or side, realistic control room beyond, calm pale green/neutral interior. Patient and CT scanner entirely outside frame. Single person, no extra staff, no readable patient data, hospital name or logos, no text. Photorealistic calm clinical lighting, landscape16:9. Preserve registered character identity rather than generic staff.
+
+p04
+Photorealistic local crop/detail of supplied approved CT image. Create landscape16:9 close-up showing ONLY the existing built-in audio panel above gantry opening: white rectangular module, its existing small circular grille holes and existing black horizontal slot below. Preserve module geometry and original holes/slot exactly as supplied, do not add buttons, cables, external microphones or handheld microphones. Include surrounding curved white gantry surface and small part of opening edge to establish context. No people, no patient, no hands, no names or labels, no overlays, no invented diagrams. Natural clinical lighting and realistic scale. This is a close-up of existing approved equipment, do not redesign it.
+
+p08
+PATIENT_F50_001 and RT_TECH_001 identity lock, same registered people, no new person, no substitute face. Exact faces, ages (patient 52-58, staff 30), hairstyles, body types and clothing. Image 1 is accepted CT scene: patient in light warm-gray short-sleeve examination tunic and matching pants with white socks, staff in navy scrubs white shoes. No changes to patient clothes, no cardigan. Same CT and room. No raised head: occiput rests visibly on same flat gray pillow as accepted frame, preserve natural patient posture. Photorealistic clinical image, landscape 16:9, no text, labels, logos, no extra people. Image 2 is patient face identity reference only, image 3 staff face. New scene 08 BEFORE lying down: patient has just emerged from a small changing cubicle with a pale curtain at left, already in SAME pale-gray short-sleeve examination tunic with simple V neckline and same pants from image 1. Medium waist-up shot keeps footwear outside frame. Same registered patient and navy scrub technologist standing comfortably near cubicle entrance. Technologist gently addresses patient, relaxed natural posture, slight reassuring open mouth, one small open-hand gesture at waist level. Patient listens, calm and attentive, slight uncertainty not distress. Both feet stationary, pelvis and shoulders aligned, no twisted anatomy. Neutral hospital preparation area, pale green walls match exam room, no CT visible, no door hardware needed. No text or symbols, no extra people, keep true age patient 52-58 and technologist30. Do not use patient's cardigan or private clothes.
+
+p09
+PATIENT_F50_001 and RT_TECH_001 identity lock, same registered people, no new person, no substitute face. Exact faces, ages (patient 52-58, staff 30), hairstyles, body types and clothing. Image 1 is accepted CT scene: patient in light warm-gray short-sleeve examination tunic and matching pants with white socks, staff in navy scrubs white shoes. No changes to patient clothes, no cardigan. Same CT and room. No raised head: occiput rests visibly on same flat gray pillow as accepted frame, preserve natural patient posture. Photorealistic clinical image, landscape 16:9, no text, labels, logos, no extra people. Edit reference 1 (scene08 just generated) to create next scene09: Keep EXACT same two people, faces, short bob and ponytail, clothing including neckline/seams/colors, room, curtain, lighting, left-right positions. Camera slightly closer chest-up two-shot. Patient on left now asks technologist a simple question: mouth gently open as she speaks, eyes toward staff, expression attentive and curious, arms relaxed with one small natural gesture at waist mostly outside frame. Staff on right listens with closed mouth and calm slight smile, both arms relaxed at sides, no extended hand. No dramatic distress, no pointing, no exaggerated hands, no speech bubbles or text. No CT visible. Staff shoulders and pelvis naturally aligned. Preserve both registered identities and true patient age 52-58. Landscape16:9.

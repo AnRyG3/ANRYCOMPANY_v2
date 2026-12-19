@@ -1,0 +1,747 @@
+{
+  "sample_rate": 24000,
+  "scene_count": 7,
+  "total_samples": 8951716,
+  "lines": [
+    {
+      "scene": 1,
+      "line": 1,
+      "text": "明日、病院でCT検査を受けることになって、今、少し不安に思っていませんか。",
+      "scene_start_sample": 0,
+      "scene_end_sample": 151808,
+      "global_start_sample": 0,
+      "global_end_sample": 151808,
+      "source_1p15_frames": 144640
+    },
+    {
+      "scene": 1,
+      "line": 2,
+      "text": "「CTって、あの大きな機械に入る検査だよね」",
+      "scene_start_sample": 157570,
+      "scene_end_sample": 240002,
+      "global_start_sample": 157570,
+      "global_end_sample": 240002,
+      "source_1p15_frames": 79872
+    },
+    {
+      "scene": 1,
+      "line": 3,
+      "text": "「痛いことはないのかな」",
+      "scene_start_sample": 243919,
+      "scene_end_sample": 280271,
+      "global_start_sample": 243919,
+      "global_end_sample": 280271,
+      "source_1p15_frames": 34304
+    },
+    {
+      "scene": 1,
+      "line": 4,
+      "text": "「被ばくって、やっぱり心配だな」",
+      "scene_start_sample": 284039,
+      "scene_end_sample": 340615,
+      "global_start_sample": 284039,
+      "global_end_sample": 340615,
+      "source_1p15_frames": 54528
+    },
+    {
+      "scene": 1,
+      "line": 5,
+      "text": "「結果は、いつ聞けるんだろう」",
+      "scene_start_sample": 345631,
+      "scene_end_sample": 397599,
+      "global_start_sample": 345631,
+      "global_end_sample": 397599,
+      "source_1p15_frames": 49920
+    },
+    {
+      "scene": 1,
+      "line": 6,
+      "text": "初めての検査の前は、緊張するものです。",
+      "scene_start_sample": 406353,
+      "scene_end_sample": 481873,
+      "global_start_sample": 406353,
+      "global_end_sample": 481873,
+      "source_1p15_frames": 71680
+    },
+    {
+      "scene": 1,
+      "line": 7,
+      "text": "何をされるのかわからないと、それだけで不安になることがあります。",
+      "scene_start_sample": 485202,
+      "scene_end_sample": 586578,
+      "global_start_sample": 485202,
+      "global_end_sample": 586578,
+      "source_1p15_frames": 95488
+    },
+    {
+      "scene": 1,
+      "line": 8,
+      "text": "でも、先に流れを知っておくだけで、当日の気持ちはだいぶ違ってくると思います。",
+      "scene_start_sample": 593041,
+      "scene_end_sample": 727185,
+      "global_start_sample": 593041,
+      "global_end_sample": 727185,
+      "source_1p15_frames": 126720
+    },
+    {
+      "scene": 1,
+      "line": 9,
+      "text": "この動画では、造影剤を使わない単純CT検査の当日の流れを、受付から検査終了まで一緒に見ていきます。",
+      "scene_start_sample": 735554,
+      "scene_end_sample": 932674,
+      "global_start_sample": 735554,
+      "global_end_sample": 932674,
+      "source_1p15_frames": 187136
+    },
+    {
+      "scene": 1,
+      "line": 10,
+      "text": "そして、検査前によく聞かれる「痛み」「被ばく」「結果がわかるタイミング」についても、できるだけわかりやすくお話しします。",
+      "scene_start_sample": 935595,
+      "scene_end_sample": 1161131,
+      "global_start_sample": 935595,
+      "global_end_sample": 1161131,
+      "source_1p15_frames": 215552
+    },
+    {
+      "scene": 1,
+      "line": 11,
+      "text": "明日の検査が少しでも落ち着いて受けられるように、ゆっくり確認していきましょう。",
+      "scene_start_sample": 1170748,
+      "scene_end_sample": 1289020,
+      "global_start_sample": 1170748,
+      "global_end_sample": 1289020,
+      "source_1p15_frames": 113152
+    },
+    {
+      "scene": 1,
+      "line": 12,
+      "text": "それでは、単純CT検査の流れ、スタートです。",
+      "scene_start_sample": 1296084,
+      "scene_end_sample": 1384404,
+      "global_start_sample": 1296084,
+      "global_end_sample": 1384404,
+      "source_1p15_frames": 83968
+    },
+    {
+      "scene": 2,
+      "line": 1,
+      "text": "まず病院に着いたら、受付を済ませます。",
+      "scene_start_sample": 9554,
+      "scene_end_sample": 83538,
+      "global_start_sample": 1393958,
+      "global_end_sample": 1467942,
+      "source_1p15_frames": 69632
+    },
+    {
+      "scene": 2,
+      "line": 2,
+      "text": "そのあと、案内に従って放射線科の待合室や、検査の受付へ向かいます。",
+      "scene_start_sample": 86757,
+      "scene_end_sample": 220645,
+      "global_start_sample": 1471161,
+      "global_end_sample": 1605049,
+      "source_1p15_frames": 127744
+    },
+    {
+      "scene": 2,
+      "line": 3,
+      "text": "ここで大切になるのが、服装と金属です。",
+      "scene_start_sample": 229304,
+      "scene_end_sample": 306104,
+      "global_start_sample": 1613708,
+      "global_end_sample": 1690508,
+      "source_1p15_frames": 73216
+    },
+    {
+      "scene": 2,
+      "line": 4,
+      "text": "CTはX線を使って、体の中を画像にする検査です。",
+      "scene_start_sample": 309024,
+      "scene_end_sample": 417824,
+      "global_start_sample": 1693428,
+      "global_end_sample": 1802228,
+      "source_1p15_frames": 103424
+    },
+    {
+      "scene": 2,
+      "line": 5,
+      "text": "撮影する場所に金属が重なると、画像に乱れが出て、見たいところが見えにくくなることがあります。",
+      "scene_start_sample": 421906,
+      "scene_end_sample": 583698,
+      "global_start_sample": 1806310,
+      "global_end_sample": 1968102,
+      "source_1p15_frames": 153600
+    },
+    {
+      "scene": 2,
+      "line": 6,
+      "text": "そのため、検査する場所によっては、検査着に着替えていただくことがあります。",
+      "scene_start_sample": 590252,
+      "scene_end_sample": 711596,
+      "global_start_sample": 1974656,
+      "global_end_sample": 2096000,
+      "source_1p15_frames": 113920
+    },
+    {
+      "scene": 2,
+      "line": 7,
+      "text": "胸やお腹のCTでは、金属のボタン、ファスナー、ブラジャーのホック、ワイヤー、アクセサリーなどを外していただくことがあります。",
+      "scene_start_sample": 714598,
+      "scene_end_sample": 932710,
+      "global_start_sample": 2099002,
+      "global_end_sample": 2317114,
+      "source_1p15_frames": 209152
+    },
+    {
+      "scene": 2,
+      "line": 8,
+      "text": "ただ、これは病院や検査する部位によって少しずつ違います。",
+      "scene_start_sample": 936305,
+      "scene_end_sample": 1038961,
+      "global_start_sample": 2320709,
+      "global_end_sample": 2423365,
+      "source_1p15_frames": 97792
+    },
+    {
+      "scene": 2,
+      "line": 9,
+      "text": "わからないときは、遠慮せずにスタッフに聞いてください。",
+      "scene_start_sample": 1042240,
+      "scene_end_sample": 1126720,
+      "global_start_sample": 2426644,
+      "global_end_sample": 2511124,
+      "source_1p15_frames": 80640
+    },
+    {
+      "scene": 2,
+      "line": 10,
+      "text": "当日は、金属が少ないシンプルな服を選んでおくと、着替えがスムーズになることがあります。",
+      "scene_start_sample": 1128821,
+      "scene_end_sample": 1278581,
+      "global_start_sample": 2513225,
+      "global_end_sample": 2662985,
+      "source_1p15_frames": 140800
+    },
+    {
+      "scene": 2,
+      "line": 11,
+      "text": "「この服で大丈夫かな」と思ったら、自己判断で悩まなくて大丈夫です。",
+      "scene_start_sample": 1282330,
+      "scene_end_sample": 1404186,
+      "global_start_sample": 2666734,
+      "global_end_sample": 2788590,
+      "source_1p15_frames": 116992
+    },
+    {
+      "scene": 2,
+      "line": 12,
+      "text": "わからないことは、その場でスタッフに確認してください。",
+      "scene_start_sample": 1407309,
+      "scene_end_sample": 1491533,
+      "global_start_sample": 2791713,
+      "global_end_sample": 2875937,
+      "source_1p15_frames": 80384
+    },
+    {
+      "scene": 2,
+      "line": 13,
+      "text": "妊娠の可能性がある方は、検査が始まる前にスタッフへ必ずお知らせください。",
+      "scene_start_sample": 1501922,
+      "scene_end_sample": 1628898,
+      "global_start_sample": 2886326,
+      "global_end_sample": 3013302,
+      "source_1p15_frames": 121344
+    },
+    {
+      "scene": 3,
+      "line": 1,
+      "text": "準備ができたら、名前を呼ばれて検査室に入ります。",
+      "scene_start_sample": 0,
+      "scene_end_sample": 85760,
+      "global_start_sample": 3013302,
+      "global_end_sample": 3099062,
+      "source_1p15_frames": 80384
+    },
+    {
+      "scene": 3,
+      "line": 2,
+      "text": "目の前には、大きなドーナツ型の機械があります。",
+      "scene_start_sample": 88917,
+      "scene_end_sample": 170837,
+      "global_start_sample": 3102219,
+      "global_end_sample": 3184139,
+      "source_1p15_frames": 77056
+    },
+    {
+      "scene": 3,
+      "line": 3,
+      "text": "初めて見ると、少しびっくりするかもしれません。",
+      "scene_start_sample": 173129,
+      "scene_end_sample": 253769,
+      "global_start_sample": 3186431,
+      "global_end_sample": 3267071,
+      "source_1p15_frames": 75520
+    },
+    {
+      "scene": 3,
+      "line": 4,
+      "text": "この機械の真ん中には、丸い開口部があります。",
+      "scene_start_sample": 257788,
+      "scene_end_sample": 338172,
+      "global_start_sample": 3271090,
+      "global_end_sample": 3351474,
+      "source_1p15_frames": 76288
+    },
+    {
+      "scene": 3,
+      "line": 5,
+      "text": "撮影するときは、検査台がその輪の中をゆっくり移動します。",
+      "scene_start_sample": 341023,
+      "scene_end_sample": 440095,
+      "global_start_sample": 3354325,
+      "global_end_sample": 3453397,
+      "source_1p15_frames": 94976
+    },
+    {
+      "scene": 3,
+      "line": 6,
+      "text": "スタッフの案内に合わせて、検査台の上に仰向けやうつ伏せになります。",
+      "scene_start_sample": 449232,
+      "scene_end_sample": 557008,
+      "global_start_sample": 3462534,
+      "global_end_sample": 3570310,
+      "source_1p15_frames": 101888
+    },
+    {
+      "scene": 3,
+      "line": 7,
+      "text": "胸やお腹の検査では、両手を上げる姿勢になることもあります。",
+      "scene_start_sample": 560010,
+      "scene_end_sample": 657546,
+      "global_start_sample": 3573312,
+      "global_end_sample": 3670848,
+      "source_1p15_frames": 91904
+    },
+    {
+      "scene": 3,
+      "line": 8,
+      "text": "手の位置や体の向きは、撮影する場所によって変わります。",
+      "scene_start_sample": 661125,
+      "scene_end_sample": 754309,
+      "global_start_sample": 3674427,
+      "global_end_sample": 3767611,
+      "source_1p15_frames": 87296
+    },
+    {
+      "scene": 3,
+      "line": 9,
+      "text": "スタッフが検査台の高さや体の位置を合わせます。",
+      "scene_start_sample": 757675,
+      "scene_end_sample": 834475,
+      "global_start_sample": 3770977,
+      "global_end_sample": 3847777,
+      "source_1p15_frames": 72448
+    },
+    {
+      "scene": 3,
+      "line": 10,
+      "text": "この位置合わせは、きれいな画像を撮るためにとても大切です。",
+      "scene_start_sample": 837033,
+      "scene_end_sample": 933545,
+      "global_start_sample": 3850335,
+      "global_end_sample": 3946847,
+      "source_1p15_frames": 92928
+    },
+    {
+      "scene": 3,
+      "line": 11,
+      "text": "「このまま動かないでください」と言われたら、その姿勢のまま少し待っていてください。",
+      "scene_start_sample": 941910,
+      "scene_end_sample": 1071702,
+      "global_start_sample": 3955212,
+      "global_end_sample": 4085004,
+      "source_1p15_frames": 123648
+    },
+    {
+      "scene": 3,
+      "line": 12,
+      "text": "CTの撮影そのものは、通常、痛みを伴いません。",
+      "scene_start_sample": 1080272,
+      "scene_end_sample": 1181136,
+      "global_start_sample": 4093574,
+      "global_end_sample": 4194438,
+      "source_1p15_frames": 95744
+    },
+    {
+      "scene": 3,
+      "line": 13,
+      "text": "検査台で同じ姿勢を保つのがつらいときは、スタッフに伝えてください。",
+      "scene_start_sample": 1192128,
+      "scene_end_sample": 1303744,
+      "global_start_sample": 4205430,
+      "global_end_sample": 4317046,
+      "source_1p15_frames": 104704
+    },
+    {
+      "scene": 4,
+      "line": 1,
+      "text": "位置合わせが終わると、検査台がゆっくり動き、体がCT装置の輪の中へ進みます。",
+      "scene_start_sample": 0,
+      "scene_end_sample": 152576,
+      "global_start_sample": 4317046,
+      "global_end_sample": 4469622,
+      "source_1p15_frames": 144384
+    },
+    {
+      "scene": 4,
+      "line": 2,
+      "text": "まず、撮影する範囲を確かめるための位置決め撮影を行い、そのあと本撮影に進みます。",
+      "scene_start_sample": 155816,
+      "scene_end_sample": 313512,
+      "global_start_sample": 4472862,
+      "global_end_sample": 4630558,
+      "source_1p15_frames": 151552
+    },
+    {
+      "scene": 4,
+      "line": 3,
+      "text": "この図は一例で、撮影する場所によって姿勢や息止めの有無は異なります。",
+      "scene_start_sample": 317108,
+      "scene_end_sample": 439220,
+      "global_start_sample": 4634154,
+      "global_end_sample": 4756266,
+      "source_1p15_frames": 115200
+    },
+    {
+      "scene": 4,
+      "line": 4,
+      "text": "機械から、ウィーンという音が聞こえることがあります。",
+      "scene_start_sample": 447918,
+      "scene_end_sample": 527022,
+      "global_start_sample": 4764964,
+      "global_end_sample": 4844068,
+      "source_1p15_frames": 76032
+    },
+    {
+      "scene": 4,
+      "line": 5,
+      "text": "これは、装置の中で撮影のための部品が動いている音です。",
+      "scene_start_sample": 529570,
+      "scene_end_sample": 627106,
+      "global_start_sample": 4846616,
+      "global_end_sample": 4944152,
+      "source_1p15_frames": 93440
+    },
+    {
+      "scene": 4,
+      "line": 6,
+      "text": "CT装置の輪が、体に触れたり押したりするわけではありません。",
+      "scene_start_sample": 631241,
+      "scene_end_sample": 739017,
+      "global_start_sample": 4948287,
+      "global_end_sample": 5056063,
+      "source_1p15_frames": 102144
+    },
+    {
+      "scene": 4,
+      "line": 7,
+      "text": "頭や手足のCTでは、通常、息止めはありません。",
+      "scene_start_sample": 750405,
+      "scene_end_sample": 853061,
+      "global_start_sample": 5067451,
+      "global_end_sample": 5170107,
+      "source_1p15_frames": 97024
+    },
+    {
+      "scene": 4,
+      "line": 8,
+      "text": "一方、胸やお腹のCTでは、呼吸による画像のぶれを防ぐため、息止めをお願いすることがあります。",
+      "scene_start_sample": 857076,
+      "scene_end_sample": 1034703,
+      "global_start_sample": 5174122,
+      "global_end_sample": 5351749,
+      "source_1p15_frames": 170240
+    },
+    {
+      "scene": 4,
+      "line": 9,
+      "text": "息止めが必要な場合は、装置から流れる音声案内やスタッフの指示に合わせてください。",
+      "scene_start_sample": 1046915,
+      "scene_end_sample": 1184643,
+      "global_start_sample": 5363961,
+      "global_end_sample": 5501689,
+      "source_1p15_frames": 130048
+    },
+    {
+      "scene": 4,
+      "line": 10,
+      "text": "息を止める時間や回数は検査によって異なりますので、案内に合わせれば大丈夫です。",
+      "scene_start_sample": 1188103,
+      "scene_end_sample": 1327367,
+      "global_start_sample": 5505149,
+      "global_end_sample": 5644413,
+      "source_1p15_frames": 133888
+    },
+    {
+      "scene": 4,
+      "line": 11,
+      "text": "スタッフは別室から、窓やモニターを通して様子を確認しています。",
+      "scene_start_sample": 1336517,
+      "scene_end_sample": 1442757,
+      "global_start_sample": 5653563,
+      "global_end_sample": 5759803,
+      "source_1p15_frames": 101376
+    },
+    {
+      "scene": 4,
+      "line": 12,
+      "text": "検査中もマイクを通してスタッフと会話できますので、気分が悪くなったり、つらくなったりしたときは、無理をせずに伝えてください。",
+      "scene_start_sample": 1445398,
+      "scene_end_sample": 1650454,
+      "global_start_sample": 5762444,
+      "global_end_sample": 5967500,
+      "source_1p15_frames": 196352
+    },
+    {
+      "scene": 5,
+      "line": 1,
+      "text": "ここからは、検査前によく聞かれる疑問に答えていきます。",
+      "scene_start_sample": 11087,
+      "scene_end_sample": 102991,
+      "global_start_sample": 5978587,
+      "global_end_sample": 6070491,
+      "source_1p15_frames": 88576
+    },
+    {
+      "scene": 5,
+      "line": 2,
+      "text": "まず多いのが、被ばくについてです。",
+      "scene_start_sample": 106199,
+      "scene_end_sample": 164055,
+      "global_start_sample": 6073699,
+      "global_end_sample": 6131555,
+      "source_1p15_frames": 55040
+    },
+    {
+      "scene": 5,
+      "line": 3,
+      "text": "CTはX線を使う検査なので、被ばくがあります。",
+      "scene_start_sample": 168212,
+      "scene_end_sample": 259092,
+      "global_start_sample": 6135712,
+      "global_end_sample": 6226592,
+      "source_1p15_frames": 85760
+    },
+    {
+      "scene": 5,
+      "line": 4,
+      "text": "そのうえで大切なのは、CT検査は医師が必要性を判断して行う検査だということです。",
+      "scene_start_sample": 269329,
+      "scene_end_sample": 414481,
+      "global_start_sample": 6236829,
+      "global_end_sample": 6381981,
+      "source_1p15_frames": 139520
+    },
+    {
+      "scene": 5,
+      "line": 5,
+      "text": "症状や診察の内容から、体の中を詳しく調べる必要があるときに選ばれます。",
+      "scene_start_sample": 417425,
+      "scene_end_sample": 551825,
+      "global_start_sample": 6384925,
+      "global_end_sample": 6519325,
+      "source_1p15_frames": 129024
+    },
+    {
+      "scene": 5,
+      "line": 6,
+      "text": "病院では、検査の目的に合わせて撮影する範囲や条件を決めています。",
+      "scene_start_sample": 556354,
+      "scene_end_sample": 675650,
+      "global_start_sample": 6523854,
+      "global_end_sample": 6643150,
+      "source_1p15_frames": 113408
+    },
+    {
+      "scene": 5,
+      "line": 7,
+      "text": "診断に必要な画像を得ながら、被ばくをできるだけ抑えるように工夫しています。",
+      "scene_start_sample": 678562,
+      "scene_end_sample": 799906,
+      "global_start_sample": 6646062,
+      "global_end_sample": 6767406,
+      "source_1p15_frames": 116736
+    },
+    {
+      "scene": 5,
+      "line": 8,
+      "text": "診療放射線技師は、検査の目的に合わせて、必要な情報が得られるように撮影を行います。",
+      "scene_start_sample": 804256,
+      "scene_end_sample": 962208,
+      "global_start_sample": 6771756,
+      "global_end_sample": 6929708,
+      "source_1p15_frames": 149504
+    },
+    {
+      "scene": 5,
+      "line": 9,
+      "text": "被ばくが心配な場合は、遠慮せずに医師や検査担当スタッフに相談してください。",
+      "scene_start_sample": 971155,
+      "scene_end_sample": 1102739,
+      "global_start_sample": 6938655,
+      "global_end_sample": 7070239,
+      "source_1p15_frames": 125440
+    },
+    {
+      "scene": 5,
+      "line": 10,
+      "text": "妊娠の可能性がある方は、検査前に必ずお知らせください。",
+      "scene_start_sample": 1111977,
+      "scene_end_sample": 1214633,
+      "global_start_sample": 7079477,
+      "global_end_sample": 7182133,
+      "source_1p15_frames": 98816
+    },
+    {
+      "scene": 5,
+      "line": 11,
+      "text": "また、最近CT検査を何度か受けていて気になる方や、不安が強い方も、事前に相談していただいて大丈夫です。",
+      "scene_start_sample": 1223412,
+      "scene_end_sample": 1424884,
+      "global_start_sample": 7190912,
+      "global_end_sample": 7392384,
+      "source_1p15_frames": 193792
+    },
+    {
+      "scene": 5,
+      "line": 12,
+      "text": "CTは放射線を使う検査だからこそ、必要性を確認しながら行います。",
+      "scene_start_sample": 1427846,
+      "scene_end_sample": 1556102,
+      "global_start_sample": 7395346,
+      "global_end_sample": 7523602,
+      "source_1p15_frames": 124160
+    },
+    {
+      "scene": 5,
+      "line": 13,
+      "text": "心配なことは、ひとりで抱え込まず、医師やスタッフにお伝えください。",
+      "scene_start_sample": 1565291,
+      "scene_end_sample": 1684075,
+      "global_start_sample": 7532791,
+      "global_end_sample": 7651575,
+      "source_1p15_frames": 112640
+    },
+    {
+      "scene": 6,
+      "line": 1,
+      "text": "撮影が終わると、検査台が元の位置に戻ります。",
+      "scene_start_sample": 7666,
+      "scene_end_sample": 92914,
+      "global_start_sample": 7659241,
+      "global_end_sample": 7744489,
+      "source_1p15_frames": 80384
+    },
+    {
+      "scene": 6,
+      "line": 2,
+      "text": "スタッフから終了の案内がありますので、ゆっくり起き上がってください。",
+      "scene_start_sample": 96030,
+      "scene_end_sample": 198942,
+      "global_start_sample": 7747605,
+      "global_end_sample": 7850517,
+      "source_1p15_frames": 97792
+    },
+    {
+      "scene": 6,
+      "line": 3,
+      "text": "必要に応じて着替えを済ませ、案内に従って待合室などへ移動します。",
+      "scene_start_sample": 202994,
+      "scene_end_sample": 323826,
+      "global_start_sample": 7854569,
+      "global_end_sample": 7975401,
+      "source_1p15_frames": 114176
+    },
+    {
+      "scene": 6,
+      "line": 4,
+      "text": "撮影したCT画像は、医師が確認し、診断に役立てます。",
+      "scene_start_sample": 332686,
+      "scene_end_sample": 448654,
+      "global_start_sample": 7984261,
+      "global_end_sample": 8100229,
+      "source_1p15_frames": 111104
+    },
+    {
+      "scene": 6,
+      "line": 5,
+      "text": "検査結果の説明は、当日の場合もあれば、後日の診察になる場合もあります。",
+      "scene_start_sample": 457314,
+      "scene_end_sample": 591714,
+      "global_start_sample": 8108889,
+      "global_end_sample": 8243289,
+      "source_1p15_frames": 127232
+    },
+    {
+      "scene": 6,
+      "line": 6,
+      "text": "結果を聞くタイミングは、病院や検査の内容によって異なります。",
+      "scene_start_sample": 594128,
+      "scene_end_sample": 703952,
+      "global_start_sample": 8245703,
+      "global_end_sample": 8355527,
+      "source_1p15_frames": 103936
+    },
+    {
+      "scene": 6,
+      "line": 7,
+      "text": "検査結果をいつ聞けるかについては、検査を依頼した診療科で確認しておきましょう。",
+      "scene_start_sample": 707725,
+      "scene_end_sample": 837517,
+      "global_start_sample": 8359300,
+      "global_end_sample": 8489092,
+      "source_1p15_frames": 121856
+    },
+    {
+      "scene": 7,
+      "line": 1,
+      "text": "今回は、はじめての単純CT検査についてお話ししました。",
+      "scene_start_sample": 9345,
+      "scene_end_sample": 112001,
+      "global_start_sample": 8498437,
+      "global_end_sample": 8601093,
+      "source_1p15_frames": 97536
+    },
+    {
+      "scene": 7,
+      "line": 2,
+      "text": "検査前に気になることがあれば、遠慮せず医師やスタッフに相談してください。",
+      "scene_start_sample": 115177,
+      "scene_end_sample": 231401,
+      "global_start_sample": 8604269,
+      "global_end_sample": 8720493,
+      "source_1p15_frames": 110848
+    },
+    {
+      "scene": 7,
+      "line": 3,
+      "text": "この動画が少しでも参考になればうれしいです。",
+      "scene_start_sample": 240811,
+      "scene_end_sample": 313003,
+      "global_start_sample": 8729903,
+      "global_end_sample": 8802095,
+      "source_1p15_frames": 69632
+    },
+    {
+      "scene": 7,
+      "line": 4,
+      "text": "これからも検査について分かりやすくお伝えしますので、チャンネル登録もよろしくお願いします。",
+      "scene_start_sample": 320288,
+      "scene_end_sample": 462624,
+      "global_start_sample": 8809380,
+      "global_end_sample": 8951716,
+      "source_1p15_frames": 135168
+    }
+  ]
+}

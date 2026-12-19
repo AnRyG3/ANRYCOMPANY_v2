@@ -11,6 +11,8 @@ Use this file when creating or updating posting notes.
 - Keep hashtags to only the necessary tags. Default to 6-8 tags, and do not exceed 10 unless the user explicitly asks.
 - Choose hashtags from: main exam/topic, patient concern, clinical category, audience intent, and `#診療放射線技師`. Avoid broad filler or duplicate-meaning tags.
 - When a final video is approved with phrases such as "動画OK", "これでOK", or "採用", present posting title, description, and hashtags in chat unless it is unclear whether the approval is for the official final file.
+- After final-video approval, place a copy of the approved MP4 in `01_ショート動画_リール_YouTubeShorts/インスタ完成形/`. Check that the destination does not already exist, then verify the copy matches the source. Keep the working file in `reel_assets/`.
+- Save the posting note in `ANRYCAMPANY/投稿情報/` and record the `インスタ完成形` path as `完成動画`. Do not mark a post as scheduled or published without a confirmed schedule or URL.
 
 ## Required Fields
 

@@ -1,0 +1,379 @@
+[
+  {
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_arrival_time_20261213_samples\\sample_01_hook_v2.png",
+    "source_sha256": "29e9a67be3d3ea76311845c7033f204a0d224cdef48824dedc15b82bed44a1e9",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_arrival_time_20261213_samples\\telop_frames_review_v1\\telop_01.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "text": "CT予約、来院案内も確認",
+    "characters": 12,
+    "lines": 1,
+    "position": "中央",
+    "x_center": 540,
+    "y_center": 960,
+    "font_px": 64,
+    "highlight": "来院案内",
+    "max_line_width_px": 722,
+    "box": [
+      135,
+      902,
+      945,
+      1018
+    ],
+    "cut": "01",
+    "display_lines": [
+      "CT予約、来院案内も確認"
+    ],
+    "head_bounds": [
+      [
+        205.2,
+        460.56,
+        550.8,
+        805.98
+      ]
+    ],
+    "source_size": [
+      941,
+      1672
+    ]
+  },
+  {
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_arrival_time_20261213_samples\\cut_02_appointment.png",
+    "source_sha256": "72a4993bd9dc179c7cf29570a54337bcd3e0bed49e8c731f549639e93bfb1ce1",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_arrival_time_20261213_samples\\telop_frames_review_v1\\telop_02.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "text": "予約時刻＝来院時刻とは限りません",
+    "characters": 16,
+    "lines": 2,
+    "position": "下中央",
+    "x_center": 540,
+    "y_center": 1400,
+    "font_px": 64,
+    "highlight": "",
+    "max_line_width_px": 576,
+    "box": [
+      208,
+      1300,
+      872,
+      1500
+    ],
+    "cut": "02",
+    "display_lines": [
+      "予約時刻＝来院時刻",
+      "とは限りません"
+    ],
+    "head_bounds": [
+      [
+        0,
+        0,
+        442.79999999999995,
+        1189.78
+      ]
+    ],
+    "source_size": [
+      941,
+      1672
+    ]
+  },
+  {
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_arrival_time_20261213_samples\\cut_03_guidance.png",
+    "source_sha256": "9ae7ab775677dfd059d6a7dac61826456453d9475d4c1c901289981d38fc95bd",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_arrival_time_20261213_samples\\telop_frames_review_v1\\telop_03.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "text": "同封の案内も確認",
+    "characters": 8,
+    "lines": 1,
+    "position": "下中央",
+    "x_center": 540,
+    "y_center": 1400,
+    "font_px": 64,
+    "highlight": "案内",
+    "max_line_width_px": 512,
+    "box": [
+      240,
+      1342,
+      840,
+      1458
+    ],
+    "cut": "03",
+    "display_lines": [
+      "同封の案内も確認"
+    ],
+    "head_bounds": [
+      [
+        0,
+        115.14,
+        334.8,
+        1017.07
+      ]
+    ],
+    "source_size": [
+      941,
+      1672
+    ]
+  },
+  {
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_arrival_time_20261213_samples\\cut_04_general_reception.png",
+    "source_sha256": "b5fa32ccf4d1d01c31659b56d27e137530fc5d0d845c97122d0cfeb9f011600c",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_arrival_time_20261213_samples\\telop_frames_review_v1\\telop_04.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "text": "当院の外来は病院受付から",
+    "characters": 12,
+    "lines": 2,
+    "position": "中央",
+    "x_center": 540,
+    "y_center": 960,
+    "font_px": 64,
+    "highlight": "",
+    "max_line_width_px": 384,
+    "box": [
+      304,
+      860,
+      776,
+      1060
+    ],
+    "cut": "04",
+    "display_lines": [
+      "当院の外来は",
+      "病院受付から"
+    ],
+    "head_bounds": [
+      [
+        0,
+        287.84999999999997,
+        334.8,
+        825.17
+      ],
+      [
+        712.8000000000001,
+        268.66,
+        1080,
+        729.22
+      ]
+    ],
+    "source_size": [
+      941,
+      1672
+    ]
+  },
+  {
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_arrival_time_20261213_samples\\cut_05_department_arrival.png",
+    "source_sha256": "97c519804da636fd037d6976b184e664c235269ab405b21f34c58f76479d5a3f",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_arrival_time_20261213_samples\\telop_frames_review_v1\\telop_05.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "text": "当院の外来は次に放射線科受付へ",
+    "characters": 15,
+    "lines": 2,
+    "position": "中央",
+    "x_center": 540,
+    "y_center": 960,
+    "font_px": 64,
+    "highlight": "",
+    "max_line_width_px": 576,
+    "box": [
+      208,
+      860,
+      872,
+      1060
+    ],
+    "cut": "05",
+    "display_lines": [
+      "当院の外来は",
+      "次に放射線科受付へ"
+    ],
+    "head_bounds": [
+      [
+        86.4,
+        230.28,
+        453.59999999999997,
+        652.46
+      ]
+    ],
+    "source_size": [
+      941,
+      1672
+    ]
+  },
+  {
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_arrival_time_20261213_samples\\cut_06_direct_arrival.png",
+    "source_sha256": "ebef73e48b1632b61f61cf48968787a4732195fe6da286c16e3ab999a28c0f04",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_arrival_time_20261213_samples\\telop_frames_review_v1\\telop_06.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "text": "他院から検査のみ当院は直接、放射線科受付",
+    "characters": 20,
+    "lines": 2,
+    "position": "中央",
+    "x_center": 540,
+    "y_center": 960,
+    "font_px": 64,
+    "highlight": "",
+    "max_line_width_px": 768,
+    "box": [
+      112,
+      860,
+      968,
+      1060
+    ],
+    "cut": "06",
+    "display_lines": [
+      "他院から検査のみ",
+      "当院は直接、放射線科受付"
+    ],
+    "head_bounds": [
+      [
+        226.79999999999998,
+        249.47,
+        572.4,
+        844.36
+      ]
+    ],
+    "source_size": [
+      941,
+      1672
+    ]
+  },
+  {
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_arrival_time_20261213_samples\\cut_07_check_details.png",
+    "source_sha256": "9b8e11a4dbffe0a203e5a2e2d4400013c29d5a3adf668f3875862c14b3f665fd",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_arrival_time_20261213_samples\\telop_frames_review_v1\\telop_07.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "text": "時刻と受付場所を確認",
+    "characters": 10,
+    "lines": 1,
+    "position": "下中央",
+    "x_center": 540,
+    "y_center": 1400,
+    "font_px": 64,
+    "highlight": "",
+    "max_line_width_px": 640,
+    "box": [
+      176,
+      1342,
+      904,
+      1458
+    ],
+    "cut": "07",
+    "display_lines": [
+      "時刻と受付場所を確認"
+    ],
+    "head_bounds": [
+      [
+        21.6,
+        230.28,
+        723.6,
+        1170.59
+      ]
+    ],
+    "source_size": [
+      941,
+      1672
+    ]
+  },
+  {
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_arrival_time_20261213_samples\\sample_08_reception_v3.png",
+    "source_sha256": "2c8e7b03d7d666f8f456b07b09d5be872c695a1cc7bb9dae4b938d377a7129d6",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_arrival_time_20261213_samples\\telop_frames_review_v1\\telop_08.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "text": "分からないときは受付へ",
+    "characters": 11,
+    "lines": 1,
+    "position": "中央",
+    "x_center": 540,
+    "y_center": 960,
+    "font_px": 64,
+    "highlight": "受付",
+    "max_line_width_px": 704,
+    "box": [
+      144,
+      902,
+      936,
+      1018
+    ],
+    "cut": "08",
+    "display_lines": [
+      "分からないときは受付へ"
+    ],
+    "head_bounds": [
+      [
+        32.4,
+        191.9,
+        378.0,
+        671.65
+      ],
+      [
+        734.4000000000001,
+        211.09,
+        1036.8,
+        575.6999999999999
+      ]
+    ],
+    "source_size": [
+      941,
+      1672
+    ]
+  },
+  {
+    "source": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_arrival_time_20261213_samples\\cut_09_save.png",
+    "source_sha256": "f6a3781d6764305a683abdb23ae00849c7d1ef90224236842dd53ac04c044b4c",
+    "output": "F:\\ANRYCAMPANY\\reel_assets\\ct_series\\ct_arrival_time_20261213_samples\\telop_frames_review_v1\\telop_09.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "text": "何時までに？どの受付へ？",
+    "characters": 12,
+    "lines": 2,
+    "position": "下中央",
+    "x_center": 540,
+    "y_center": 1400,
+    "font_px": 64,
+    "highlight": "",
+    "max_line_width_px": 384,
+    "box": [
+      304,
+      1300,
+      776,
+      1500
+    ],
+    "cut": "09",
+    "display_lines": [
+      "何時までに？",
+      "どの受付へ？"
+    ],
+    "head_bounds": [
+      [
+        507.59999999999997,
+        307.04,
+        972.0,
+        921.12
+      ]
+    ],
+    "source_size": [
+      941,
+      1672
+    ]
+  }
+]
