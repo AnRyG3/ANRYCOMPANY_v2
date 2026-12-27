@@ -12,6 +12,12 @@ User-facing Obsidian notes, scripts, captions, and deliverables should stay in J
 - If a request is ambiguous, choose the smallest useful action and state the assumption.
 - Confirm before actions that may affect many files, published content, medical accuracy, money, accounts, or irreversible state.
 
+## Weekly Analysis and Claude Handoff
+
+- Keep the full audit in Obsidian. Read the previous Claude handoff before drafting the next one; assume Claude has that context.
+- Share new or corrected facts, changed decisions, and the question for this week. Before saving, compare the draft with the last handoff and remove repeated inventories and historical tables.
+- If Claude lacks earlier context, identify the missing part and provide only what the decision requires. Keep Codex recommendations private until Claude has proposed independently.
+
 ## Workspace Context
 
 - Treat this workspace as the content and operations workspace for ANRYCAMPANY.
@@ -49,7 +55,6 @@ User-facing Obsidian notes, scripts, captions, and deliverables should stay in J
 
 ## Task Discipline
 
-- When sharing analysis with Claude, assume its prior handoff is available. Send only new or changed facts, decisions, and the specific question; omit repeated full inventories and historical tables. If prior context is unavailable, ask for the missing part and send only what is needed.
 - Do not invent unrelated deliverables or start broad cleanup during a narrow task.
 - When generating scripts or assets after approval, verify the output exists and report the final file path.
 - When editing text, keep the user's tone and intended audience unless asked to rewrite style.
